@@ -141,6 +141,12 @@ final class TranslatorStub: Translating {
         XCTAssertEqual(k.proxy.before, "prefix Hi")
         XCTAssertFalse(k.proxy.insertions.contains { $0.contains("\n") })
     }
+    func testModelCanPreserveEmojiJoinersAndSkinTone() async throws {
+        let (k, t) = keyboard(); t.response = "اهلا 👨‍👩‍👧‍👦 👍🏽"
+        tap("H", k)
+        try await Task.sleep(nanoseconds: 900_000_000)
+        XCTAssertEqual(k.proxy.before, "prefix اهلا 👨‍👩‍👧‍👦 👍🏽")
+    }
     func testKeyboardFitsPortraitLandscapeAndBothAppearances() {
         let (k, _) = keyboard()
         for (name, width, height) in [("portrait", 393.0, 330.0), ("landscape", 852.0, 240.0)] {

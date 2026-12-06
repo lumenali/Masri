@@ -178,7 +178,7 @@ class KeyboardViewController: UIInputViewController {
         // Some hosts interpret newline input as Submit. Model output must never
         // introduce a return/control character into an automatically edited field.
         guard replacement.count <= 240,
-              replacement.unicodeScalars.allSatisfy({ !CharacterSet.controlCharacters.contains($0) &&
+              replacement.unicodeScalars.allSatisfy({ $0.value >= 0x20 && !((0x7F...0x9F).contains($0.value)) &&
                   $0.value != 0x2028 && $0.value != 0x2029 }) else {
             status.text = "Translation could not be safely inserted • English kept"
             return false
