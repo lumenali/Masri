@@ -149,11 +149,21 @@ final class TranslatorStub: Translating {
     }
     func testKeyboardFitsPortraitLandscapeAndBothAppearances() {
         let (k, _) = keyboard()
+        let window = UIWindow(frame: CGRect(x: 0, y: 0, width: 393, height: 330))
+        let host = UIViewController()
+        window.rootViewController = host; window.isHidden = false
+        host.addChild(k); host.view.addSubview(k.view); k.didMove(toParent: host)
+        defer { window.isHidden = true; k.willMove(toParent: nil); k.view.removeFromSuperview(); k.removeFromParent() }
         for (name, width, height) in [("portrait", 393.0, 330.0), ("landscape", 852.0, 240.0)] {
             for style in [UIUserInterfaceStyle.light, .dark] {
+                window.frame = CGRect(x: 0, y: 0, width: width, height: height)
+                window.overrideUserInterfaceStyle = style
                 k.overrideUserInterfaceStyle = style
+                k.view.overrideUserInterfaceStyle = style
                 k.view.frame = CGRect(x: 0, y: 0, width: width, height: height)
                 k.view.setNeedsLayout(); k.view.layoutIfNeeded()
+                XCTAssertEqual(k.view.traitCollection.userInterfaceStyle, style)
+                XCTAssertGreaterThan(k.view.bounds.width, 390)
                 let buttons = descendants(k.view).compactMap { $0 as? UIButton }.filter { !$0.isHidden && $0.bounds.width > 0 }
                 XCTAssertGreaterThan(buttons.count, 30)
                 for b in buttons {
