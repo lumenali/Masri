@@ -14,147 +14,147 @@
       "en-arz": {
         "chrF++": 23.001109857008775,
         "BLEU": 2.475961142261384,
-        "median_seconds": 0.7541176499944413,
-        "max_seconds": 1.8035705000220332,
+        "median_seconds": 0.7789483000087785,
+        "max_seconds": 1.4493293999985326,
         "rows": [
           {
             "source": "How are you?",
             "reference": "عامل ايه؟",
             "output": "كيف حالك؟",
-            "seconds": 0.447,
+            "seconds": 0.438,
             "tag": "greeting"
           },
           {
             "source": "Where are you now?",
             "reference": "انت فين دلوقتي؟",
             "output": "فين انت الان؟",
-            "seconds": 0.397,
+            "seconds": 0.416,
             "tag": "everyday"
           },
           {
             "source": "I'm on my way. I'll be there in ten minutes.",
             "reference": "انا في السكة. هوصل كمان عشر دقايق.",
             "output": "أنا في طريقي. حأكون هناك خلال عشر دقائق.",
-            "seconds": 0.949,
+            "seconds": 1.136,
             "tag": "everyday"
           },
           {
             "source": "I don't feel like going out today.",
             "reference": "مش جايلي نفس اخرج النهارده.",
             "output": "مش عايز أخرج اليوم.",
-            "seconds": 0.819,
+            "seconds": 0.847,
             "tag": "informal"
           },
           {
             "source": "No worries, take your time.",
             "reference": "ولا يهمك، خد راحتك.",
             "output": "لا تقلق، خذ وقتك.",
-            "seconds": 0.717,
+            "seconds": 0.655,
             "tag": "idiom"
           },
           {
             "source": "Are you kidding me? 😂",
             "reference": "انت بتهزر معايا؟ 😂",
             "output": "انت تمزح معي؟ 😂",
-            "seconds": 0.443,
+            "seconds": 0.407,
             "tag": "slang-emoji"
           },
           {
             "source": "That was really cool! 🔥",
             "reference": "ده كان جامد اوي! 🔥",
             "output": "ده كان رائع جداً! 🔥",
-            "seconds": 0.504,
+            "seconds": 0.472,
             "tag": "slang-emoji"
           },
           {
             "source": "I miss you so much ❤️",
             "reference": "وحشتني اوي ❤️",
             "output": "انا اشتقت لك كتير ❤️",
-            "seconds": 0.474,
+            "seconds": 0.483,
             "tag": "affection"
           },
           {
             "source": "Don't forget to call me when you get home.",
             "reference": "متنساش تكلمني لما توصل البيت.",
             "output": "ما تنسى اتصل بي لما تعودين للمنزل.",
-            "seconds": 0.963,
+            "seconds": 0.987,
             "tag": "negation"
           },
           {
             "source": "I can't come tomorrow, sorry.",
             "reference": "مش هقدر اجي بكرة، معلش.",
             "output": "أنا مش قادر أجي غدا، عفوا.",
-            "seconds": 0.748,
+            "seconds": 0.779,
             "tag": "negation"
           },
           {
             "source": "Can you send me the location on WhatsApp?",
             "reference": "ممكن تبعتلي اللوكيشن على واتساب؟",
             "output": "ممكن ترسل لي الموقع على واتس أب؟",
-            "seconds": 0.741,
+            "seconds": 0.779,
             "tag": "code-switch"
           },
           {
             "source": "Let's grab something to eat after work.",
             "reference": "يلا ناكل حاجة بعد الشغل.",
             "output": "خلينا نأكل شي بعد العمل.",
-            "seconds": 0.833,
+            "seconds": 0.771,
             "tag": "informal"
           },
           {
             "source": "I'm just joking, don't be upset.",
             "reference": "انا بهزر بس، متزعلش.",
             "output": "انا بس امزح، ما تنزعجش.",
-            "seconds": 0.802,
+            "seconds": 0.797,
             "tag": "tone"
           },
           {
             "source": "How much is this? It's too expensive.",
             "reference": "ده بكام؟ غالي اوي.",
             "output": "كم ده؟ إنه غالي كتير.",
-            "seconds": 0.716,
+            "seconds": 0.729,
             "tag": "shopping"
           },
           {
             "source": "Wait a second, the internet is slow.",
             "reference": "استنى ثانية، النت بطيء.",
             "output": "إنتظر لحظة، إنترنت بطيء.",
-            "seconds": 0.633,
+            "seconds": 0.657,
             "tag": "everyday"
           },
           {
             "source": "Honestly, I don't understand what you mean.",
             "reference": "بصراحة مش فاهم قصدك ايه.",
             "output": "بصدق، أنا مش بفهم اللي تقصد.",
-            "seconds": 1.193,
+            "seconds": 0.879,
             "tag": "informal"
           },
           {
             "source": "See you at 8, don't be late!",
             "reference": "اشوفك الساعة 8، متتأخرش!",
             "output": "أراك الساعة ثمانية، ما تتأخرش!",
-            "seconds": 0.885,
+            "seconds": 0.901,
             "tag": "numbers"
           },
           {
             "source": "Good night 😴\nTalk to you tomorrow.",
             "reference": "تصبح على خير 😴\nاكلمك بكرة.",
             "output": "ليل الخير 😴\nاتكلم معاك غدا.",
-            "seconds": 0.903,
+            "seconds": 0.832,
             "tag": "multiline-emoji"
           },
           {
             "source": "I'm exhausted, I need to sleep.",
             "reference": "انا هلكان، محتاج انام.",
             "output": "انا مرهق، لازم انام.",
-            "seconds": 0.76,
+            "seconds": 0.864,
             "tag": "slang"
           },
           {
             "source": "Whatever you want, I'm fine with it.",
             "reference": "اللي انت عايزه، انا معنديش مانع.",
             "output": "أياً كُنْتَ تُريدُ، أنا بخير مع ذلك.",
-            "seconds": 1.804,
+            "seconds": 1.449,
             "tag": "informal"
           }
         ]
@@ -162,119 +162,119 @@
       "arz-en": {
         "chrF++": 56.47062749211682,
         "BLEU": 41.458246906675264,
-        "median_seconds": 0.6975914500071667,
-        "max_seconds": 1.1058082999952603,
+        "median_seconds": 0.7339197499968577,
+        "max_seconds": 1.1830397000012454,
         "rows": [
           {
             "source": "عامل ايه؟",
             "reference": "How are you?",
             "output": "What do I do ?",
-            "seconds": 0.497,
+            "seconds": 0.431,
             "tag": "greeting"
           },
           {
             "source": "انت فين دلوقتي؟",
             "reference": "Where are you now?",
             "output": "Where are you now ?",
-            "seconds": 0.553,
+            "seconds": 0.464,
             "tag": "everyday"
           },
           {
             "source": "انا في السكة. هوصل كمان عشر دقايق.",
             "reference": "I'm on my way. I'll be there in ten minutes.",
             "output": "I'm on the train. It also takes ten minutes.",
-            "seconds": 1.106,
+            "seconds": 1.023,
             "tag": "everyday"
           },
           {
             "source": "مش جايلي نفس اخرج النهارده.",
             "reference": "I don't feel like going out today.",
             "output": "I'm not going out today.",
-            "seconds": 0.828,
+            "seconds": 0.719,
             "tag": "informal"
           },
           {
             "source": "ولا يهمك، خد راحتك.",
             "reference": "No worries, take your time.",
             "output": "It doesn't matter, take it easy.",
-            "seconds": 0.857,
+            "seconds": 0.867,
             "tag": "idiom"
           },
           {
             "source": "انت بتهزر معايا؟ 😂",
             "reference": "Are you kidding me? 😂",
             "output": "Are you joking with me ? 😂",
-            "seconds": 0.52,
+            "seconds": 0.575,
             "tag": "slang-emoji"
           },
           {
             "source": "ده كان جامد اوي! 🔥",
             "reference": "That was really cool! 🔥",
             "output": "That was so cold! 🔥",
-            "seconds": 0.403,
+            "seconds": 0.497,
             "tag": "slang-emoji"
           },
           {
             "source": "وحشتني اوي ❤️",
             "reference": "I miss you so much ❤️",
             "output": "Scare me off ❤️",
-            "seconds": 0.358,
+            "seconds": 0.374,
             "tag": "affection"
           },
           {
             "source": "متنساش تكلمني لما توصل البيت.",
             "reference": "Don't forget to call me when you get home.",
             "output": "Don't forget to call me when you get home.",
-            "seconds": 0.776,
+            "seconds": 0.871,
             "tag": "negation"
           },
           {
             "source": "مش هقدر اجي بكرة، معلش.",
             "reference": "I can't come tomorrow, sorry.",
             "output": "I won't be able to come tomorrow, I don't know.",
-            "seconds": 1.014,
+            "seconds": 1.183,
             "tag": "negation"
           },
           {
             "source": "ممكن تبعتلي اللوكيشن على واتساب؟",
             "reference": "Can you send me the location on WhatsApp?",
             "output": "Can you send me the location on WhatsApp ?",
-            "seconds": 0.741,
+            "seconds": 0.715,
             "tag": "code-switch"
           },
           {
             "source": "يلا ناكل حاجة بعد الشغل.",
             "reference": "Let's grab something to eat after work.",
             "output": "Let's eat something after work.",
-            "seconds": 0.657,
+            "seconds": 0.709,
             "tag": "informal"
           },
           {
             "source": "انا بهزر بس، متزعلش.",
             "reference": "I'm just joking, don't be upset.",
             "output": "I'm just talking, not shaking.",
-            "seconds": 0.747,
+            "seconds": 0.764,
             "tag": "tone"
           },
           {
             "source": "ده بكام؟ غالي اوي.",
             "reference": "How much is this? It's too expensive.",
             "output": "How much is that? Very expensive.",
-            "seconds": 0.549,
+            "seconds": 0.581,
             "tag": "shopping"
           },
           {
             "source": "استنى ثانية، النت بطيء.",
             "reference": "Wait a second, the internet is slow.",
             "output": "Wait a second, you're slow.",
-            "seconds": 0.59,
+            "seconds": 0.652,
             "tag": "everyday"
           },
           {
             "source": "بصراحة مش فاهم قصدك ايه.",
             "reference": "Honestly, I don't understand what you mean.",
             "output": "I honestly don't understand what you mean.",
-            "seconds": 0.69,
+            "seconds": 0.749,
             "tag": "informal"
           },
           {
@@ -288,21 +288,21 @@
             "source": "تصبح على خير 😴\nاكلمك بكرة.",
             "reference": "Good night 😴\nTalk to you tomorrow.",
             "output": "Good afternoon 😴\nI'll call you tomorrow.",
-            "seconds": 0.798,
+            "seconds": 0.83,
             "tag": "multiline-emoji"
           },
           {
             "source": "انا هلكان، محتاج انام.",
             "reference": "I'm exhausted, I need to sleep.",
             "output": "I'm sick. I need to sleep.",
-            "seconds": 0.705,
+            "seconds": 0.934,
             "tag": "slang"
           },
           {
             "source": "اللي انت عايزه، انا معنديش مانع.",
             "reference": "Whatever you want, I'm fine with it.",
             "output": "What you want, I don't mind.",
-            "seconds": 0.681,
+            "seconds": 0.766,
             "tag": "informal"
           }
         ]
@@ -312,49 +312,49 @@
       "en-arz": {
         "chrF++": 19.449011393149345,
         "BLEU": 1.9518860689244377,
-        "median_seconds": 0.20069625000178348,
-        "max_seconds": 0.3040111000009347,
+        "median_seconds": 0.2039898500079289,
+        "max_seconds": 0.2979086000123061,
         "rows": [
           {
             "source": "How are you?",
             "reference": "عامل ايه؟",
             "output": "كيف حالك؟",
-            "seconds": 0.104,
+            "seconds": 0.115,
             "tag": "greeting"
           },
           {
             "source": "Where are you now?",
             "reference": "انت فين دلوقتي؟",
             "output": "اين أنت الآن؟",
-            "seconds": 0.108,
+            "seconds": 0.113,
             "tag": "everyday"
           },
           {
             "source": "I'm on my way. I'll be there in ten minutes.",
             "reference": "انا في السكة. هوصل كمان عشر دقايق.",
             "output": "أنا في طريقي، سآتي بعد عشر دقائق.",
-            "seconds": 0.253,
+            "seconds": 0.287,
             "tag": "everyday"
           },
           {
             "source": "I don't feel like going out today.",
             "reference": "مش جايلي نفس اخرج النهارده.",
             "output": "مش عندي رغبة في الخروج اليوم.",
-            "seconds": 0.2,
+            "seconds": 0.209,
             "tag": "informal"
           },
           {
             "source": "No worries, take your time.",
             "reference": "ولا يهمك، خد راحتك.",
             "output": "مش قلق، خد وقتك.",
-            "seconds": 0.162,
+            "seconds": 0.18,
             "tag": "idiom"
           },
           {
             "source": "Are you kidding me? 😂",
             "reference": "انت بتهزر معايا؟ 😂",
             "output": "هـل تمازحني؟ 😂",
-            "seconds": 0.168,
+            "seconds": 0.177,
             "tag": "slang-emoji"
           },
           {
@@ -368,91 +368,91 @@
             "source": "I miss you so much ❤️",
             "reference": "وحشتني اوي ❤️",
             "output": "اشتقت لك كثيراً. ❤️",
-            "seconds": 0.133,
+            "seconds": 0.15,
             "tag": "affection"
           },
           {
             "source": "Don't forget to call me when you get home.",
             "reference": "متنساش تكلمني لما توصل البيت.",
             "output": "إياك تنسي تتصل بي لما ترجع للبيت.",
-            "seconds": 0.206,
+            "seconds": 0.225,
             "tag": "negation"
           },
           {
             "source": "I can't come tomorrow, sorry.",
             "reference": "مش هقدر اجي بكرة، معلش.",
             "output": "مش أقدر آتي غداً، آسف.",
-            "seconds": 0.205,
+            "seconds": 0.209,
             "tag": "negation"
           },
           {
             "source": "Can you send me the location on WhatsApp?",
             "reference": "ممكن تبعتلي اللوكيشن على واتساب؟",
             "output": "ممكن توصل لي الموقع على الـ WhatsApp؟",
-            "seconds": 0.198,
+            "seconds": 0.21,
             "tag": "code-switch"
           },
           {
             "source": "Let's grab something to eat after work.",
             "reference": "يلا ناكل حاجة بعد الشغل.",
             "output": "دعينا ناخد شيئاً نأكله بعد ما نعمل.",
-            "seconds": 0.259,
+            "seconds": 0.263,
             "tag": "informal"
           },
           {
             "source": "I'm just joking, don't be upset.",
             "reference": "انا بهزر بس، متزعلش.",
             "output": "أنا أمزح بس، مش مستاء.",
-            "seconds": 0.202,
+            "seconds": 0.187,
             "tag": "tone"
           },
           {
             "source": "How much is this? It's too expensive.",
             "reference": "ده بكام؟ غالي اوي.",
             "output": "كم سعره؟ إنه غالي جداً.",
-            "seconds": 0.222,
+            "seconds": 0.201,
             "tag": "shopping"
           },
           {
             "source": "Wait a second, the internet is slow.",
             "reference": "استنى ثانية، النت بطيء.",
             "output": "انتظر لحظة، الإنترنت بطيء.",
-            "seconds": 0.145,
+            "seconds": 0.146,
             "tag": "everyday"
           },
           {
             "source": "Honestly, I don't understand what you mean.",
             "reference": "بصراحة مش فاهم قصدك ايه.",
             "output": "بصراحة، أنا مش أفهم ما تقصد.",
-            "seconds": 0.212,
+            "seconds": 0.207,
             "tag": "informal"
           },
           {
             "source": "See you at 8, don't be late!",
             "reference": "اشوفك الساعة 8، متتأخرش!",
             "output": "أراك في الساعة الثامنة، مش متأخرة!",
-            "seconds": 0.183,
+            "seconds": 0.185,
             "tag": "numbers"
           },
           {
             "source": "Good night 😴\nTalk to you tomorrow.",
             "reference": "تصبح على خير 😴\nاكلمك بكرة.",
             "output": "طابت ليلتك 😴\nاتكلم معك غداً.",
-            "seconds": 0.251,
+            "seconds": 0.265,
             "tag": "multiline-emoji"
           },
           {
             "source": "I'm exhausted, I need to sleep.",
             "reference": "انا هلكان، محتاج انام.",
             "output": "أنا مرهق، ولست بحاجة للنوم.",
-            "seconds": 0.233,
+            "seconds": 0.21,
             "tag": "slang"
           },
           {
             "source": "Whatever you want, I'm fine with it.",
             "reference": "اللي انت عايزه، انا معنديش مانع.",
             "output": "أياً كان ما تريدينه، أنا موافق عليه.",
-            "seconds": 0.304,
+            "seconds": 0.298,
             "tag": "informal"
           }
         ]
@@ -460,21 +460,21 @@
       "arz-en": {
         "chrF++": 74.74415596399312,
         "BLEU": 65.89059583347873,
-        "median_seconds": 0.10568974999478087,
-        "max_seconds": 0.15633140000863932,
+        "median_seconds": 0.10538600001018494,
+        "max_seconds": 0.15444959999877028,
         "rows": [
           {
             "source": "عامل ايه؟",
             "reference": "How are you?",
             "output": "How are you doing?",
-            "seconds": 0.065,
+            "seconds": 0.062,
             "tag": "greeting"
           },
           {
             "source": "انت فين دلوقتي؟",
             "reference": "Where are you now?",
             "output": "Where are you now?",
-            "seconds": 0.06,
+            "seconds": 0.07,
             "tag": "everyday"
           },
           {
@@ -488,70 +488,70 @@
             "source": "مش جايلي نفس اخرج النهارده.",
             "reference": "I don't feel like going out today.",
             "output": "I'm not getting the same out today.",
-            "seconds": 0.101,
+            "seconds": 0.096,
             "tag": "informal"
           },
           {
             "source": "ولا يهمك، خد راحتك.",
             "reference": "No worries, take your time.",
             "output": "Never mind, take your time.",
-            "seconds": 0.091,
+            "seconds": 0.092,
             "tag": "idiom"
           },
           {
             "source": "انت بتهزر معايا؟ 😂",
             "reference": "Are you kidding me? 😂",
             "output": "Are you kidding me? 😂",
-            "seconds": 0.091,
+            "seconds": 0.094,
             "tag": "slang-emoji"
           },
           {
             "source": "ده كان جامد اوي! 🔥",
             "reference": "That was really cool! 🔥",
             "output": "That was awesome! 🔥",
-            "seconds": 0.049,
+            "seconds": 0.065,
             "tag": "slang-emoji"
           },
           {
             "source": "وحشتني اوي ❤️",
             "reference": "I miss you so much ❤️",
             "output": "I miss you so much ❤️",
-            "seconds": 0.065,
+            "seconds": 0.071,
             "tag": "affection"
           },
           {
             "source": "متنساش تكلمني لما توصل البيت.",
             "reference": "Don't forget to call me when you get home.",
             "output": "Don't forget to talk to me when you get home.",
-            "seconds": 0.156,
+            "seconds": 0.134,
             "tag": "negation"
           },
           {
             "source": "مش هقدر اجي بكرة، معلش.",
             "reference": "I can't come tomorrow, sorry.",
             "output": "I can't come tomorrow, sorry.",
-            "seconds": 0.112,
+            "seconds": 0.119,
             "tag": "negation"
           },
           {
             "source": "ممكن تبعتلي اللوكيشن على واتساب؟",
             "reference": "Can you send me the location on WhatsApp?",
             "output": "Can you send me the logo on Watsab?",
-            "seconds": 0.137,
+            "seconds": 0.125,
             "tag": "code-switch"
           },
           {
             "source": "يلا ناكل حاجة بعد الشغل.",
             "reference": "Let's grab something to eat after work.",
             "output": "Let's eat something after work.",
-            "seconds": 0.111,
+            "seconds": 0.106,
             "tag": "informal"
           },
           {
             "source": "انا بهزر بس، متزعلش.",
             "reference": "I'm just joking, don't be upset.",
             "output": "I'm just joking, don't be upset.",
-            "seconds": 0.128,
+            "seconds": 0.129,
             "tag": "tone"
           },
           {
@@ -565,42 +565,42 @@
             "source": "استنى ثانية، النت بطيء.",
             "reference": "Wait a second, the internet is slow.",
             "output": "Wait a second, the internet is slow.",
-            "seconds": 0.106,
+            "seconds": 0.098,
             "tag": "everyday"
           },
           {
             "source": "بصراحة مش فاهم قصدك ايه.",
             "reference": "Honestly, I don't understand what you mean.",
             "output": "Honestly, I don't understand what you mean.",
-            "seconds": 0.128,
+            "seconds": 0.124,
             "tag": "informal"
           },
           {
             "source": "اشوفك الساعة 8، متتأخرش!",
             "reference": "See you at 8, don't be late!",
             "output": "See you at 8, don't be late!",
-            "seconds": 0.104,
+            "seconds": 0.115,
             "tag": "numbers"
           },
           {
             "source": "تصبح على خير 😴\nاكلمك بكرة.",
             "reference": "Good night 😴\nTalk to you tomorrow.",
             "output": "Good night. 😴\nTalk to you tomorrow.",
-            "seconds": 0.107,
+            "seconds": 0.11,
             "tag": "multiline-emoji"
           },
           {
             "source": "انا هلكان، محتاج انام.",
             "reference": "I'm exhausted, I need to sleep.",
             "output": "I will be, I need to sleep.",
-            "seconds": 0.123,
+            "seconds": 0.109,
             "tag": "slang"
           },
           {
             "source": "اللي انت عايزه، انا معنديش مانع.",
             "reference": "Whatever you want, I'm fine with it.",
             "output": "What you want, I don't mind.",
-            "seconds": 0.106,
+            "seconds": 0.105,
             "tag": "informal"
           }
         ]
@@ -610,70 +610,70 @@
       "en-arz": {
         "chrF++": 43.67872602530311,
         "BLEU": 14.531595939166824,
-        "median_seconds": 0.21720374999858905,
-        "max_seconds": 0.3656452000141144,
+        "median_seconds": 0.2010003500035964,
+        "max_seconds": 0.41920220002066344,
         "rows": [
           {
             "source": "How are you?",
             "reference": "عامل ايه؟",
             "output": "إزيك؟",
-            "seconds": 0.144,
+            "seconds": 0.116,
             "tag": "greeting"
           },
           {
             "source": "Where are you now?",
             "reference": "انت فين دلوقتي؟",
             "output": "أنت فين دلوقتي؟",
-            "seconds": 0.184,
+            "seconds": 0.173,
             "tag": "everyday"
           },
           {
             "source": "I'm on my way. I'll be there in ten minutes.",
             "reference": "انا في السكة. هوصل كمان عشر دقايق.",
             "output": "أنا في طريقي. هكون هناك كمان عشر دقايق.",
-            "seconds": 0.366,
+            "seconds": 0.331,
             "tag": "everyday"
           },
           {
             "source": "I don't feel like going out today.",
             "reference": "مش جايلي نفس اخرج النهارده.",
             "output": "أنا مش حاسس إني هخرج النهاردة.",
-            "seconds": 0.275,
+            "seconds": 0.261,
             "tag": "informal"
           },
           {
             "source": "No worries, take your time.",
             "reference": "ولا يهمك، خد راحتك.",
             "output": "معلش خد وقتك",
-            "seconds": 0.168,
+            "seconds": 0.158,
             "tag": "idiom"
           },
           {
             "source": "Are you kidding me? 😂",
             "reference": "انت بتهزر معايا؟ 😂",
             "output": "بتضحكي عليا؟ 😂",
-            "seconds": 0.118,
+            "seconds": 0.13,
             "tag": "slang-emoji"
           },
           {
             "source": "That was really cool! 🔥",
             "reference": "ده كان جامد اوي! 🔥",
             "output": "كان لذيذ أوي. 🔥",
-            "seconds": 0.159,
+            "seconds": 0.177,
             "tag": "slang-emoji"
           },
           {
             "source": "I miss you so much ❤️",
             "reference": "وحشتني اوي ❤️",
             "output": "وحشتيني قوي ❤️",
-            "seconds": 0.098,
+            "seconds": 0.104,
             "tag": "affection"
           },
           {
             "source": "Don't forget to call me when you get home.",
             "reference": "متنساش تكلمني لما توصل البيت.",
             "output": "ماتنساش لما توصل البيت تتصل بيا",
-            "seconds": 0.225,
+            "seconds": 0.198,
             "tag": "negation"
           },
           {
@@ -687,70 +687,70 @@
             "source": "Can you send me the location on WhatsApp?",
             "reference": "ممكن تبعتلي اللوكيشن على واتساب؟",
             "output": "ممكن تبعتوا لي اللوكيشن على الواتساب",
-            "seconds": 0.266,
+            "seconds": 0.263,
             "tag": "code-switch"
           },
           {
             "source": "Let's grab something to eat after work.",
             "reference": "يلا ناكل حاجة بعد الشغل.",
             "output": "نمسك حاجه ناكلها بعد الشغل",
-            "seconds": 0.252,
+            "seconds": 0.246,
             "tag": "informal"
           },
           {
             "source": "I'm just joking, don't be upset.",
             "reference": "انا بهزر بس، متزعلش.",
             "output": "انا بهزر بس ما تزعلش",
-            "seconds": 0.23,
+            "seconds": 0.204,
             "tag": "tone"
           },
           {
             "source": "How much is this? It's too expensive.",
             "reference": "ده بكام؟ غالي اوي.",
             "output": "دي بكام غاليه",
-            "seconds": 0.141,
+            "seconds": 0.149,
             "tag": "shopping"
           },
           {
             "source": "Wait a second, the internet is slow.",
             "reference": "استنى ثانية، النت بطيء.",
             "output": "ثانيه واحده الانترنت بطيء",
-            "seconds": 0.169,
+            "seconds": 0.168,
             "tag": "everyday"
           },
           {
             "source": "Honestly, I don't understand what you mean.",
             "reference": "بصراحة مش فاهم قصدك ايه.",
             "output": "بصراحه انا مش فاهم قصدك",
-            "seconds": 0.221,
+            "seconds": 0.237,
             "tag": "informal"
           },
           {
             "source": "See you at 8, don't be late!",
             "reference": "اشوفك الساعة 8، متتأخرش!",
             "output": "اشوفك الساعه 8 متاخرش",
-            "seconds": 0.218,
+            "seconds": 0.419,
             "tag": "numbers"
           },
           {
             "source": "Good night 😴\nTalk to you tomorrow.",
             "reference": "تصبح على خير 😴\nاكلمك بكرة.",
             "output": "تصبحوا على خير 😴\nاكلمك بكره",
-            "seconds": 0.246,
+            "seconds": 0.296,
             "tag": "multiline-emoji"
           },
           {
             "source": "I'm exhausted, I need to sleep.",
             "reference": "انا هلكان، محتاج انام.",
             "output": "انا تعبانه محتاجه انام",
-            "seconds": 0.198,
+            "seconds": 0.19,
             "tag": "slang"
           },
           {
             "source": "Whatever you want, I'm fine with it.",
             "reference": "اللي انت عايزه، انا معنديش مانع.",
             "output": "اللي انت عايزاه انا تمام",
-            "seconds": 0.216,
+            "seconds": 0.214,
             "tag": "informal"
           }
         ]
@@ -758,147 +758,147 @@
       "arz-en": {
         "chrF++": 74.74415596399312,
         "BLEU": 65.89059583347873,
-        "median_seconds": 0.11058420001063496,
-        "max_seconds": 0.1540701000194531,
+        "median_seconds": 0.1107246000028681,
+        "max_seconds": 0.15235359998769127,
         "rows": [
           {
             "source": "عامل ايه؟",
             "reference": "How are you?",
             "output": "How are you doing?",
-            "seconds": 0.061,
+            "seconds": 0.066,
             "tag": "greeting"
           },
           {
             "source": "انت فين دلوقتي؟",
             "reference": "Where are you now?",
             "output": "Where are you now?",
-            "seconds": 0.062,
+            "seconds": 0.065,
             "tag": "everyday"
           },
           {
             "source": "انا في السكة. هوصل كمان عشر دقايق.",
             "reference": "I'm on my way. I'll be there in ten minutes.",
             "output": "I'm on the road. I'll arrive in ten minutes too.",
-            "seconds": 0.154,
+            "seconds": 0.152,
             "tag": "everyday"
           },
           {
             "source": "مش جايلي نفس اخرج النهارده.",
             "reference": "I don't feel like going out today.",
             "output": "I'm not getting the same out today.",
-            "seconds": 0.092,
+            "seconds": 0.101,
             "tag": "informal"
           },
           {
             "source": "ولا يهمك، خد راحتك.",
             "reference": "No worries, take your time.",
             "output": "Never mind, take your time.",
-            "seconds": 0.095,
+            "seconds": 0.09,
             "tag": "idiom"
           },
           {
             "source": "انت بتهزر معايا؟ 😂",
             "reference": "Are you kidding me? 😂",
             "output": "Are you kidding me? 😂",
-            "seconds": 0.083,
+            "seconds": 0.093,
             "tag": "slang-emoji"
           },
           {
             "source": "ده كان جامد اوي! 🔥",
             "reference": "That was really cool! 🔥",
             "output": "That was awesome! 🔥",
-            "seconds": 0.052,
+            "seconds": 0.051,
             "tag": "slang-emoji"
           },
           {
             "source": "وحشتني اوي ❤️",
             "reference": "I miss you so much ❤️",
             "output": "I miss you so much ❤️",
-            "seconds": 0.057,
+            "seconds": 0.061,
             "tag": "affection"
           },
           {
             "source": "متنساش تكلمني لما توصل البيت.",
             "reference": "Don't forget to call me when you get home.",
             "output": "Don't forget to talk to me when you get home.",
-            "seconds": 0.149,
+            "seconds": 0.138,
             "tag": "negation"
           },
           {
             "source": "مش هقدر اجي بكرة، معلش.",
             "reference": "I can't come tomorrow, sorry.",
             "output": "I can't come tomorrow, sorry.",
-            "seconds": 0.125,
+            "seconds": 0.118,
             "tag": "negation"
           },
           {
             "source": "ممكن تبعتلي اللوكيشن على واتساب؟",
             "reference": "Can you send me the location on WhatsApp?",
             "output": "Can you send me the logo on Watsab?",
-            "seconds": 0.127,
+            "seconds": 0.131,
             "tag": "code-switch"
           },
           {
             "source": "يلا ناكل حاجة بعد الشغل.",
             "reference": "Let's grab something to eat after work.",
             "output": "Let's eat something after work.",
-            "seconds": 0.106,
+            "seconds": 0.124,
             "tag": "informal"
           },
           {
             "source": "انا بهزر بس، متزعلش.",
             "reference": "I'm just joking, don't be upset.",
             "output": "I'm just joking, don't be upset.",
-            "seconds": 0.14,
+            "seconds": 0.137,
             "tag": "tone"
           },
           {
             "source": "ده بكام؟ غالي اوي.",
             "reference": "How much is this? It's too expensive.",
             "output": "How much is this? It's so expensive.",
-            "seconds": 0.103,
+            "seconds": 0.108,
             "tag": "shopping"
           },
           {
             "source": "استنى ثانية، النت بطيء.",
             "reference": "Wait a second, the internet is slow.",
             "output": "Wait a second, the internet is slow.",
-            "seconds": 0.106,
+            "seconds": 0.102,
             "tag": "everyday"
           },
           {
             "source": "بصراحة مش فاهم قصدك ايه.",
             "reference": "Honestly, I don't understand what you mean.",
             "output": "Honestly, I don't understand what you mean.",
-            "seconds": 0.123,
+            "seconds": 0.127,
             "tag": "informal"
           },
           {
             "source": "اشوفك الساعة 8، متتأخرش!",
             "reference": "See you at 8, don't be late!",
             "output": "See you at 8, don't be late!",
-            "seconds": 0.119,
+            "seconds": 0.114,
             "tag": "numbers"
           },
           {
             "source": "تصبح على خير 😴\nاكلمك بكرة.",
             "reference": "Good night 😴\nTalk to you tomorrow.",
             "output": "Good night. 😴\nTalk to you tomorrow.",
-            "seconds": 0.115,
+            "seconds": 0.105,
             "tag": "multiline-emoji"
           },
           {
             "source": "انا هلكان، محتاج انام.",
             "reference": "I'm exhausted, I need to sleep.",
             "output": "I will be, I need to sleep.",
-            "seconds": 0.132,
+            "seconds": 0.117,
             "tag": "slang"
           },
           {
             "source": "اللي انت عايزه، انا معنديش مانع.",
             "reference": "Whatever you want, I'm fine with it.",
             "output": "What you want, I don't mind.",
-            "seconds": 0.116,
+            "seconds": 0.117,
             "tag": "informal"
           }
         ]

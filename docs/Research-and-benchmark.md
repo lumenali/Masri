@@ -34,10 +34,10 @@ Both forward Marian models are Egyptian fine-tunes of Helsinki-NLP's large Engli
 
 | Engine | Direction | chrF++ ↑ | BLEU ↑ | Median inference |
 |---|---|---:|---:|---:|
-| NLLB INT8 | English → Egyptian | 23.00 | 2.48 | 0.75 s |
+| NLLB INT8 | English → Egyptian | 23.00 | 2.48 | 0.78 s |
 | Omar Marian INT8 | English → Egyptian | 19.45 | 1.95 | 0.20 s |
-| **NAMAA Masrawy INT8** | **English → Egyptian** | **43.68** | **14.53** | **0.22 s** |
-| NLLB INT8 | Egyptian → English | 56.47 | 41.46 | 0.70 s |
+| **NAMAA Masrawy INT8** | **English → Egyptian** | **43.68** | **14.53** | **0.20 s** |
+| NLLB INT8 | Egyptian → English | 56.47 | 41.46 | 0.73 s |
 | **miscovery Marian INT8** | **Egyptian → English** | **74.74** | **65.89** | **0.11 s** |
 
 The same reverse Marian model was used in both Marian system pairings; its repeated score is not independent evidence. All 120 direction/system predictions, including failures, remain in the raw report. No phrase dictionary, manual output fixes or MSA-to-Egyptian replacement list was added to inflate the results.

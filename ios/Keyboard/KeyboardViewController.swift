@@ -25,6 +25,7 @@ class KeyboardViewController: UIInputViewController {
     private let result = UITextView()
     private let setupPanel = UIStackView()
     private var height: NSLayoutConstraint!
+    private var baseHeight: CGFloat { view.bounds.width > 600 ? 240 : 330 }
 
     private var context: FieldContext {
         FieldContext(id: textDocumentProxy.documentIdentifier,
@@ -98,6 +99,10 @@ class KeyboardViewController: UIInputViewController {
             [Array("qwertyuiop"), Array("asdfghjkl"), Array("zxcvbnm")]
         for (i, characters) in letters.enumerated() {
             let row = UIStackView(); row.spacing = 5; row.distribution = .fillEqually
+            if i == 1 && !symbols && !emojis {
+                row.isLayoutMarginsRelativeArrangement = true
+                row.layoutMargins = UIEdgeInsets(top: 0, left: 14, bottom: 0, right: 14)
+            }
             if i == 2 { row.addArrangedSubview(key(shifted ? "⇧" : "↑", action: #selector(shift))) }
             for character in characters {
                 let value = String(character)
@@ -174,8 +179,11 @@ class KeyboardViewController: UIInputViewController {
         // introduce a return/control character into an automatically edited field.
         guard replacement.count <= 240,
               replacement.unicodeScalars.allSatisfy({ !CharacterSet.controlCharacters.contains($0) &&
-                  $0.value != 0x2028 && $0.value != 0x2029 }),
-              draft.owns(context), let before = context.before else {
+                  $0.value != 0x2028 && $0.value != 0x2029 }) else {
+            status.text = "Translation could not be safely inserted • English kept"
+            return false
+        }
+        guard draft.owns(context), let before = context.before else {
             detach(); return false
         }
         let prefix = String(before.dropLast(draft.rendered.count))
@@ -265,13 +273,18 @@ class KeyboardViewController: UIInputViewController {
         super.selectionDidChange(textInput)
         if !mutation && draft.active && !draft.owns(context) { detach() }
     }
+    override func viewWillLayoutSubviews() {
+        super.viewWillLayoutSubviews()
+        let extra: CGFloat = !result.isHidden ? 95 : !setupPanel.isHidden ? 80 : 0
+        if height != nil && height.constant != baseHeight + extra { height.constant = baseHeight + extra }
+    }
     override func viewWillDisappear(_ animated: Bool) {
         super.viewWillDisappear(animated)
         generation += 1; task?.cancel(); pasteTask?.cancel(); repeatTimer?.invalidate()
         draft.clear(); recovered = ""; result.text = ""; result.isHidden = true
         task = nil; pasteTask = nil; repeatTimer = nil; refreshPreview()
         setupPanel.isHidden = true
-        root.arrangedSubviews.first(where: { $0.tag == 88 })?.isHidden = true; height.constant = 330
+        root.arrangedSubviews.first(where: { $0.tag == 88 })?.isHidden = true; height.constant = baseHeight
     }
     override func didReceiveMemoryWarning() {
         super.didReceiveMemoryWarning(); keep(); closeRead()
@@ -285,7 +298,7 @@ class KeyboardViewController: UIInputViewController {
         }
         setupPanel.isHidden = true
         pasteTask?.cancel(); result.isHidden = false; result.text = "Translating copied message…"
-        root.arrangedSubviews.first(where: { $0.tag == 88 })?.isHidden = false; height.constant = 425
+        root.arrangedSubviews.first(where: { $0.tag == 88 })?.isHidden = false; height.constant = baseHeight + 95
         pasteTask = Task { [weak self] in
             do {
                 let output = try await self?.client.translate(copied, direction: "arz-en", connection: connection)
@@ -295,13 +308,13 @@ class KeyboardViewController: UIInputViewController {
     }
     @objc private func closeRead() {
         pasteTask?.cancel(); result.text = ""; result.isHidden = true
-        root.arrangedSubviews.first(where: { $0.tag == 88 })?.isHidden = true; height.constant = 330
+        root.arrangedSubviews.first(where: { $0.tag == 88 })?.isHidden = true; height.constant = baseHeight
     }
     @objc private func setup() {
         guard hasFullAccess else { status.text = "Settings → Keyboards → Masri → Allow Full Access"; return }
-        closeRead(); setupPanel.isHidden = false; height.constant = 410
+        closeRead(); setupPanel.isHidden = false; height.constant = baseHeight + 80
     }
-    @objc private func closeSetup() { setupPanel.isHidden = true; height.constant = 330 }
+    @objc private func closeSetup() { setupPanel.isHidden = true; height.constant = baseHeight }
     @objc private func pasteSetup() {
         guard hasFullAccess, let data = UIPasteboard.general.string?.data(using: .utf8),
               let connection = try? JSONDecoder().decode(Connection.self, from: data),

@@ -1,0 +1,31 @@
+{
+  "transport": "real loopback HTTP",
+  "synthetic_only": true,
+  "tests": [
+    {
+      "source": "Where are you now? 😂",
+      "direction": "en-arz",
+      "output": "أنت فين دلوقتي؟ 😂",
+      "seconds": 0.25,
+      "status": 200
+    },
+    {
+      "source": "وحشتني اوي ❤️",
+      "direction": "arz-en",
+      "output": "I miss you so much ❤️",
+      "seconds": 0.093,
+      "status": 200
+    },
+    {
+      "source": "Good night 😴\nTalk to you tomorrow.",
+      "direction": "en-arz",
+      "output": "تصبحوا على خير 😴\nاكلمك بكره",
+      "seconds": 0.266,
+      "status": 200
+    }
+  ],
+  "auth_rejected": true,
+  "validation_redacted": true,
+  "no_test_text_in_process_output": true,
+  "server_stopped": true
+}

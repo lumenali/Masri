@@ -143,7 +143,7 @@ final class TranslatorStub: Translating {
     }
     func testKeyboardFitsPortraitLandscapeAndBothAppearances() {
         let (k, _) = keyboard()
-        for (name, width, height) in [("portrait", 393.0, 330.0), ("landscape", 852.0, 330.0)] {
+        for (name, width, height) in [("portrait", 393.0, 330.0), ("landscape", 852.0, 240.0)] {
             for style in [UIUserInterfaceStyle.light, .dark] {
                 k.overrideUserInterfaceStyle = style
                 k.view.frame = CGRect(x: 0, y: 0, width: width, height: height)
