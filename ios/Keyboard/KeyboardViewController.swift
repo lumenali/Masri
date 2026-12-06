@@ -25,7 +25,7 @@ class KeyboardViewController: UIInputViewController {
     private let result = UITextView()
     private let setupPanel = UIStackView()
     private var height: NSLayoutConstraint!
-    private var baseHeight: CGFloat { view.bounds.width > 600 ? 240 : 330 }
+    private var baseHeight: CGFloat { view.bounds.width > 600 ? 270 : 330 }
 
     private var context: FieldContext {
         FieldContext(id: textDocumentProxy.documentIdentifier,
