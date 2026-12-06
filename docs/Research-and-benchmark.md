@@ -64,7 +64,7 @@ Masrawy was selected for the better measured forward overlap, more colloquial ou
 
 Apple documents that custom keyboards run in a separate, memory-constrained process and are terminated when they exceed device-dependent limits. It does **not** specify a universal 30/50 MB allowance: [Creating a custom keyboard](https://developer.apple.com/documentation/uikit/creating-a-custom-keyboard).
 
-On disk, our selected forward and reverse INT8 `model.bin` files are approximately 235 MiB and 77 MiB. NLLB's INT8 weights alone are approximately 594 MiB. Even the selected pair needs tokenizers, runtime code, active tensors, buffers and UIKit memory beyond its weight size. Converting to Core ML/ONNX would not itself prove acceptable peak resident memory. Splitting or further quantizing a model can also change translation quality.
+On disk, our selected forward and reverse INT8 `model.bin` files are approximately 234 MiB and 75 MiB. NLLB's INT8 weights alone are approximately 594 MiB. Even the selected pair needs tokenizers, runtime code, active tensors, buffers and UIKit memory beyond its weight size. Converting to Core ML/ONNX would not itself prove acceptable peak resident memory. Splitting or further quantizing a model can also change translation quality.
 
 Apple's [Translation language availability API](https://developer.apple.com/documentation/translation/languageavailability) is the correct runtime check for supported pairs, but generic Arabic availability is not evidence of Egyptian `arz` support. No reliable Egyptian pair and extension-safe on-device path was established in this environment. Apple Intelligence is not used as a dependency.
 

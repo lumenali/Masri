@@ -29,7 +29,7 @@ Measured results selected **NAMAA Masrawy MarianMT** for English → Egyptian Ar
 
 Egyptian style improves substantially over the evaluated alternatives, but gender, slang, idioms, Arabizi and code switching can still be wrong. English often leaves gender ambiguous; these models can invent it. Review the translated field before sending.
 
-The models are **not embedded in the keyboard**. On-device translation was evaluated as a deployment option, but no reliable on-device Egyptian engine was established within the keyboard extension's constrained process. The forward and reverse INT8 model binaries alone are roughly 235 MiB and 77 MiB, before tokenizers, activations and runtime. Apple does not publish one universal keyboard memory allowance. No iPhone memory profile or on-device success is claimed.
+The models are **not embedded in the keyboard**. On-device translation was evaluated as a deployment option, but no reliable on-device Egyptian engine was established within the keyboard extension's constrained process. The forward and reverse INT8 model binaries alone are roughly 234 MiB and 75 MiB, before tokenizers, activations and runtime. Apple does not publish one universal keyboard memory allowance. No iPhone memory profile or on-device success is claimed.
 
 Your Windows PC must be awake, running the service and reachable. Home Wi-Fi is the straightforward setup; mobile data cannot reach a private LAN address. A private VPN or an HTTPS endpoint you operate is an optional remote-access route. No public port forwarding is required or recommended. Basic HTTP is unencrypted on the LAN; use only a trusted LAN or an encrypted private network.
 
