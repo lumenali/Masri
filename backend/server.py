@@ -59,7 +59,7 @@ def main():
     import uvicorn
     config=Path(__file__).with_name('masri-config.json')
     if config.exists():
-        settings=json.loads(config.read_text());os.environ.setdefault('MASRI_TOKEN',settings['token'])
+        settings=json.loads(config.read_text(encoding='utf-8-sig'));os.environ.setdefault('MASRI_TOKEN',settings['token'])
     # Disable all request and exception logging so error handlers cannot persist text.
     uvicorn.run(create_app(),host=os.environ.get('MASRI_HOST','127.0.0.1'),port=8765,
                 access_log=False,log_config=None,log_level='critical')

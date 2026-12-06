@@ -1,0 +1,22 @@
+[
+  {"en":"How are you?","arz":"عامل ايه؟","tag":"greeting"},
+  {"en":"Where are you now?","arz":"انت فين دلوقتي؟","tag":"everyday"},
+  {"en":"I'm on my way. I'll be there in ten minutes.","arz":"انا في السكة. هوصل كمان عشر دقايق.","tag":"everyday"},
+  {"en":"I don't feel like going out today.","arz":"مش جايلي نفس اخرج النهارده.","tag":"informal"},
+  {"en":"No worries, take your time.","arz":"ولا يهمك، خد راحتك.","tag":"idiom"},
+  {"en":"Are you kidding me? 😂","arz":"انت بتهزر معايا؟ 😂","tag":"slang-emoji"},
+  {"en":"That was really cool! 🔥","arz":"ده كان جامد اوي! 🔥","tag":"slang-emoji"},
+  {"en":"I miss you so much ❤️","arz":"وحشتني اوي ❤️","tag":"affection"},
+  {"en":"Don't forget to call me when you get home.","arz":"متنساش تكلمني لما توصل البيت.","tag":"negation"},
+  {"en":"I can't come tomorrow, sorry.","arz":"مش هقدر اجي بكرة، معلش.","tag":"negation"},
+  {"en":"Can you send me the location on WhatsApp?","arz":"ممكن تبعتلي اللوكيشن على واتساب؟","tag":"code-switch"},
+  {"en":"Let's grab something to eat after work.","arz":"يلا ناكل حاجة بعد الشغل.","tag":"informal"},
+  {"en":"I'm just joking, don't be upset.","arz":"انا بهزر بس، متزعلش.","tag":"tone"},
+  {"en":"How much is this? It's too expensive.","arz":"ده بكام؟ غالي اوي.","tag":"shopping"},
+  {"en":"Wait a second, the internet is slow.","arz":"استنى ثانية، النت بطيء.","tag":"everyday"},
+  {"en":"Honestly, I don't understand what you mean.","arz":"بصراحة مش فاهم قصدك ايه.","tag":"informal"},
+  {"en":"See you at 8, don't be late!","arz":"اشوفك الساعة 8، متتأخرش!","tag":"numbers"},
+  {"en":"Good night 😴\nTalk to you tomorrow.","arz":"تصبح على خير 😴\nاكلمك بكرة.","tag":"multiline-emoji"},
+  {"en":"I'm exhausted, I need to sleep.","arz":"انا هلكان، محتاج انام.","tag":"slang"},
+  {"en":"Whatever you want, I'm fine with it.","arz":"اللي انت عايزه، انا معنديش مانع.","tag":"informal"}
+]

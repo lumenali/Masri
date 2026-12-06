@@ -31,8 +31,8 @@ jobs:
           mkdir -p build/package/Payload
           cp -R build/Build/Products/Release-iphoneos/Masri.app build/package/Payload/
           test -f build/package/Payload/Masri.app/PlugIns/MasriKeyboard.appex/MasriKeyboard
-          lipo -verify_arch arm64 build/package/Payload/Masri.app/Masri
-          lipo -verify_arch arm64 build/package/Payload/Masri.app/PlugIns/MasriKeyboard.appex/MasriKeyboard
+          lipo build/package/Payload/Masri.app/Masri -verify_arch arm64
+          lipo build/package/Payload/Masri.app/PlugIns/MasriKeyboard.appex/MasriKeyboard -verify_arch arm64
           cd build/package && zip -qry ../Masri-unsigned.ipa Payload
           cd .. && shasum -a 256 Masri-unsigned.ipa > SHA256SUMS.txt
       - uses: actions/upload-artifact@v4
