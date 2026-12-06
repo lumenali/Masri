@@ -4,12 +4,12 @@ os.environ['HF_HUB_DISABLE_TELEMETRY']='1'
 os.environ['TOKENIZERS_PARALLELISM']='false'
 import threading
 import emoji
-import ctranslate2
-from transformers import AutoTokenizer
 from backend.models import MODEL_ROOT
 
 class Engine:
     def __init__(self, forward='masrawy', reverse='reverse', threads=4):
+        import ctranslate2
+        from transformers import AutoTokenizer
         self.names={'en-arz':forward,'arz-en':reverse}
         self.models={}; self.tokenizers={}; self.lock=threading.Lock()
         for name in set(self.names.values()):

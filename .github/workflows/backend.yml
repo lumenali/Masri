@@ -12,5 +12,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install fastapi==0.115.6 uvicorn==0.34.0 httpx==0.28.1 pytest==8.3.4
+      - run: pip install fastapi==0.115.6 uvicorn==0.34.0 httpx==0.28.1 pytest==8.3.4 emoji==2.14.0
       - run: python -m pytest backend/tests -q
