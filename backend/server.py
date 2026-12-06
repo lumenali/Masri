@@ -14,7 +14,8 @@ class Translation(BaseModel):
 
 def create_app(engine=None,token=None):
     token=token or os.environ.get('MASRI_TOKEN','')
-    if len(token)<24: raise RuntimeError('Set MASRI_TOKEN to at least 24 random characters')
+    if not 24<=len(token)<=128 or not token.isascii() or any(ord(c)<33 or ord(c)>126 for c in token):
+        raise RuntimeError('Set MASRI_TOKEN to 24-128 printable ASCII characters without spaces')
     @asynccontextmanager
     async def lifespan(app):
         if app.state.engine is None:
@@ -27,7 +28,7 @@ def create_app(engine=None,token=None):
     gate=asyncio.Lock()
     @app.middleware('http')
     async def protect(request,call_next):
-        if not secrets.compare_digest(request.headers.get('authorization',''),'Bearer '+token):
+        if not secrets.compare_digest(request.headers.get('authorization','').encode('utf-8'),('Bearer '+token).encode('ascii')):
             return JSONResponse({'error':'Unauthorized'},status_code=401)
         # Bound streamed bodies too, not only Content-Length. Never echo invalid input.
         body=bytearray()
@@ -48,7 +49,13 @@ def create_app(engine=None,token=None):
         if gate.locked():return JSONResponse({'error':'Busy; try again'},status_code=429)
         async with gate:
             try:
-                output=await asyncio.to_thread(app.state.engine.translate,data.text,data.direction)
+                worker=asyncio.create_task(asyncio.to_thread(app.state.engine.translate,data.text,data.direction))
+                try:
+                    output=await asyncio.shield(worker)
+                except asyncio.CancelledError:
+                    # Keep the single-inference gate until CPU work actually stops.
+                    await worker
+                    raise
                 if not output or len(output)>1000:raise ValueError()
                 return {'text':output}
             except ValueError:return JSONResponse({'error':'Text could not be translated'},status_code=422)

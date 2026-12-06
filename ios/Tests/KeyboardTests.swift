@@ -6,11 +6,12 @@ final class Proxy: NSObject, UITextDocumentProxy {
     var after = ""
     var documentIdentifier = UUID()
     var selectedText: String? = nil
-    var documentContextBeforeInput: String? { before }
-    var documentContextAfterInput: String? { after }
+    var documentContextBeforeInput: String? { nilWhenEmpty && before.isEmpty ? nil : before }
+    var documentContextAfterInput: String? { nilWhenEmpty && after.isEmpty ? nil : after }
     var documentInputMode: UITextInputMode? { nil }
     var hasText: Bool { !before.isEmpty || !after.isEmpty }
     var insertions: [String] = []
+    var nilWhenEmpty = false
     func insertText(_ text: String) { before += text; insertions.append(text) }
     func deleteBackward() { if !before.isEmpty { before.removeLast() } }
     func adjustTextPosition(byCharacterOffset offset: Int) {}
@@ -20,6 +21,8 @@ final class Proxy: NSObject, UITextDocumentProxy {
 final class TestKeyboard: KeyboardViewController {
     let proxy = Proxy()
     var allow = true
+    var clipboard: String? = nil
+    override var copiedText: String? { clipboard }
     override var textDocumentProxy: UITextDocumentProxy { proxy }
     override var fullAccessAvailable: Bool { allow }
     override var configuredConnection: Connection? {
@@ -92,5 +95,65 @@ final class TranslatorStub: Translating {
         let (k, t) = keyboard(masri: false); k.overrideUserInterfaceStyle = .dark
         tap("H", k); tap("i", k); tap("⌫", k)
         XCTAssertEqual(k.proxy.before, "prefix H"); XCTAssertTrue(t.calls.isEmpty)
+    }
+    func testEmptyFieldWithNilContextCanStartDraft() async throws {
+        let (k, _) = keyboard(); k.proxy.before = ""; k.proxy.nilWhenEmpty = true
+        tap("H", k); tap("i", k)
+        XCTAssertEqual(k.proxy.before, "Hi")
+        try await Task.sleep(nanoseconds: 900_000_000)
+        XCTAssertEqual(k.proxy.before, "مصري Hi")
+        tap("⌫", k); XCTAssertEqual(k.proxy.before, "H")
+    }
+    func testToggleRestoresEnglishAndCancelsRequests() async throws {
+        let (k, _) = keyboard(); tap("H", k); tap("i", k)
+        try await Task.sleep(nanoseconds: 900_000_000)
+        let mode = descendants(k.view).compactMap { $0 as? UISegmentedControl }.first!
+        mode.selectedSegmentIndex = 0; mode.sendActions(for: .valueChanged)
+        XCTAssertEqual(k.proxy.before, "prefix Hi")
+        tap("a", k); XCTAssertEqual(k.proxy.before, "prefix Hia")
+    }
+    func testReadCopyDoesNotChangeMessageAndClearsWhenHidden() async throws {
+        let (k, t) = keyboard(); k.clipboard = "ازيك 😂"
+        tap("Read copy", k)
+        try await Task.sleep(nanoseconds: 100_000_000)
+        XCTAssertEqual(k.proxy.before, "prefix ")
+        let panel = descendants(k.view).compactMap { $0 as? UITextView }.first!
+        XCTAssertEqual(panel.text, "مصري ازيك 😂")
+        XCTAssertEqual(t.calls, ["ازيك 😂"])
+        k.viewWillDisappear(false); XCTAssertEqual(panel.text, "")
+        XCTAssertTrue(panel.isHidden)
+    }
+    func testNewKeystrokeRejectsOlderNetworkResult() async throws {
+        let (k, t) = keyboard(); t.delay = 400_000_000
+        tap("H", k)
+        try await Task.sleep(nanoseconds: 750_000_000)
+        tap("i", k)
+        try await Task.sleep(nanoseconds: 450_000_000)
+        XCTAssertEqual(k.proxy.before, "prefix Hi")
+        try await Task.sleep(nanoseconds: 800_000_000)
+        XCTAssertEqual(k.proxy.before, "prefix مصري Hi")
+    }
+    func testKeyboardFitsPortraitLandscapeAndBothAppearances() {
+        let (k, _) = keyboard()
+        for (name, width, height) in [("portrait", 393.0, 330.0), ("landscape", 852.0, 330.0)] {
+            for style in [UIUserInterfaceStyle.light, .dark] {
+                k.overrideUserInterfaceStyle = style
+                k.view.frame = CGRect(x: 0, y: 0, width: width, height: height)
+                k.view.setNeedsLayout(); k.view.layoutIfNeeded()
+                let buttons = descendants(k.view).compactMap { $0 as? UIButton }.filter { !$0.isHidden && $0.bounds.width > 0 }
+                XCTAssertGreaterThan(buttons.count, 30)
+                for b in buttons {
+                    let rect = b.convert(b.bounds, to: k.view)
+                    XCTAssertGreaterThanOrEqual(rect.minX, -1)
+                    XCTAssertLessThanOrEqual(rect.maxX, width + 1)
+                }
+                let shot = UIGraphicsImageRenderer(bounds: k.view.bounds).image { ctx in
+                    k.view.layer.render(in: ctx.cgContext)
+                }
+                let attachment = XCTAttachment(image: shot)
+                attachment.name = "Masri-\(name)-\(style == .dark ? "dark" : "light")"
+                attachment.lifetime = .keepAlways; add(attachment)
+            }
+        }
     }
 }

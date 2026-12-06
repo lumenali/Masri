@@ -16,7 +16,10 @@ struct Connection: Codable {
              (parts[0] == 100 && (64...127).contains(parts[1])))
         return u.scheme == "http" && local ? u : nil
     }
-    var valid: Bool { url != nil && token.count >= 24 }
+    var valid: Bool {
+        url != nil && (24...128).contains(token.utf8.count) &&
+            token.utf8.allSatisfy { (33...126).contains($0) }
+    }
 
     static func load() -> Connection? {
         let query: [String: Any] = [kSecClass as String: kSecClassGenericPassword,
@@ -31,9 +34,12 @@ struct Connection: Codable {
         guard valid else { throw URLError(.badURL) }
         let query: [String: Any] = [kSecClass as String: kSecClassGenericPassword,
             kSecAttrService as String: "MasriConnection"]
-        SecItemDelete(query as CFDictionary)
+        let encoded = try JSONEncoder().encode(self)
+        let updated = SecItemUpdate(query as CFDictionary, [kSecValueData as String: encoded] as CFDictionary)
+        if updated == errSecSuccess { return }
+        guard updated == errSecItemNotFound else { throw URLError(.cannotWriteToFile) }
         var entry = query
-        entry[kSecValueData as String] = try JSONEncoder().encode(self)
+        entry[kSecValueData as String] = encoded
         entry[kSecAttrAccessible as String] = kSecAttrAccessibleWhenUnlockedThisDeviceOnly
         guard SecItemAdd(entry as CFDictionary, nil) == errSecSuccess else {
             throw URLError(.cannotWriteToFile)

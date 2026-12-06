@@ -17,7 +17,7 @@ struct DraftSession {
     var active: Bool { expected != nil }
 
     mutating func begin(_ context: FieldContext) -> Bool {
-        guard context.before != nil, context.after != nil,
+        guard context.before != nil,
               context.selected?.isEmpty != false else { return false }
         clear(); expected = context; return true
     }

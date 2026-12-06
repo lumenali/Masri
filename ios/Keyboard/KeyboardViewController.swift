@@ -16,6 +16,7 @@ class KeyboardViewController: UIInputViewController {
     var client: Translating = TranslationClient()
     var fullAccessAvailable: Bool { hasFullAccess }
     var configuredConnection: Connection? { Connection.load() }
+    var copiedText: String? { UIPasteboard.general.string }
     private let root = UIStackView()
     private let rows = UIStackView()
     private let preview = UILabel()
@@ -27,7 +28,7 @@ class KeyboardViewController: UIInputViewController {
 
     private var context: FieldContext {
         FieldContext(id: textDocumentProxy.documentIdentifier,
-            before: textDocumentProxy.documentContextBeforeInput,
+            before: textDocumentProxy.documentContextBeforeInput ?? (textDocumentProxy.hasText ? nil : ""),
             after: textDocumentProxy.documentContextAfterInput,
             selected: textDocumentProxy.selectedText)
     }
@@ -113,7 +114,8 @@ class KeyboardViewController: UIInputViewController {
         }
         let bottom = UIStackView(); bottom.spacing = 5; bottom.distribution = .fillProportionally
         bottom.addArrangedSubview(key(symbols ? "ABC" : "123", action: #selector(numberMode)))
-        let globe = key("🌐", action: #selector(nextKeyboard))
+        let globe = key("🌐", action: #selector(handleInputModeList(from:with:)))
+        globe.removeTarget(self, action: #selector(handleInputModeList(from:with:)), for: .touchUpInside)
         globe.addTarget(self, action: #selector(handleInputModeList(from:with:)), for: .allTouchEvents)
         bottom.addArrangedSubview(globe)
         bottom.addArrangedSubview(key("☺", action: #selector(emojiMode)))
@@ -174,9 +176,18 @@ class KeyboardViewController: UIInputViewController {
         let prefix = String(before.dropLast(draft.rendered.count))
         let after = context.after
         mutation = true
-        for _ in draft.rendered { textDocumentProxy.deleteBackward() }
+        var remaining = draft.rendered
+        while !remaining.isEmpty {
+            guard context.id == draft.expected?.id, context.after == after,
+                  context.selected?.isEmpty != false,
+                  context.before?.hasSuffix(remaining) == true else {
+                mutation = false; detach(); return false
+            }
+            textDocumentProxy.deleteBackward()
+            remaining.removeLast()
+        }
         // Some hosts reveal a larger prefix after deletion. It is safe if it ends in our known prefix.
-        guard textDocumentProxy.documentContextBeforeInput?.hasSuffix(prefix) == true,
+        guard context.before?.hasSuffix(prefix) == true,
               textDocumentProxy.documentContextAfterInput == after else {
             mutation = false; detach(); return false
         }
@@ -253,6 +264,7 @@ class KeyboardViewController: UIInputViewController {
         super.viewWillDisappear(animated)
         generation += 1; task?.cancel(); pasteTask?.cancel(); repeatTimer?.invalidate()
         draft.clear(); recovered = ""; result.text = ""; result.isHidden = true
+        task = nil; pasteTask = nil; repeatTimer = nil; refreshPreview()
         setupPanel.isHidden = true
         root.arrangedSubviews.first(where: { $0.tag == 88 })?.isHidden = true; height.constant = 330
     }
@@ -263,9 +275,10 @@ class KeyboardViewController: UIInputViewController {
     @objc private func readCopy() {
         guard fullAccessAvailable else { status.text = "Allow Full Access to read copied text"; return }
         guard let connection = configuredConnection, connection.valid else { setup(); return }
-        guard let copied = UIPasteboard.general.string, !copied.isEmpty, copied.count <= 600 else {
+        guard let copied = copiedText, !copied.isEmpty, copied.count <= 600 else {
             status.text = "Copy an Egyptian Arabic message first (600 characters maximum)"; return
         }
+        setupPanel.isHidden = true
         pasteTask?.cancel(); result.isHidden = false; result.text = "Translating copied message…"
         root.arrangedSubviews.first(where: { $0.tag == 88 })?.isHidden = false; height.constant = 425
         pasteTask = Task { [weak self] in

@@ -35,6 +35,10 @@ class Engine:
         return output
 
     def translate(self,text,direction):
+        with self.lock:
+            return self._translate(text,direction)
+
+    def _translate(self,text,direction):
         # Translate spans around emojis; preserve exact graphemes, newlines and edge whitespace.
         # No substitutions that pretend to make formal Arabic Egyptian.
         pieces=[];start=0

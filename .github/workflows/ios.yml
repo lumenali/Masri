@@ -22,10 +22,26 @@ jobs:
         run: cd ios && xcodegen generate
       - name: Test keyboard controller on iOS Simulator
         run: |
+          mkdir -p build
           xcodebuild test -project ios/Masri.xcodeproj -scheme Masri \
             -destination 'platform=iOS Simulator,name=iPhone 16' \
             -derivedDataPath build-simulator CODE_SIGNING_ALLOWED=NO \
+            -parallel-testing-enabled NO \
             -resultBundlePath build/KeyboardTests.xcresult
+      - name: Export test screenshots
+        if: always()
+        run: |
+          if [ -d build/KeyboardTests.xcresult ]; then
+            xcrun xcresulttool export attachments --path build/KeyboardTests.xcresult --output-path build/test-attachments
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Masri-keyboard-test-results
+          path: |
+            build/KeyboardTests.xcresult
+            build/test-attachments
+          retention-days: 3
       - name: Build ARM64 device app and extension
         run: |
           xcodebuild -project ios/Masri.xcodeproj -scheme Masri -configuration Release \

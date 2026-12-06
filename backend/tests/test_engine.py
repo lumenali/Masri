@@ -1,6 +1,8 @@
 from backend.engine import Engine
 def wrapper():
     e=Engine.__new__(Engine)
+    import threading
+    e.lock=threading.Lock()
     e.translate_raw=lambda text,direction: {'hi':'اهلا','bye':'باي'}.get(text,text)
     return e
 def test_emoji_graphemes_and_newlines_preserved():
