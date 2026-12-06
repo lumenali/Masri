@@ -161,6 +161,8 @@ final class TranslatorStub: Translating {
                     XCTAssertGreaterThanOrEqual(rect.minX, -1)
                     XCTAssertLessThanOrEqual(rect.maxX, width + 1)
                 }
+                let letter = buttons.first { $0.title(for: .normal) == "Q" }!
+                XCTAssertGreaterThanOrEqual(letter.bounds.height, name == "portrait" ? 44 : 28)
                 let shot = UIGraphicsImageRenderer(bounds: k.view.bounds).image { ctx in
                     k.view.layer.render(in: ctx.cgContext)
                 }

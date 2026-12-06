@@ -38,6 +38,7 @@ class KeyboardViewController: UIInputViewController {
         super.viewDidLoad()
         view.backgroundColor = .secondarySystemBackground
         root.axis = .vertical; root.spacing = 5
+        root.semanticContentAttribute = .forceLeftToRight
         root.translatesAutoresizingMaskIntoConstraints = false; view.addSubview(root)
         NSLayoutConstraint.activate([
             root.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: 4),
@@ -56,8 +57,11 @@ class KeyboardViewController: UIInputViewController {
         preview.font = .monospacedSystemFont(ofSize: 14, weight: .regular)
         preview.textColor = .label; preview.lineBreakMode = .byTruncatingHead
         preview.accessibilityLabel = "Original English draft"
+        preview.textAlignment = .left
+        preview.heightAnchor.constraint(equalToConstant: 20).isActive = true
         root.addArrangedSubview(preview)
         status.font = .systemFont(ofSize: 11); status.textColor = .secondaryLabel
+        status.heightAnchor.constraint(equalToConstant: 16).isActive = true
         status.text = "English • no network requests"; root.addArrangedSubview(status)
         result.isEditable = false; result.isSelectable = true; result.isHidden = true
         result.font = .systemFont(ofSize: 16); result.backgroundColor = .tertiarySystemBackground
