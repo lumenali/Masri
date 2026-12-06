@@ -1,0 +1,8 @@
+ctranslate2==4.6.0
+transformers==4.46.3
+sentencepiece==0.2.0
+sacremoses==0.1.1
+fastapi==0.115.6
+uvicorn==0.34.0
+emoji==2.14.0
+huggingface-hub==0.36.0

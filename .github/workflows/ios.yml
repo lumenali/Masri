@@ -1,0 +1,45 @@
+name: Build unsigned iPhone IPA
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: masri-unsigned
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test draft state machine
+        run: |
+          swiftc ios/Shared/DraftSession.swift ios/CoreTests.swift -o /tmp/masri-core-tests
+          /tmp/masri-core-tests
+      - name: Install project generator
+        run: brew install xcodegen
+      - name: Generate Xcode project
+        run: cd ios && xcodegen generate
+      - name: Build ARM64 device app and extension
+        run: |
+          xcodebuild -project ios/Masri.xcodeproj -scheme Masri -configuration Release \
+            -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build \
+            ARCHS=arm64 ONLY_ACTIVE_ARCH=NO CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
+            build
+      - name: Package and verify unsigned IPA
+        run: |
+          mkdir -p build/package/Payload
+          cp -R build/Build/Products/Release-iphoneos/Masri.app build/package/Payload/
+          test -f build/package/Payload/Masri.app/PlugIns/MasriKeyboard.appex/MasriKeyboard
+          lipo -verify_arch arm64 build/package/Payload/Masri.app/Masri
+          lipo -verify_arch arm64 build/package/Payload/Masri.app/PlugIns/MasriKeyboard.appex/MasriKeyboard
+          cd build/package && zip -qry ../Masri-unsigned.ipa Payload
+          cd .. && shasum -a 256 Masri-unsigned.ipa > SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Masri-unsigned-iPhone
+          path: |
+            build/Masri-unsigned.ipa
+            build/SHA256SUMS.txt
+          retention-days: 3
+          compression-level: 0

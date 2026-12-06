@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+models/
+build/
+.DS_Store
+*.local.json
+backend/masri-config.json
+*.log
+*.ipa
+*.zip
+ios/Masri.xcodeproj/

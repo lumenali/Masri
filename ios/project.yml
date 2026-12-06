@@ -1,0 +1,69 @@
+name: Masri
+options:
+  bundleIdPrefix: personal.masri
+  deploymentTarget:
+    iOS: '16.0'
+settings:
+  base:
+    SWIFT_VERSION: '5.0'
+    TARGETED_DEVICE_FAMILY: '1'
+    CODE_SIGNING_ALLOWED: NO
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    CURRENT_PROJECT_VERSION: '1'
+    MARKETING_VERSION: '1.0.0'
+targets:
+  Masri:
+    type: application
+    platform: iOS
+    sources:
+      - App
+      - Shared/Connection.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: personal.masri.app
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Masri
+        UILaunchScreen: {}
+        NSLocalNetworkUsageDescription: Connect to your own Windows PC to translate drafts privately.
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    dependencies:
+      - target: MasriKeyboard
+        embed: true
+  MasriKeyboard:
+    type: app-extension
+    platform: iOS
+    sources:
+      - Keyboard
+      - Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: personal.masri.app.keyboard
+        APPLICATION_EXTENSION_API_ONLY: YES
+        SKIP_INSTALL: YES
+    info:
+      path: Keyboard/Info.plist
+      properties:
+        CFBundleDisplayName: Masri
+        NSLocalNetworkUsageDescription: Translate the current draft using your own Windows PC.
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.keyboard-service
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).KeyboardViewController
+          NSExtensionAttributes:
+            IsASCIICapable: true
+            PrimaryLanguage: en-US
+            PrefersRightToLeft: false
+            RequestsOpenAccess: true
+schemes:
+  Masri:
+    build:
+      targets:
+        Masri: all
