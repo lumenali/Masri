@@ -32,9 +32,10 @@ final class TestKeyboard: KeyboardViewController {
 final class TranslatorStub: Translating {
     var calls: [String] = []
     var delay: UInt64 = 20_000_000
+    var response: String? = nil
     func translate(_ text: String, direction: String, connection: Connection) async throws -> String {
         calls.append(text); try? await Task.sleep(nanoseconds: delay)
-        return "مصري " + text
+        return response ?? "مصري " + text
     }
 }
 
@@ -132,6 +133,13 @@ final class TranslatorStub: Translating {
         XCTAssertEqual(k.proxy.before, "prefix Hi")
         try await Task.sleep(nanoseconds: 800_000_000)
         XCTAssertEqual(k.proxy.before, "prefix مصري Hi")
+    }
+    func testModelCannotInsertReturnIntoMessageField() async throws {
+        let (k, t) = keyboard(); t.response = "ازيك\n"
+        tap("H", k); tap("i", k)
+        try await Task.sleep(nanoseconds: 900_000_000)
+        XCTAssertEqual(k.proxy.before, "prefix Hi")
+        XCTAssertFalse(k.proxy.insertions.contains { $0.contains("\n") })
     }
     func testKeyboardFitsPortraitLandscapeAndBothAppearances() {
         let (k, _) = keyboard()

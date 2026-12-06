@@ -170,7 +170,12 @@ class KeyboardViewController: UIInputViewController {
 
     /// Only delete the exact owned suffix from an unchanged document snapshot.
     @discardableResult private func replaceOwned(with replacement: String) -> Bool {
-        guard replacement.count <= 240, draft.owns(context), let before = context.before else {
+        // Some hosts interpret newline input as Submit. Model output must never
+        // introduce a return/control character into an automatically edited field.
+        guard replacement.count <= 240,
+              replacement.unicodeScalars.allSatisfy({ !CharacterSet.controlCharacters.contains($0) &&
+                  $0.value != 0x2028 && $0.value != 0x2029 }),
+              draft.owns(context), let before = context.before else {
             detach(); return false
         }
         let prefix = String(before.dropLast(draft.rendered.count))
