@@ -9,7 +9,7 @@ from transformers import AutoTokenizer
 from backend.models import MODEL_ROOT
 
 class Engine:
-    def __init__(self, forward='nllb', reverse='nllb', threads=4):
+    def __init__(self, forward='masrawy', reverse='reverse', threads=4):
         self.names={'en-arz':forward,'arz-en':reverse}
         self.models={}; self.tokenizers={}; self.lock=threading.Lock()
         for name in set(self.names.values()):

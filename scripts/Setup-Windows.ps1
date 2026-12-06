@@ -10,7 +10,8 @@ $python = Join-Path $repo '.venv/Scripts/python.exe'
 $requirements = if ($Benchmark) { 'backend/requirements-dev.txt' } else { 'backend/requirements.txt' }
 & $python -m pip install -r $requirements
 if ($LASTEXITCODE -ne 0) { throw 'Dependency installation failed.' }
-# Always download the default NLLB model. --all also converts both Marian models for evaluation.
+# Default: the benchmark-selected Masrawy and Egyptian-to-English models.
+# --all additionally downloads NLLB and the comparison Marian model.
 if ($Benchmark) { & $python -m backend.download_models --all }
 else { & $python -m backend.download_models }
 if ($LASTEXITCODE -ne 0) { throw 'Model download failed.' }

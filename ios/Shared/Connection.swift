@@ -41,7 +41,11 @@ struct Connection: Codable {
     }
 }
 
-final class TranslationClient {
+protocol Translating {
+    func translate(_ text: String, direction: String, connection: Connection) async throws -> String
+}
+
+final class TranslationClient: Translating {
     private let session: URLSession = {
         let c = URLSessionConfiguration.ephemeral
         c.urlCache = nil; c.httpCookieStorage = nil; c.urlCredentialStorage = nil

@@ -1,6 +1,6 @@
 import UIKit
 
-final class KeyboardViewController: UIInputViewController {
+class KeyboardViewController: UIInputViewController {
     private var draft = DraftSession()
     private var recovered = ""
     private var masri = false
@@ -13,14 +13,16 @@ final class KeyboardViewController: UIInputViewController {
     private var task: Task<Void, Never>?
     private var pasteTask: Task<Void, Never>?
     private var repeatTimer: Timer?
-    private let client = TranslationClient()
+    var client: Translating = TranslationClient()
+    var fullAccessAvailable: Bool { hasFullAccess }
+    var configuredConnection: Connection? { Connection.load() }
     private let root = UIStackView()
     private let rows = UIStackView()
     private let preview = UILabel()
     private let status = UILabel()
     private let mode = UISegmentedControl(items: ["English", "Masri مصري"])
     private let result = UITextView()
-    private let readButton = UIButton(type: .system)
+    private let setupPanel = UIStackView()
     private var height: NSLayoutConstraint!
 
     private var context: FieldContext {
@@ -61,6 +63,17 @@ final class KeyboardViewController: UIInputViewController {
         root.addArrangedSubview(result)
         let close = key("Close translation", action: #selector(closeRead)); close.tag = 88
         close.isHidden = true; root.addArrangedSubview(close)
+        setupPanel.axis = .vertical; setupPanel.spacing = 5; setupPanel.isHidden = true
+        let instructions = UILabel(); instructions.text = "Copy setup in Masri, then tap Paste setup."
+        instructions.font = .systemFont(ofSize: 13); instructions.numberOfLines = 0
+        setupPanel.addArrangedSubview(instructions)
+        let setupActions = UIStackView(arrangedSubviews: [
+            key("Paste setup", action: #selector(pasteSetup)),
+            key("Recover EN", action: #selector(recoverEnglish)),
+            key("Close", action: #selector(closeSetup))])
+        setupActions.distribution = .fillEqually; setupActions.spacing = 5
+        setupActions.heightAnchor.constraint(equalToConstant: 38).isActive = true
+        setupPanel.addArrangedSubview(setupActions); root.addArrangedSubview(setupPanel)
         rows.axis = .vertical; rows.spacing = 7; rows.distribution = .fillEqually
         root.addArrangedSubview(rows); buildKeys(); refreshPreview()
     }
@@ -177,8 +190,8 @@ final class KeyboardViewController: UIInputViewController {
         generation += 1; task?.cancel()
         let request = generation, revision = draft.revision, source = draft.english
         guard !source.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return }
-        guard hasFullAccess else { status.text = "Enable Allow Full Access for translation"; return }
-        guard let connection = Connection.load(), connection.valid else {
+        guard fullAccessAvailable else { status.text = "Enable Allow Full Access for translation"; return }
+        guard let connection = configuredConnection, connection.valid else {
             status.text = "Tap ⚙ to paste keyboard setup"; return
         }
         status.text = "Waiting for typing pause…"
@@ -240,6 +253,7 @@ final class KeyboardViewController: UIInputViewController {
         super.viewWillDisappear(animated)
         generation += 1; task?.cancel(); pasteTask?.cancel(); repeatTimer?.invalidate()
         draft.clear(); recovered = ""; result.text = ""; result.isHidden = true
+        setupPanel.isHidden = true
         root.arrangedSubviews.first(where: { $0.tag == 88 })?.isHidden = true; height.constant = 330
     }
     override func didReceiveMemoryWarning() {
@@ -247,8 +261,8 @@ final class KeyboardViewController: UIInputViewController {
     }
 
     @objc private func readCopy() {
-        guard hasFullAccess else { status.text = "Allow Full Access to read copied text"; return }
-        guard let connection = Connection.load(), connection.valid else { setup(); return }
+        guard fullAccessAvailable else { status.text = "Allow Full Access to read copied text"; return }
+        guard let connection = configuredConnection, connection.valid else { setup(); return }
         guard let copied = UIPasteboard.general.string, !copied.isEmpty, copied.count <= 600 else {
             status.text = "Copy an Egyptian Arabic message first (600 characters maximum)"; return
         }
@@ -267,21 +281,19 @@ final class KeyboardViewController: UIInputViewController {
     }
     @objc private func setup() {
         guard hasFullAccess else { status.text = "Settings → Keyboards → Masri → Allow Full Access"; return }
-        let alert = UIAlertController(title: "Masri setup", message: "Copy setup in the Masri app, then paste it here. Settings stay in this keyboard’s Keychain.", preferredStyle: .alert)
-        alert.addAction(UIAlertAction(title: "Paste setup", style: .default) { [weak self] _ in
-            guard let data = UIPasteboard.general.string?.data(using: .utf8),
-                  let connection = try? JSONDecoder().decode(Connection.self, from: data),
-                  connection.valid, (try? connection.save()) != nil else {
-                self?.status.text = "Invalid setup. Copy it from the Masri app."; return
-            }
-            self?.status.text = "Connection saved • type in Masri mode"
-        })
-        if !recovered.isEmpty {
-            alert.addAction(UIAlertAction(title: "Insert recovered English here", style: .default) { [weak self] _ in
-                guard let self else { return }; let text = self.recovered; self.recovered = ""
-                self.draft.clear(); self.input(text)
-            })
+        closeRead(); setupPanel.isHidden = false; height.constant = 410
+    }
+    @objc private func closeSetup() { setupPanel.isHidden = true; height.constant = 330 }
+    @objc private func pasteSetup() {
+        guard hasFullAccess, let data = UIPasteboard.general.string?.data(using: .utf8),
+              let connection = try? JSONDecoder().decode(Connection.self, from: data),
+              connection.valid, (try? connection.save()) != nil else {
+            status.text = "Invalid setup. Copy it from the Masri app."; return
         }
-        alert.addAction(UIAlertAction(title: "Cancel", style: .cancel)); present(alert, animated: true)
+        status.text = "Connection saved • type in Masri mode"; closeSetup()
+    }
+    @objc private func recoverEnglish() {
+        guard !recovered.isEmpty else { status.text = "No detached English draft"; return }
+        let text = recovered; recovered = ""; draft.clear(); closeSetup(); input(text)
     }
 }

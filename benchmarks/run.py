@@ -12,7 +12,12 @@ def main():
         'revisions':{'nllb':NLLB_REV,'marian':MARIAN_REV,'reverse':REVERSE_REV},
         'method':'20 authored synthetic pairs per direction; one reference; beam=4; emoji-preserving wrapper; cold load excluded; no native-speaker ratings',
         'systems':{}}
-    for label,forward,reverse in [('nllb','nllb','nllb'),('marian-pair','marian','reverse')]:
+    systems=[('nllb','nllb','nllb'),('marian-pair','marian','reverse'),('masrawy-pair','masrawy','reverse')]
+    if '--append-masrawy' in sys.argv:
+        report=json.loads((root/'results.json').read_text(encoding='utf-8'))
+        systems=systems[-1:]
+    report['revisions']['masrawy']=MASRAWY_REV
+    for label,forward,reverse in systems:
         print('Loading',label,flush=True); engine=Engine(forward,reverse)
         result={}
         for direction in ['en-arz','arz-en']:

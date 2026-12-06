@@ -62,8 +62,26 @@ targets:
             PrimaryLanguage: en-US
             PrefersRightToLeft: false
             RequestsOpenAccess: true
+  MasriTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - Tests
+      - Keyboard
+      - Shared
+    dependencies:
+      - target: Masri
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: personal.masri.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: $(BUILT_PRODUCTS_DIR)/Masri.app/Masri
+        BUNDLE_LOADER: $(TEST_HOST)
 schemes:
   Masri:
     build:
       targets:
         Masri: all
+    test:
+      targets:
+        - MasriTests

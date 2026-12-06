@@ -19,7 +19,7 @@ def create_app(engine=None,token=None):
     async def lifespan(app):
         if app.state.engine is None:
             from backend.engine import Engine
-            app.state.engine=Engine(os.environ.get('MASRI_FORWARD','nllb'),os.environ.get('MASRI_REVERSE','nllb'))
+            app.state.engine=Engine(os.environ.get('MASRI_FORWARD','masrawy'),os.environ.get('MASRI_REVERSE','reverse'))
         yield
         app.state.engine=None
     app=FastAPI(lifespan=lifespan,docs_url=None,redoc_url=None,openapi_url=None)
