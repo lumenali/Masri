@@ -1,0 +1,62 @@
+{
+  "synthetic_only": true,
+  "method": "Four additional authored idiomatic pairs, not in the selection corpus, actual HTTPS endpoint",
+  "rows": [
+    {
+      "source": "Forget it, it's not worth the hassle.",
+      "direction": "en-arz",
+      "status": 200,
+      "output": "انساه، مش مستاهل العناء.",
+      "seconds": 1.2707156
+    },
+    {
+      "source": "فكك، الموضوع مش مستاهل وجع الدماغ.",
+      "direction": "arz-en",
+      "status": 200,
+      "output": "Drop it, it's not worth the headache.",
+      "seconds": 0.9776538
+    },
+    {
+      "source": "I'm swamped. I'll text you later.",
+      "direction": "en-arz",
+      "status": 200,
+      "output": "أنا مضغوط أوي. هابعتلك بعدين.",
+      "seconds": 2.3844212
+    },
+    {
+      "source": "انا مزنوق، هبعتلك بعدين.",
+      "direction": "arz-en",
+      "status": 200,
+      "output": "I'm stuck, I'll send it to you later.",
+      "seconds": 0.9116443
+    },
+    {
+      "source": "I'm only teasing you 😂",
+      "direction": "en-arz",
+      "status": 200,
+      "output": "أنا بس بهزر معاك 😂",
+      "seconds": 0.6934362000000001
+    },
+    {
+      "source": "انا بنكشك بس 😂",
+      "direction": "arz-en",
+      "status": 200,
+      "output": "I'm just kidding with you 😂",
+      "seconds": 0.7555752000000002
+    },
+    {
+      "source": "Don't overthink it. It'll work out.",
+      "direction": "en-arz",
+      "status": 200,
+      "output": "ما تفكرش كتير. كله هيمشي تمام.",
+      "seconds": 1.9787524000000003
+    },
+    {
+      "source": "متشغلش بالك، هتتحل.",
+      "direction": "arz-en",
+      "status": 200,
+      "output": "Don't worry about it, it'll get sorted out.",
+      "seconds": 0.8930879999999998
+    }
+  ]
+}

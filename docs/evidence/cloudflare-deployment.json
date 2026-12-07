@@ -1,0 +1,22 @@
+{
+  "endpoint": "https://masri-translator.imalikassem.workers.dev",
+  "deployed_at": "2026-12-07T01:01:38.372Z",
+  "plan_verification": {
+    "checked_at": "2026-12-07T00:55:02.176514+00:00",
+    "workers_free": true,
+    "method": "user-confirmed Workers Free in dashboard"
+  },
+  "models": {
+    "en-arz": "gpt120",
+    "arz-en": "qwen27"
+  },
+  "observability": null,
+  "logs_disabled_verified": true,
+  "logpush": false,
+  "tail_consumers": [],
+  "token_in_app_or_repository": false,
+  "paid_fallback": false,
+  "ai_gateway": false,
+  "storage": "Quota totals and random pending-reservation IDs only, SQLite Durable Object",
+  "verification_scope": "Deployment settings read through Cloudflare API; Free plan evidenced by user-supplied dashboard screenshot, not billing API access."
+}

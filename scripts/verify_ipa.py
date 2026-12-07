@@ -14,6 +14,9 @@ def verify(path):
         ext=plistlib.loads(archive.read(extension+'Info.plist'))
         assert meta['CFBundleIdentifier']+'.' in ext['CFBundleIdentifier'], 'Extension ID is not nested under parent'
         assert meta['CFBundleSupportedPlatforms']==['iPhoneOS'],'App is not a device build'
+        for info in [meta,ext]:
+            assert not info.get('NSAppTransportSecurity',{}).get('NSAllowsArbitraryLoads',False),'Arbitrary HTTP loads must be disabled'
+            assert 'NSLocalNetworkUsageDescription' not in info,'Cloudflare IPA should not request Local Network access'
         declaration=ext['NSExtension']
         assert declaration['NSExtensionPointIdentifier']=='com.apple.keyboard-service'
         assert declaration['NSExtensionPrincipalClass'].endswith('.KeyboardViewController')
@@ -30,6 +33,8 @@ def verify(path):
                 assert size>=8;offset+=size
     return {'file':path.name,'sha256':hashlib.sha256(path.read_bytes()).hexdigest(),
             'app_id':meta['CFBundleIdentifier'],'extension_id':ext['CFBundleIdentifier'],
-            'architecture':'arm64','unsigned':True,'keyboard_embedded':True,'full_access_requested':True}
+            'architecture':'arm64','unsigned':True,'keyboard_embedded':True,'full_access_requested':True,
+            'arbitrary_http_loads_allowed':False,'local_network_permission_requested':False,
+            'version':meta.get('CFBundleShortVersionString'),'build':meta.get('CFBundleVersion')}
 
 if __name__=='__main__':print(json.dumps(verify(sys.argv[1]),indent=2))

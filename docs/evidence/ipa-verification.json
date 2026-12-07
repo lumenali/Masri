@@ -1,15 +1,19 @@
 {
   "file": "Masri-unsigned.ipa",
-  "sha256": "6447aa2a93438cae4fe860a9b457f90d3bd9a95f420f3e575000c1578f94767b",
+  "sha256": "cf6229714257b20271c46ebd6f64919e0a54b7035f25d591c65b222b33c733d9",
   "app_id": "personal.masri.app",
   "extension_id": "personal.masri.app.keyboard",
   "architecture": "arm64",
   "unsigned": true,
   "keyboard_embedded": true,
   "full_access_requested": true,
-  "build_commit": "9786d727521c51aeebbebb225d566a7d93b14912",
-  "run_url": "https://github.com/lumenali/Masri/actions/runs/47690096894",
-  "native_tests_passed": 12,
+  "arbitrary_http_loads_allowed": false,
+  "local_network_permission_requested": false,
+  "version": "1.0",
+  "build": "1",
+  "build_commit": "bb00fd723cf6c3730c772ff4099b72318d29a6d1",
+  "run_url": "https://github.com/lumenali/Masri/actions/runs/47726528022",
+  "native_tests_passed": 15,
   "native_tests_failed": 0,
   "physical_iphone_tested": false
 }

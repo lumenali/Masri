@@ -1,6 +1,10 @@
 # Third-party notices
 
-Masri application code is MIT-licensed. Model weights and dependencies keep their own licenses; this document does not relicense them. Model weights are downloaded separately during Windows setup, not included in the iPhone IPA or source archive.
+Masri application code is MIT-licensed. Model weights and dependencies keep their own licenses; this document does not relicense them. No model weights are included in the iPhone IPA or source archive.
+
+The current backend uses Cloudflare-hosted [OpenAI GPT-OSS 120B](https://developers.cloudflare.com/workers-ai/models/gpt-oss-120b/) forward and [Qwen 3.8 27B](https://developers.cloudflare.com/workers-ai/models/qwen3.8-27b/) reverse. Cloudflare hosts and executes those models; Masri does not redistribute or modify their weights. Their upstream terms and Cloudflare's service terms remain applicable. Comparison results also cover Meta Llama 3.1/3.3, M2M100 and Mistral Small. Follow each [Cloudflare model catalog entry](https://developers.cloudflare.com/workers-ai/models/) for model/provider terms. Wrangler and its runtime tools are installed separately by npm, with dependency notices in their distributions.
+
+The following models belong to the retained **historical Windows backend and research**, not the current Cloudflare runtime. Weights are downloaded separately only if that optional setup is run.
 
 - **NAMAA Team — Masrawy English to Egyptian Translator v2.9 (2025)**: [model and attribution](https://huggingface.co/NAMAA-Space/masrawy-english-to-egyptian-arabic-translator-v2.9), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Revision `f6bf1426711797f73f9a8f911406d75789897d22`. Derived from Helsinki-NLP/opus-mt-tc-big-en-ar. Masri changes the weight representation through local INT8 CTranslate2 conversion; no fine-tuning is performed. This notice supplies attribution and a link to the license. No endorsement by NAMAA is implied.
 - **miscovery — Arabic and Egyptian Arabic to English 77M**: [model, license and notice](https://huggingface.co/miscovery/arabic-egyptian-to-english-77m/tree/9c2202be825dc4ea6ce6f3529fe392a5df6ae986), Apache 2.0. Derived from Helsinki-NLP/opus-mt-ar-en. Masri converts the downloaded weights to INT8 locally. The downloader preserves available upstream `LICENSE` and `NOTICE` files in `models/reverse-source/`.

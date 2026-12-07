@@ -35,6 +35,8 @@ In the same forward test, Llama 3.3 produced “أنا مستنكف، أنا م�
 
 The selected engine is still fallible. “Are you kidding me?” became “إنت بتضحك عليا؟”, which can imply being mocked rather than merely being surprised; an Egyptian writer might prefer “إنت بتهزر؟”. English leaves gender ambiguous and outputs can assume it. Slang, sarcasm, transliterated Arabizi, relationship tone and code switching need broader testing. No independent native-speaker panel reviewed this set, no training-set overlap audit exists, and one authored reference penalizes valid alternatives. No claims of perfect dialect or gender handling are made.
 
+An additional [eight live HTTPS idiom/slang translations](../cloudflare/benchmarks/slang-smoke-results.json), from four new pairs outside the selection corpus, all returned successful responses. They also exposed a useful limitation: “انا مزنوق، هبعتلك بعدين” became “I'm stuck, I'll send it to you later,” losing the intended “I'm swamped / I'll text you later” sense. “فكك، الموضوع مش مستاهل وجع الدماغ” became the natural “Drop it, it's not worth the headache.” Successful HTTP responses do not establish correct meaning.
+
 ## Reproduce
 
 Use the guarded Cloudflare setup and explicit Free-plan check, then in `cloudflare/` run `npm.cmd run benchmark`. It resumes completed rows, saves only the authored synthetic examples, and stops under its local benchmark budget guard. Optional metric calculation uses the original benchmark Python environment: `..\.venv\Scripts\python.exe scripts/score.py`. Results can change because Cloudflare controls hosted model versions, capacity and inference infrastructure; there is no immutable hosted weight revision available here.
