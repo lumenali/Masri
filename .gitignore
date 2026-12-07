@@ -10,3 +10,9 @@ backend/masri-config.json
 *.ipa
 *.zip
 ios/Masri.xcodeproj/
+node_modules/
+.wrangler/
+.dev.vars*
+.env*
+cloudflare/connection.local.json
+cloudflare/deployment.local.json

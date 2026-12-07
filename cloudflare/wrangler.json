@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "masri-translator",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2026-12-06",
+  "workers_dev": true,
+  "preview_urls": false,
+  "send_metrics": false,
+  "logpush": false,
+  "observability": {
+    "enabled": false,
+    "logs": { "enabled": false, "invocation_logs": false },
+    "traces": { "enabled": false }
+  },
+  "ai": { "binding": "AI" },
+  "durable_objects": {
+    "bindings": [{ "name": "FREE_BUDGET", "class_name": "FreeBudget" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["FreeBudget"] }],
+  "vars": { "FREE_ONLY": "true", "ENABLED": "false" }
+}

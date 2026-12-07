@@ -8,13 +8,7 @@ struct Connection: Codable {
         guard let u = URL(string: endpoint), let host = u.host,
               u.user == nil, u.password == nil, u.query == nil, u.fragment == nil,
               u.path.isEmpty || u.path == "/" else { return nil }
-        if u.scheme == "https" { return u }
-        let parts = host.split(separator: ".").compactMap { Int($0) }
-        let local = parts.count == 4 && parts.allSatisfy { (0...255).contains($0) } &&
-            (parts[0] == 10 || (parts[0] == 192 && parts[1] == 168) ||
-             (parts[0] == 172 && (16...31).contains(parts[1])) ||
-             (parts[0] == 100 && (64...127).contains(parts[1])))
-        return u.scheme == "http" && local ? u : nil
+        return u.scheme == "https" && !host.isEmpty ? u : nil
     }
     var valid: Bool {
         url != nil && (24...128).contains(token.utf8.count) &&
@@ -51,13 +45,28 @@ protocol Translating {
     func translate(_ text: String, direction: String, connection: Connection) async throws -> String
 }
 
+enum TranslationServiceError: Error {
+    case unauthorized, quota, unavailable
+    var keyboardMessage: String {
+        switch self {
+        case .unauthorized: return "Check setup token • English kept"
+        case .quota: return "Free quota or rate limit reached • English kept • retry later"
+        case .unavailable: return "Service unavailable • English kept"
+        }
+    }
+}
+
 final class TranslationClient: Translating {
-    private let session: URLSession = {
+    private let session: URLSession
+    init(session: URLSession? = nil) {
+        self.session = session ?? Self.makeSession()
+    }
+    private static func makeSession() -> URLSession {
         let c = URLSessionConfiguration.ephemeral
         c.urlCache = nil; c.httpCookieStorage = nil; c.urlCredentialStorage = nil
         c.timeoutIntervalForRequest = 25; c.timeoutIntervalForResource = 30
         return URLSession(configuration: c, delegate: NoRedirect(), delegateQueue: nil)
-    }()
+    }
     private final class NoRedirect: NSObject, URLSessionTaskDelegate {
         func urlSession(_ session: URLSession, task: URLSessionTask,
             willPerformHTTPRedirection response: HTTPURLResponse, newRequest request: URLRequest,
@@ -71,8 +80,10 @@ final class TranslationClient: Translating {
         r.setValue("application/json", forHTTPHeaderField: "Content-Type")
         r.httpBody = try JSONSerialization.data(withJSONObject: ["text": text, "direction": direction])
         let (data, response) = try await session.data(for: r)
-        guard let response = response as? HTTPURLResponse, response.statusCode == 200,
-              data.count <= 8192,
+        guard let response = response as? HTTPURLResponse else { throw TranslationServiceError.unavailable }
+        if response.statusCode == 401 { throw TranslationServiceError.unauthorized }
+        if response.statusCode == 429 { throw TranslationServiceError.quota }
+        guard response.statusCode == 200, data.count <= 8192,
               let result = try JSONSerialization.jsonObject(with: data) as? [String: String],
               let output = result["text"], !output.isEmpty else { throw URLError(.badServerResponse) }
         return output

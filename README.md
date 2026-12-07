@@ -2,11 +2,11 @@
 
 A personal native iPhone keyboard: type English, pause, and get Egyptian Arabic in the conversation's actual message field. The original English stays in a small in-memory editor above the keys. **Masri never sends a message.**
 
-Swift + UIKit companion app and Custom Keyboard Extension; local Python/CTranslate2 translation on your Windows PC. No translation API keys, paid inference, hosting, analytics, history database, or translation cache. The keyboard has ordinary English mode without network access.
+Swift + UIKit companion app and Custom Keyboard Extension; HTTPS translation through your own Cloudflare Workers AI **Free** account. **Your Windows PC can be off.** No paid inference, subscription, always-on PC, analytics, conversation database or translation cache. Ordinary English typing works without network access. Translation text is processed by Cloudflare.
 
 ## Start here
 
-1. [Set up the Windows translator](docs/Windows-setup.md).
+1. [Connect the Cloudflare Free translator](docs/Cloudflare-setup.md).
 2. [Sign and install the unsigned IPA from Windows](docs/iPhone-install.md).
 3. Add Masri in iPhone keyboard settings, enable Full Access, and transfer the PC connection using the companion app's setup button.
 
@@ -25,19 +25,21 @@ The [GitHub Actions workflow](https://github.com/lumenali/Masri/actions/workflow
 
 ## Engine choice and limits
 
-Measured results selected **NAMAA Masrawy MarianMT** for English → Egyptian Arabic and **miscovery Egyptian Arabic MarianMT 77M** for Egyptian Arabic → English. NLLB-200 and another Egyptian Marian fine-tune were actually run as comparators. See the [research and benchmark report](docs/Research-and-benchmark.md), [all raw predictions](benchmarks/results.json), and [test scope](docs/Testing.md).
+Live tests selected **Cloudflare-hosted GPT-OSS 120B** for English → Egyptian Arabic and **Qwen 3.8 27B** for Egyptian Arabic → English, with a translation-only JSON prompt. Llama 3.3 70B, Llama 3.1 8B, Mistral Small 24B and the M2M100 translation baseline were also evaluated. Gemma's configured model returned an access error and was excluded. See the [Cloudflare benchmark report](docs/Cloudflare-benchmark.md), [raw synthetic predictions](cloudflare/benchmarks/results.json), and [test scope](docs/Testing.md).
 
-Egyptian style improves substantially over the evaluated alternatives, but gender, slang, idioms, Arabizi and code switching can still be wrong. English often leaves gender ambiguous; these models can invent it. Review the translated field before sending.
+Gender, slang, idioms, Arabizi and code switching can still be wrong. Review the translated field before sending. Exact emoji graphemes and original line boundaries are preserved outside model generation. The keyboard's existing English-draft ownership and no-send behavior remain intact.
 
-The models are **not embedded in the keyboard**. On-device translation was evaluated as a deployment option, but no reliable on-device Egyptian engine was established within the keyboard extension's constrained process. The forward and reverse INT8 model binaries alone are roughly 234 MiB and 75 MiB, before tokenizers, activations and runtime. Apple does not publish one universal keyboard memory allowance. No iPhone memory profile or on-device success is claimed.
+Cloudflare Free provides 10,000 AI neurons per day across the account and stops inference when exhausted; it does not automatically upgrade to Paid. Masri additionally enforces an 8,000-neuron reservation budget, at most 500 translation requests per UTC day and 20 per minute. Successful calls reconcile reservations against Cloudflare's reported numerical usage with a margin; failures keep their full reservation. Other account usage can exhaust the provider allowance earlier. At a limit, English remains editable; there is no retry loop, alternate paid model or paid API fallback. Keep this account on **Workers Free**; a domain's Free plan is unrelated. [Cost boundary and limitations](docs/Cloudflare-setup.md#free-plan-boundary).
 
-Your Windows PC must be awake, running the service and reachable. Home Wi-Fi is the straightforward setup; mobile data cannot reach a private LAN address. A private VPN or an HTTPS endpoint you operate is an optional remote-access route. No public port forwarding is required or recommended. Basic HTTP is unencrypted on the LAN; use only a trusted LAN or an encrypted private network.
+The original local MarianMT/NLLB investigation remains available as [historical research](docs/Research-and-benchmark.md). The old Windows backend is retained for research; the new IPA accepts HTTPS origins only. No model is embedded in the iOS keyboard and no on-device inference is claimed.
 
 ## Privacy
 
-Masri sends only the active English draft or explicitly copied text to your configured PC. Runtime inference is local and offline after model downloads. Drafts, results and requests are transient in process memory. No conversation is intentionally written to disk, logs, metrics, crash reports, model training, or cloud services by Masri. Windows/iOS can page memory or create system diagnostics; Masri cannot guarantee forensic erasure. Your messaging app, clipboard and any proxy/VPN you choose have their own behavior.
+Masri sends only the active English draft or explicitly copied text over HTTPS to the configured Worker. Drafts and read results remain in process memory and clear when the keyboard closes. The Worker uses a direct, stateless Workers AI binding, with no AI Gateway, content cache, analytics SDK, request-body logs or conversation storage. Workers Logs, invocation logs, traces, Logpush and preview URLs are explicitly disabled and the deployment script verifies those settings.
 
-Only endpoint and random token are saved in separate app/extension Keychains. There is no App Group entitlement, shared conversation container, third-party SDK, conversation backup, HTTP response cache, cookie jar or analytics. Connection setup is explicitly copied to a local-only pasteboard item with a two-minute expiry. The backend config and downloaded model weights are ignored by Git.
+The SQLite Durable Object stores only quota totals, a UTC date/minute, and random pending-reservation identifiers. It never receives text, prompts, generated output, endpoint tokens or IPs. Cloudflare [states zero content retention for standard stateless inference and no training on content](https://developers.cloudflare.com/workers-ai/platform/data-usage/), with operational metadata and security/legal exceptions. This is a cloud processor, not a local-only privacy guarantee. Your conversation app, clipboard and operating system have their own retention behavior.
+
+The endpoint uses a random 256-bit bearer token. Only its SHA-256 hash is deployed as a Worker secret; the phone saves the token and HTTPS origin in each target's Keychain. No Cloudflare administrative credential is embedded in the IPA or Worker. Setup transfer remains an explicit local-only clipboard item with a two-minute expiry. Local connection files are ignored by Git and excluded from the source archive. No App Group entitlement is used.
 
 ## Build and cost
 
@@ -45,4 +47,6 @@ The public repository uses standard `macos-15` GitHub runners with a 15-minute t
 
 Free Apple signing needs periodic renewal; it is not a permanent install. Account/device limitations and the keyboard extension matter: [installation notes](docs/iPhone-install.md).
 
-Development: Python 3.11 x64 on Windows; `scripts/Setup-Windows.ps1 -Benchmark` installs test tools and comparison models, then `.venv\Scripts\python -m pytest backend/tests -q` and `.venv\Scripts\python -m benchmarks.run`. On macOS, `cd ios && xcodegen generate`, then build/test the `Masri` scheme. The generated project is reproducible from `ios/project.yml`.
+Development of the historical Windows backend: Python 3.11 x64; `scripts/Setup-Windows.ps1 -Benchmark` installs test tools and comparison models, then `.venv\Scripts\python -m pytest backend/tests -q` and `.venv\Scripts\python -m benchmarks.run`. On macOS, `cd ios && xcodegen generate`, then build/test the `Masri` scheme. The generated project is reproducible from `ios/project.yml`.
+
+Cloudflare development: Node 24, `cd cloudflare`, `npm ci`, `npm test`. Deployment is manual and guarded by an explicit Free-plan check; see [the setup guide](docs/Cloudflare-setup.md).

@@ -26,7 +26,7 @@ final class TestKeyboard: KeyboardViewController {
     override var textDocumentProxy: UITextDocumentProxy { proxy }
     override var fullAccessAvailable: Bool { allow }
     override var configuredConnection: Connection? {
-        Connection(endpoint: "http://192.168.1.2:8765", token: String(repeating: "x", count: 32))
+        Connection(endpoint: "https://masri.example", token: String(repeating: "x", count: 32))
     }
 }
 final class TranslatorStub: Translating {

@@ -1,0 +1,13 @@
+{
+  "name": "masri-cloudflare",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check-plan": "node scripts/manage.mjs check-plan",
+    "benchmark": "node scripts/benchmark.mjs",
+    "deploy": "node scripts/manage.mjs deploy",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "devDependencies": { "wrangler": "4.171.0" }
+}

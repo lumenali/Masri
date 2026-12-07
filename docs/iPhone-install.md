@@ -40,15 +40,15 @@ Masri deliberately has no App Group, iCloud, push notification or paid capabilit
 
 ## Enable and connect the keyboard
 
-1. Complete the [Windows setup](Windows-setup.md) and keep the backend running.
-2. Open the installed **Masri** app. Enter your PC's endpoint/token, tap **Test PC translation**, and allow Local Network access if asked.
+1. Complete the [Cloudflare setup](Cloudflare-setup.md). The deployed Worker runs without your PC.
+2. Open the installed **Masri** app. Enter the HTTPS Worker endpoint and private token, then tap **Test translation**.
 3. In iPhone Settings: **General → Keyboard → Keyboards → Add New Keyboard → Masri**.
-4. Tap the added Masri keyboard and enable **Allow Full Access**. Network translation and explicit clipboard reading require it; ordinary English typing does not.
+4. Tap the added Masri keyboard and enable **Allow Full Access**. Cloudflare translation and explicit clipboard reading require it; ordinary English typing does not.
 5. Return to the Masri app and tap **Save & copy keyboard setup**.
 6. Focus a message or the app's practice field, use the globe to select Masri, then **⚙ → Paste setup**. Approve iOS paste permission if asked. Do this within two minutes of copying setup.
 7. Switch to **Masri مصري**, type a short English sentence and pause. Confirm the real field changes to Arabic and the EN strip retains the source. Do not send until you have reviewed the text.
 
-No app-group entitlement needs to survive re-signing. The app and extension each use their own default Keychain access group supplied by the signer. Reinstalling or changing signing identities can lose connection settings; repeat the copy/paste setup.
+This version uses HTTPS only and no Local Network or arbitrary-load exceptions. No app-group entitlement needs to survive re-signing. The app and extension each use their own default Keychain access group supplied by the signer. Reinstalling or changing signing identities can lose connection settings; repeat the copy/paste setup.
 
 ## Device acceptance check
 
@@ -59,7 +59,7 @@ Try the following in the Masri practice field, Notes, Messages, and your chosen 
 - Toggle English to recover the source. Start a fresh Masri draft; wait for Arabic, then tap Keep. Confirm no message was sent.
 - Copy an Egyptian Arabic received message, tap Read copy and read the English panel. Confirm your outgoing field did not change.
 - Move the host cursor/select text/change conversation while a request is running. Confirm automatic replacement stops and unrelated text is untouched.
-- Stop the PC service. Confirm English remains editable and a retry status appears; regular English mode still works without Full Access.
+- Disable internet or use an invalid token temporarily. Confirm English stays editable and an error appears; restore setup. Regular English mode still works without Full Access. A quota error must keep the English draft, with no automatic retry.
 - Check light/dark appearance and portrait/landscape. Hide the keyboard, reopen, and confirm the in-memory source/read panel have cleared.
 
 Secure password fields and phone/name phone pads use Apple's keyboard, and apps can reject custom keyboards completely. Masri cannot read received conversations, monitor chat history, recover a draft after extension termination, reliably infer whether you pressed the host Send button, or guarantee unlimited document context. It only manages the short draft it created. See [Apple's custom keyboard interface rules](https://developer.apple.com/documentation/uikit/configuring-a-custom-keyboard-interface) and [proxy editing APIs](https://developer.apple.com/documentation/uikit/handling-text-interactions-in-custom-keyboards).

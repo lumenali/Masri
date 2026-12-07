@@ -1,0 +1,30 @@
+{
+  "tested_at": "2026-12-07T01:02:45.862Z",
+  "endpoint": "https://masri-translator.imalikassem.workers.dev",
+  "synthetic_only": true,
+  "rows": [
+    {
+      "text": "Where are you now? 😂",
+      "direction": "en-arz",
+      "output": "أنت فين دلوقتي؟ 😂",
+      "seconds": 0.767
+    },
+    {
+      "text": "وحشتني اوي ❤️",
+      "direction": "arz-en",
+      "output": "I miss you so much ❤️",
+      "seconds": 0.821
+    },
+    {
+      "text": "Hi 👨‍👩‍👧‍👦 👍🏽\nHow are you?",
+      "direction": "en-arz",
+      "output": "هاي 👨‍👩‍👧‍👦 👍🏽\nإزيك؟",
+      "seconds": 0.828
+    }
+  ],
+  "checks": [
+    "unauthenticated requests rejected",
+    "authenticated HTTPS health ready",
+    "both real directions, exact emoji and line breaks, no HTTP caching, invalid-input redaction"
+  ]
+}

@@ -1,0 +1,4284 @@
+{
+  "date": "2026-12-07T00:55:05.307Z",
+  "plan_verification": {
+    "checked_at": "2026-12-07T00:55:02.176514+00:00",
+    "workers_free": true,
+    "method": "user-confirmed Workers Free in dashboard"
+  },
+  "method": "20 authored synthetic pairs, both directions; same production JSON prompt/emoji wrapper; temperature 0; max output 512; one reference; no native-speaker ratings; one call per sample; failed outputs count as empty in metrics",
+  "systems": {
+    "llama70": {
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "directions": {
+        "en-arz": [
+          {
+            "source": "How are you?",
+            "reference": "عامل ايه؟",
+            "tag": "greeting",
+            "output": "إزيك؟",
+            "seconds": 2.833,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 195,
+              "completion_tokens": 10,
+              "total_tokens": 205,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 7.24824857711792
+            }
+          },
+          {
+            "source": "Where are you now?",
+            "reference": "انت فين دلوقتي؟",
+            "tag": "everyday",
+            "output": "فين انت دلوقتي؟",
+            "seconds": 0.677,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 196,
+              "completion_tokens": 13,
+              "total_tokens": 209,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 7.8893327713012695
+            }
+          },
+          {
+            "source": "I'm on my way. I'll be there in ten minutes.",
+            "reference": "انا في السكة. هوصل كمان عشر دقايق.",
+            "tag": "everyday",
+            "output": "انا جاي. هكون هناك في عشر دقايق",
+            "seconds": 0.683,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 204,
+              "completion_tokens": 19,
+              "total_tokens": 223,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 9.33150577545166
+            }
+          },
+          {
+            "source": "I don't feel like going out today.",
+            "reference": "مش جايلي نفس اخرج النهارده.",
+            "tag": "informal",
+            "output": "ميش عايز أروح برا اليوم",
+            "seconds": 4.499,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 199,
+              "completion_tokens": 17,
+              "total_tokens": 216,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 8.788557052612305
+            }
+          },
+          {
+            "source": "No worries, take your time.",
+            "reference": "ولا يهمك، خد راحتك.",
+            "tag": "idiom",
+            "output": "مفيش مشكلة، خذ وقتك",
+            "seconds": 0.56,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 197,
+              "completion_tokens": 17,
+              "total_tokens": 214,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 8.735221862792969
+            }
+          },
+          {
+            "source": "Are you kidding me? 😂",
+            "reference": "انت بتهزر معايا؟ 😂",
+            "tag": "slang-emoji",
+            "output": "بتعرف ايه؟ 😂",
+            "seconds": 0.422,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 196,
+              "completion_tokens": 12,
+              "total_tokens": 208,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 7.684527397155762
+            }
+          },
+          {
+            "source": "That was really cool! 🔥",
+            "reference": "ده كان جامد اوي! 🔥",
+            "tag": "slang-emoji",
+            "output": "ده كان جداً كول! 🔥",
+            "seconds": 0.707,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 196,
+              "completion_tokens": 13,
+              "total_tokens": 209,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 7.8893327713012695
+            }
+          },
+          {
+            "source": "I miss you so much ❤️",
+            "reference": "وحشتني اوي ❤️",
+            "tag": "affection",
+            "output": "أنا مشتاق لك جدا ❤️",
+            "seconds": 0.456,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 196,
+              "completion_tokens": 13,
+              "total_tokens": 209,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 7.8893327713012695
+            }
+          },
+          {
+            "source": "Don't forget to call me when you get home.",
+            "reference": "متنساش تكلمني لما توصل البيت.",
+            "tag": "negation",
+            "output": "ما تنساش تتصل بي لما توصل البيت",
+            "seconds": 0.663,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 201,
+              "completion_tokens": 19,
+              "total_tokens": 220,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 9.251502990722656
+            }
+          },
+          {
+            "source": "I can't come tomorrow, sorry.",
+            "reference": "مش هقدر اجي بكرة، معلش.",
+            "tag": "negation",
+            "output": "ميشفعش بكرة، آسف",
+            "seconds": 0.549,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 198,
+              "completion_tokens": 15,
+              "total_tokens": 213,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 8.352278709411621
+            }
+          },
+          {
+            "source": "Can you send me the location on WhatsApp?",
+            "reference": "ممكن تبعتلي اللوكيشن على واتساب؟",
+            "tag": "code-switch",
+            "output": "ممكن ترسللي الموقع على الواتساب؟",
+            "seconds": 1.479,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 200,
+              "completion_tokens": 17,
+              "total_tokens": 217,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 8.815224647521973
+            }
+          },
+          {
+            "source": "Let's grab something to eat after work.",
+            "reference": "يلا ناكل حاجة بعد الشغل.",
+            "tag": "informal",
+            "output": "خدنا حاجة ناكلها بعد الشغل",
+            "seconds": 0.632,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 199,
+              "completion_tokens": 18,
+              "total_tokens": 217,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 8.993362426757812
+            }
+          },
+          {
+            "source": "I'm just joking, don't be upset.",
+            "reference": "انا بهزر بس، متزعلش.",
+            "tag": "tone",
+            "output": "انا بس متكلم على الهزل، متتضيعش",
+            "seconds": 0.941,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 200,
+              "completion_tokens": 20,
+              "total_tokens": 220,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 9.42963981628418
+            }
+          },
+          {
+            "source": "How much is this? It's too expensive.",
+            "reference": "ده بكام؟ غالي اوي.",
+            "tag": "shopping",
+            "output": "كم ده؟ ده غالي اوى",
+            "seconds": 0.625,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 200,
+              "completion_tokens": 14,
+              "total_tokens": 214,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 8.20080852508545
+            }
+          },
+          {
+            "source": "Wait a second, the internet is slow.",
+            "reference": "استنى ثانية، النت بطيء.",
+            "tag": "everyday",
+            "output": "استنى ثانيه، الانترنت بطيء",
+            "seconds": 0.569,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 199,
+              "completion_tokens": 17,
+              "total_tokens": 216,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 8.788557052612305
+            }
+          },
+          {
+            "source": "Honestly, I don't understand what you mean.",
+            "reference": "بصراحة مش فاهم قصدك ايه.",
+            "tag": "informal",
+            "output": "بصراحة، مافهمتش إيه اللي بتقول",
+            "seconds": 0.731,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 200,
+              "completion_tokens": 21,
+              "total_tokens": 221,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 9.634445190429688
+            }
+          },
+          {
+            "source": "See you at 8, don't be late!",
+            "reference": "اشوفك الساعة 8، متتأخرش!",
+            "tag": "numbers",
+            "output": "هنشوفك الساعة 8، متتأخرش",
+            "seconds": 0.891,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 202,
+              "completion_tokens": 21,
+              "total_tokens": 223,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 9.68778133392334
+            }
+          },
+          {
+            "source": "Good night 😴\nTalk to you tomorrow.",
+            "reference": "تصبح على خير 😴\nاكلمك بكرة.",
+            "tag": "multiline-emoji",
+            "output": "طيب بالك ليلة سعيدة 😴\nهتكلمك بكرة",
+            "seconds": 0.774,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 198,
+              "completion_tokens": 22,
+              "total_tokens": 220,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 9.78591537475586
+            }
+          },
+          {
+            "source": "I'm exhausted, I need to sleep.",
+            "reference": "انا هلكان، محتاج انام.",
+            "tag": "slang",
+            "output": "أنا مستنكف، أنا محتاج أنام",
+            "seconds": 0.624,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 199,
+              "completion_tokens": 19,
+              "total_tokens": 218,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 9.19816780090332
+            }
+          },
+          {
+            "source": "Whatever you want, I'm fine with it.",
+            "reference": "اللي انت عايزه، انا معنديش مانع.",
+            "tag": "informal",
+            "output": "ايه اللي انت عايزه انا مبيتفرقش",
+            "seconds": 0.824,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 200,
+              "completion_tokens": 22,
+              "total_tokens": 222,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 9.839250564575195
+            }
+          }
+        ],
+        "arz-en": [
+          {
+            "source": "عامل ايه؟",
+            "reference": "How are you?",
+            "tag": "greeting",
+            "output": "What's up?",
+            "seconds": 0.592,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 180,
+              "completion_tokens": 10,
+              "total_tokens": 190,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.848233699798584
+            }
+          },
+          {
+            "source": "انت فين دلوقتي؟",
+            "reference": "Where are you now?",
+            "tag": "everyday",
+            "output": "Where are you now?",
+            "seconds": 0.532,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 182,
+              "completion_tokens": 11,
+              "total_tokens": 193,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 7.106374263763428
+            }
+          },
+          {
+            "source": "انا في السكة. هوصل كمان عشر دقايق.",
+            "reference": "I'm on my way. I'll be there in ten minutes.",
+            "tag": "everyday",
+            "output": "I'm on the road. It'll take another ten minutes.",
+            "seconds": 0.662,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 189,
+              "completion_tokens": 19,
+              "total_tokens": 208,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 8.931490898132324
+            }
+          },
+          {
+            "source": "مش جايلي نفس اخرج النهارده.",
+            "reference": "I don't feel like going out today.",
+            "tag": "informal",
+            "output": "I'm not in the mood to go out today.",
+            "seconds": 0.609,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 184,
+              "completion_tokens": 17,
+              "total_tokens": 201,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 8.388542175292969
+            }
+          },
+          {
+            "source": "ولا يهمك، خد راحتك.",
+            "reference": "No worries, take your time.",
+            "tag": "idiom",
+            "output": "Don't worry, take it easy.",
+            "seconds": 1.143,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 184,
+              "completion_tokens": 14,
+              "total_tokens": 198,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 7.774126052856445
+            }
+          },
+          {
+            "source": "انت بتهزر معايا؟ 😂",
+            "reference": "Are you kidding me? 😂",
+            "tag": "slang-emoji",
+            "output": "Are you kidding me? 😂",
+            "seconds": 0.539,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 182,
+              "completion_tokens": 11,
+              "total_tokens": 193,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 7.106374263763428
+            }
+          },
+          {
+            "source": "ده كان جامد اوي! 🔥",
+            "reference": "That was really cool! 🔥",
+            "tag": "slang-emoji",
+            "output": "This was so cool! 🔥",
+            "seconds": 0.451,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 182,
+              "completion_tokens": 11,
+              "total_tokens": 193,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 7.106374263763428
+            }
+          },
+          {
+            "source": "وحشتني اوي ❤️",
+            "reference": "I miss you so much ❤️",
+            "tag": "affection",
+            "output": "You scared me so much ❤️",
+            "seconds": 0.517,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 180,
+              "completion_tokens": 11,
+              "total_tokens": 191,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 7.053039073944092
+            }
+          },
+          {
+            "source": "متنساش تكلمني لما توصل البيت.",
+            "reference": "Don't forget to call me when you get home.",
+            "tag": "negation",
+            "output": "Don't forget to talk to me when you get home.",
+            "seconds": 0.692,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 188,
+              "completion_tokens": 18,
+              "total_tokens": 206,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 8.700017929077148
+            }
+          },
+          {
+            "source": "مش هقدر اجي بكرة، معلش.",
+            "reference": "I can't come tomorrow, sorry.",
+            "tag": "negation",
+            "output": "I won't be able to come tomorrow, sorry.",
+            "seconds": 0.606,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 185,
+              "completion_tokens": 17,
+              "total_tokens": 202,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 8.415209770202637
+            }
+          },
+          {
+            "source": "ممكن تبعتلي اللوكيشن على واتساب؟",
+            "reference": "Can you send me the location on WhatsApp?",
+            "tag": "code-switch",
+            "output": "Can you send me the location on WhatsApp?",
+            "seconds": 0.684,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 188,
+              "completion_tokens": 15,
+              "total_tokens": 203,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 8.085601806640625
+            }
+          },
+          {
+            "source": "يلا ناكل حاجة بعد الشغل.",
+            "reference": "Let's grab something to eat after work.",
+            "tag": "informal",
+            "output": "Let's eat something after work.",
+            "seconds": 0.558,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 184,
+              "completion_tokens": 13,
+              "total_tokens": 197,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 7.5693206787109375
+            }
+          },
+          {
+            "source": "انا بهزر بس، متزعلش.",
+            "reference": "I'm just joking, don't be upset.",
+            "tag": "tone",
+            "output": "I'm just kidding, don't get upset.",
+            "seconds": 0.667,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 184,
+              "completion_tokens": 16,
+              "total_tokens": 200,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 8.183736801147461
+            }
+          },
+          {
+            "source": "ده بكام؟ غالي اوي.",
+            "reference": "How much is this? It's too expensive.",
+            "tag": "shopping",
+            "output": "How much is it? It's very expensive.",
+            "seconds": 0.638,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 183,
+              "completion_tokens": 16,
+              "total_tokens": 199,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 8.157069206237793
+            }
+          },
+          {
+            "source": "استنى ثانية، النت بطيء.",
+            "reference": "Wait a second, the internet is slow.",
+            "tag": "everyday",
+            "output": "Wait a second, the internet is slow.",
+            "seconds": 0.581,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 185,
+              "completion_tokens": 15,
+              "total_tokens": 200,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 8.005599021911621
+            }
+          },
+          {
+            "source": "بصراحة مش فاهم قصدك ايه.",
+            "reference": "Honestly, I don't understand what you mean.",
+            "tag": "informal",
+            "output": "Honestly, I don't understand what you mean.",
+            "seconds": 0.604,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 186,
+              "completion_tokens": 16,
+              "total_tokens": 202,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 8.237071990966797
+            }
+          },
+          {
+            "source": "اشوفك الساعة 8، متتأخرش!",
+            "reference": "See you at 8, don't be late!",
+            "tag": "numbers",
+            "output": "See you at 8, don't be late!",
+            "seconds": 0.69,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 189,
+              "completion_tokens": 17,
+              "total_tokens": 206,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 8.521880149841309
+            }
+          },
+          {
+            "source": "تصبح على خير 😴\nاكلمك بكرة.",
+            "reference": "Good night 😴\nTalk to you tomorrow.",
+            "tag": "multiline-emoji",
+            "output": "Have a good night 😴\nI'll talk to you tomorrow",
+            "seconds": 0.568,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 186,
+              "completion_tokens": 17,
+              "total_tokens": 203,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 8.441877365112305
+            }
+          },
+          {
+            "source": "انا هلكان، محتاج انام.",
+            "reference": "I'm exhausted, I need to sleep.",
+            "tag": "slang",
+            "output": "I'm exhausted, I need to sleep.",
+            "seconds": 0.641,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 185,
+              "completion_tokens": 15,
+              "total_tokens": 200,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 8.005599021911621
+            }
+          },
+          {
+            "source": "اللي انت عايزه، انا معنديش مانع.",
+            "reference": "Whatever you want, I'm fine with it.",
+            "tag": "informal",
+            "output": "Whatever you want, I have no problem with it.",
+            "seconds": 0.595,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 189,
+              "completion_tokens": 17,
+              "total_tokens": 206,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 8.521880149841309
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "en-arz": {
+          "samples": 20,
+          "errors": 0,
+          "chrF++": 33.625276969100064,
+          "BLEU": 6.072631514625917,
+          "median_seconds": 0.68
+        },
+        "arz-en": {
+          "samples": 20,
+          "errors": 0,
+          "chrF++": 70.08651212993817,
+          "BLEU": 53.70101095355654,
+          "median_seconds": 0.605
+        }
+      }
+    },
+    "llama8": {
+      "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+      "directions": {
+        "en-arz": [
+          {
+            "source": "How are you?",
+            "reference": "عامل ايه؟",
+            "tag": "greeting",
+            "output": "كيفك؟",
+            "seconds": 0.191,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 195,
+              "completion_tokens": 10,
+              "total_tokens": 205,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.151797890663147
+            }
+          },
+          {
+            "source": "Where are you now?",
+            "reference": "انت فين دلوقتي؟",
+            "tag": "everyday",
+            "output": "أين أنت دلوقتي؟",
+            "seconds": 0.211,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 196,
+              "completion_tokens": 14,
+              "total_tokens": 210,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.2953877449035645
+            }
+          },
+          {
+            "source": "I'm on my way. I'll be there in ten minutes.",
+            "reference": "انا في السكة. هوصل كمان عشر دقايق.",
+            "tag": "everyday",
+            "output": "بقاً عايز أتجوز. هتكون هناك في عشر دقايق.",
+            "seconds": 0.293,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 204,
+              "completion_tokens": 29,
+              "total_tokens": 233,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.851353645324707
+            }
+          },
+          {
+            "source": "I don't feel like going out today.",
+            "reference": "مش جايلي نفس اخرج النهارده.",
+            "tag": "informal",
+            "output": "مش هتروحش اليوم.",
+            "seconds": 0.306,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 199,
+              "completion_tokens": 14,
+              "total_tokens": 213,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.3077435493469238
+            }
+          },
+          {
+            "source": "No worries, take your time.",
+            "reference": "ولا يهمك، خد راحتك.",
+            "tag": "idiom",
+            "output": "لا مشكلة، تاخد وقتك.",
+            "seconds": 0.291,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 197,
+              "completion_tokens": 17,
+              "total_tokens": 214,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.4041098356246948
+            }
+          },
+          {
+            "source": "Are you kidding me? 😂",
+            "reference": "انت بتهزر معايا؟ 😂",
+            "tag": "slang-emoji",
+            "output": "تخديشك؟ 😂",
+            "seconds": 0.429,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 196,
+              "completion_tokens": 12,
+              "total_tokens": 208,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.2256522178649902
+            }
+          },
+          {
+            "source": "That was really cool! 🔥",
+            "reference": "ده كان جامد اوي! 🔥",
+            "tag": "slang-emoji",
+            "output": "كويس جداً! 🔥",
+            "seconds": 0.199,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 196,
+              "completion_tokens": 11,
+              "total_tokens": 207,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.1907843351364136
+            }
+          },
+          {
+            "source": "I miss you so much ❤️",
+            "reference": "وحشتني اوي ❤️",
+            "tag": "affection",
+            "output": "أنا بشتاقلك كتير ❤️",
+            "seconds": 0.192,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 196,
+              "completion_tokens": 15,
+              "total_tokens": 211,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.3302556276321411
+            }
+          },
+          {
+            "source": "Don't forget to call me when you get home.",
+            "reference": "متنساش تكلمني لما توصل البيت.",
+            "tag": "negation",
+            "output": "لا تنسى تلاقي في البيت وتراسلي.",
+            "seconds": 0.356,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 201,
+              "completion_tokens": 21,
+              "total_tokens": 222,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.5600553750991821
+            }
+          },
+          {
+            "source": "I can't come tomorrow, sorry.",
+            "reference": "مش هقدر اجي بكرة، معلش.",
+            "tag": "negation",
+            "output": "لا أستطيع أكون غدًا، معذورًا.",
+            "seconds": 0.288,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 198,
+              "completion_tokens": 22,
+              "total_tokens": 220,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.5825674533843994
+            }
+          },
+          {
+            "source": "Can you send me the location on WhatsApp?",
+            "reference": "ممكن تبعتلي اللوكيشن على واتساب؟",
+            "tag": "code-switch",
+            "output": "تقدمني الموقع على واتساب؟",
+            "seconds": 0.433,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 200,
+              "completion_tokens": 15,
+              "total_tokens": 215,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.3467298746109009
+            }
+          },
+          {
+            "source": "Let's grab something to eat after work.",
+            "reference": "يلا ناكل حاجة بعد الشغل.",
+            "tag": "informal",
+            "output": "نحنا ناخد شئ تاني بعد عمله",
+            "seconds": 0.4,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 199,
+              "completion_tokens": 19,
+              "total_tokens": 218,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.4820826053619385
+            }
+          },
+          {
+            "source": "I'm just joking, don't be upset.",
+            "reference": "انا بهزر بس، متزعلش.",
+            "tag": "tone",
+            "output": "ما بس كده، ما تشتكيش",
+            "seconds": 0.443,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 200,
+              "completion_tokens": 16,
+              "total_tokens": 216,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.3815977573394775
+            }
+          },
+          {
+            "source": "How much is this? It's too expensive.",
+            "reference": "ده بكام؟ غالي اوي.",
+            "tag": "shopping",
+            "output": "كم هاد؟ هيكفي غالي.",
+            "seconds": 0.206,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 200,
+              "completion_tokens": 16,
+              "total_tokens": 216,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.3815977573394775
+            }
+          },
+          {
+            "source": "Wait a second, the internet is slow.",
+            "reference": "استنى ثانية، النت بطيء.",
+            "tag": "everyday",
+            "output": "تنتظر ثانية، إنترنتنا بيكون سريع.",
+            "seconds": 0.439,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 199,
+              "completion_tokens": 21,
+              "total_tokens": 220,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.5518182516098022
+            }
+          },
+          {
+            "source": "Honestly, I don't understand what you mean.",
+            "reference": "بصراحة مش فاهم قصدك ايه.",
+            "tag": "informal",
+            "output": "بالفعل ما فهمت ما تقولين.",
+            "seconds": 0.224,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 200,
+              "completion_tokens": 17,
+              "total_tokens": 217,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.4164655208587646
+            }
+          },
+          {
+            "source": "See you at 8, don't be late!",
+            "reference": "اشوفك الساعة 8، متتأخرش!",
+            "tag": "numbers",
+            "output": "تاني في 8، مش عاجل!",
+            "seconds": 0.261,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 202,
+              "completion_tokens": 17,
+              "total_tokens": 219,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.4247026443481445
+            }
+          },
+          {
+            "source": "Good night 😴\nTalk to you tomorrow.",
+            "reference": "تصبح على خير 😴\nاكلمك بكرة.",
+            "tag": "multiline-emoji",
+            "output": "ليلة سعيدة 😴\nنقلك في الغد.",
+            "seconds": 0.196,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 198,
+              "completion_tokens": 18,
+              "total_tokens": 216,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.4430961608886719
+            }
+          },
+          {
+            "source": "I'm exhausted, I need to sleep.",
+            "reference": "انا هلكان، محتاج انام.",
+            "tag": "slang",
+            "output": "انا مشغول، احتاج نوم.",
+            "seconds": 0.331,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 199,
+              "completion_tokens": 17,
+              "total_tokens": 216,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.4123469591140747
+            }
+          },
+          {
+            "source": "Whatever you want, I'm fine with it.",
+            "reference": "اللي انت عايزه، انا معنديش مانع.",
+            "tag": "informal",
+            "output": "كُل شَيءِ ما تَريدين، أنا راضي",
+            "seconds": 0.483,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 200,
+              "completion_tokens": 23,
+              "total_tokens": 223,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.625672459602356
+            }
+          }
+        ],
+        "arz-en": [
+          {
+            "source": "عامل ايه؟",
+            "reference": "How are you?",
+            "tag": "greeting",
+            "output": "What's up?",
+            "seconds": 0.243,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 180,
+              "completion_tokens": 10,
+              "total_tokens": 190,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.0900194644927979
+            }
+          },
+          {
+            "source": "انت فين دلوقتي؟",
+            "reference": "Where are you now?",
+            "tag": "everyday",
+            "output": "What's up now?",
+            "seconds": 0.238,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 182,
+              "completion_tokens": 11,
+              "total_tokens": 193,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.1331243515014648
+            }
+          },
+          {
+            "source": "انا في السكة. هوصل كمان عشر دقايق.",
+            "reference": "I'm on my way. I'll be there in ten minutes.",
+            "tag": "everyday",
+            "output": "I'm on the train. It will arrive in another ten minutes.",
+            "seconds": 0.265,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 189,
+              "completion_tokens": 20,
+              "total_tokens": 209,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.4757647514343262
+            }
+          },
+          {
+            "source": "مش جايلي نفس اخرج النهارده.",
+            "reference": "I don't feel like going out today.",
+            "tag": "informal",
+            "output": "I'm not going out today.",
+            "seconds": 0.389,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 184,
+              "completion_tokens": 13,
+              "total_tokens": 197,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.211097240447998
+            }
+          },
+          {
+            "source": "ولا يهمك، خد راحتك.",
+            "reference": "No worries, take your time.",
+            "tag": "idiom",
+            "output": "It doesn't matter, take it easy.",
+            "seconds": 0.534,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 184,
+              "completion_tokens": 15,
+              "total_tokens": 199,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.2808327674865723
+            }
+          },
+          {
+            "source": "انت بتهزر معايا؟ 😂",
+            "reference": "Are you kidding me? 😂",
+            "tag": "slang-emoji",
+            "output": "Are you messing with me? 😂",
+            "seconds": 0.251,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 182,
+              "completion_tokens": 12,
+              "total_tokens": 194,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.1679922342300415
+            }
+          },
+          {
+            "source": "ده كان جامد اوي! 🔥",
+            "reference": "That was really cool! 🔥",
+            "tag": "slang-emoji",
+            "output": "That was awesome! 🔥",
+            "seconds": 0.294,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 182,
+              "completion_tokens": 10,
+              "total_tokens": 192,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.0982565879821777
+            }
+          },
+          {
+            "source": "وحشتني اوي ❤️",
+            "reference": "I miss you so much ❤️",
+            "tag": "affection",
+            "output": "I was really scared ❤️",
+            "seconds": 0.323,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 180,
+              "completion_tokens": 10,
+              "total_tokens": 190,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.0900194644927979
+            }
+          },
+          {
+            "source": "متنساش تكلمني لما توصل البيت.",
+            "reference": "Don't forget to call me when you get home.",
+            "tag": "negation",
+            "output": "Don't forget to call me when you get home.",
+            "seconds": 0.236,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 188,
+              "completion_tokens": 17,
+              "total_tokens": 205,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.3670427799224854
+            }
+          },
+          {
+            "source": "مش هقدر اجي بكرة، معلش.",
+            "reference": "I can't come tomorrow, sorry.",
+            "tag": "negation",
+            "output": "I won't be able to come later, sorry.",
+            "seconds": 0.228,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 185,
+              "completion_tokens": 17,
+              "total_tokens": 202,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.354686975479126
+            }
+          },
+          {
+            "source": "ممكن تبعتلي اللوكيشن على واتساب؟",
+            "reference": "Can you send me the location on WhatsApp?",
+            "tag": "code-switch",
+            "output": "Can you send me your location on WhatsApp?",
+            "seconds": 0.319,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 188,
+              "completion_tokens": 15,
+              "total_tokens": 203,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.297307014465332
+            }
+          },
+          {
+            "source": "يلا ناكل حاجة بعد الشغل.",
+            "reference": "Let's grab something to eat after work.",
+            "tag": "informal",
+            "output": "Let's eat something after work.",
+            "seconds": 0.358,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 184,
+              "completion_tokens": 13,
+              "total_tokens": 197,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.211097240447998
+            }
+          },
+          {
+            "source": "انا بهزر بس، متزعلش.",
+            "reference": "I'm just joking, don't be upset.",
+            "tag": "tone",
+            "output": "I'm being lazy, I'm not mad.",
+            "seconds": 0.261,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 184,
+              "completion_tokens": 16,
+              "total_tokens": 200,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.315700650215149
+            }
+          },
+          {
+            "source": "ده بكام؟ غالي اوي.",
+            "reference": "How much is this? It's too expensive.",
+            "tag": "shopping",
+            "output": "How's it going? It's very expensive.",
+            "seconds": 0.392,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 183,
+              "completion_tokens": 16,
+              "total_tokens": 199,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.311582088470459
+            }
+          },
+          {
+            "source": "استنى ثانية، النت بطيء.",
+            "reference": "Wait a second, the internet is slow.",
+            "tag": "everyday",
+            "output": "Wait a minute, the internet is slow.",
+            "seconds": 0.206,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 185,
+              "completion_tokens": 15,
+              "total_tokens": 200,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.2849514484405518
+            }
+          },
+          {
+            "source": "بصراحة مش فاهم قصدك ايه.",
+            "reference": "Honestly, I don't understand what you mean.",
+            "tag": "informal",
+            "output": "Honestly I don't get what you mean.",
+            "seconds": 0.387,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 186,
+              "completion_tokens": 15,
+              "total_tokens": 201,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.2890698909759521
+            }
+          },
+          {
+            "source": "اشوفك الساعة 8، متتأخرش!",
+            "reference": "See you at 8, don't be late!",
+            "tag": "numbers",
+            "output": "I see you're at 8, you're late!",
+            "seconds": 0.212,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 189,
+              "completion_tokens": 18,
+              "total_tokens": 207,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.4060291051864624
+            }
+          },
+          {
+            "source": "تصبح على خير 😴\nاكلمك بكرة.",
+            "reference": "Good night 😴\nTalk to you tomorrow.",
+            "tag": "multiline-emoji",
+            "output": "You're welcome 😴\nI'll talk to you later.",
+            "seconds": 0.381,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 186,
+              "completion_tokens": 17,
+              "total_tokens": 203,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.3588056564331055
+            }
+          },
+          {
+            "source": "انا هلكان، محتاج انام.",
+            "reference": "I'm exhausted, I need to sleep.",
+            "tag": "slang",
+            "output": "I'm going to die, I need to sleep.",
+            "seconds": 0.295,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 185,
+              "completion_tokens": 17,
+              "total_tokens": 202,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.354686975479126
+            }
+          },
+          {
+            "source": "اللي انت عايزه، انا معنديش مانع.",
+            "reference": "Whatever you want, I'm fine with it.",
+            "tag": "informal",
+            "output": "Whatever you want, I don't have a problem with it.",
+            "seconds": 0.278,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 189,
+              "completion_tokens": 19,
+              "total_tokens": 208,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.440896987915039
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "en-arz": {
+          "samples": 20,
+          "errors": 0,
+          "chrF++": 18.291802189404834,
+          "BLEU": 3.8349957288566223,
+          "median_seconds": 0.292
+        },
+        "arz-en": {
+          "samples": 20,
+          "errors": 0,
+          "chrF++": 49.720542421221815,
+          "BLEU": 33.823157041424565,
+          "median_seconds": 0.28600000000000003
+        }
+      }
+    },
+    "gemma12": {
+      "model": "@cf/google/gemma-3-12b-it",
+      "directions": {
+        "en-arz": [
+          {
+            "source": "How are you?",
+            "reference": "عامل ايه؟",
+            "tag": "greeting",
+            "output": "",
+            "seconds": 0.071,
+            "error": "Cloudflare HTTP 403; codes 5018"
+          }
+        ],
+        "arz-en": [
+          {
+            "source": "عامل ايه؟",
+            "reference": "How are you?",
+            "tag": "greeting",
+            "output": "",
+            "seconds": 0.072,
+            "error": "Cloudflare HTTP 403; codes 5018"
+          }
+        ]
+      },
+      "metrics": {
+        "en-arz": {
+          "samples": 1,
+          "errors": 1,
+          "chrF++": 0.0,
+          "BLEU": 0.0,
+          "median_seconds": 0.071
+        },
+        "arz-en": {
+          "samples": 1,
+          "errors": 1,
+          "chrF++": 0.0,
+          "BLEU": 0.0,
+          "median_seconds": 0.072
+        }
+      }
+    },
+    "mistral24": {
+      "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+      "directions": {
+        "en-arz": [
+          {
+            "source": "How are you?",
+            "reference": "عامل ايه؟",
+            "tag": "greeting",
+            "output": "إزاي حالك؟",
+            "seconds": 0.52,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 173,
+              "completion_tokens": 14,
+              "total_tokens": 187,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.221380233764648
+            }
+          },
+          {
+            "source": "Where are you now?",
+            "reference": "انت فين دلوقتي؟",
+            "tag": "everyday",
+            "output": "اينك دلوقتي؟",
+            "seconds": 0.528,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 174,
+              "completion_tokens": 15,
+              "total_tokens": 189,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.303744316101074
+            }
+          },
+          {
+            "source": "I'm on my way. I'll be there in ten minutes.",
+            "reference": "انا في السكة. هوصل كمان عشر دقايق.",
+            "tag": "everyday",
+            "output": "علي الطريق. هاقدر 10 دقائق.",
+            "seconds": 0.702,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 183,
+              "completion_tokens": 19,
+              "total_tokens": 202,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.7925801277160645
+            }
+          },
+          {
+            "source": "I don't feel like going out today.",
+            "reference": "مش جايلي نفس اخرج النهارده.",
+            "tag": "informal",
+            "output": "ما بديش أروح اليوم.",
+            "seconds": 0.587,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 178,
+              "completion_tokens": 15,
+              "total_tokens": 193,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.431248188018799
+            }
+          },
+          {
+            "source": "No worries, take your time.",
+            "reference": "ولا يهمك، خد راحتك.",
+            "tag": "idiom",
+            "output": "لا مشكلة، خد وقتك.",
+            "seconds": 0.497,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 176,
+              "completion_tokens": 15,
+              "total_tokens": 191,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.367496013641357
+            }
+          },
+          {
+            "source": "Are you kidding me? 😂",
+            "reference": "انت بتهزر معايا؟ 😂",
+            "tag": "slang-emoji",
+            "output": "بتضحك عليا؟ 😂",
+            "seconds": 0.556,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 174,
+              "completion_tokens": 14,
+              "total_tokens": 188,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.253256320953369
+            }
+          },
+          {
+            "source": "That was really cool! 🔥",
+            "reference": "ده كان جامد اوي! 🔥",
+            "tag": "slang-emoji",
+            "output": "كان دا حلو جدا! 🔥",
+            "seconds": 0.502,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 174,
+              "completion_tokens": 14,
+              "total_tokens": 188,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.253256320953369
+            }
+          },
+          {
+            "source": "I miss you so much ❤️",
+            "reference": "وحشتني اوي ❤️",
+            "tag": "affection",
+            "output": "بتمسيني كتير ❤️",
+            "seconds": 0.536,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 174,
+              "completion_tokens": 14,
+              "total_tokens": 188,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.253256320953369
+            }
+          },
+          {
+            "source": "Don't forget to call me when you get home.",
+            "reference": "متنساش تكلمني لما توصل البيت.",
+            "tag": "negation",
+            "output": "ما تنسى تتصاللي لي لما توصل البيت.",
+            "seconds": 0.628,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 180,
+              "completion_tokens": 21,
+              "total_tokens": 201,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.797928333282471
+            }
+          },
+          {
+            "source": "I can't come tomorrow, sorry.",
+            "reference": "مش هقدر اجي بكرة، معلش.",
+            "tag": "negation",
+            "output": "مش هقدر آجي غد، عذرا.",
+            "seconds": 0.551,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 177,
+              "completion_tokens": 19,
+              "total_tokens": 196,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.601324081420898
+            }
+          },
+          {
+            "source": "Can you send me the location on WhatsApp?",
+            "reference": "ممكن تبعتلي اللوكيشن على واتساب؟",
+            "tag": "code-switch",
+            "output": "تستطيع ترسل لي الموقع على واتس اب؟",
+            "seconds": 0.554,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 180,
+              "completion_tokens": 20,
+              "total_tokens": 200,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.747440338134766
+            }
+          },
+          {
+            "source": "Let's grab something to eat after work.",
+            "reference": "يلا ناكل حاجة بعد الشغل.",
+            "tag": "informal",
+            "output": "نخد منين ناكل بعد الشغل.",
+            "seconds": 0.517,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 178,
+              "completion_tokens": 18,
+              "total_tokens": 196,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.582712173461914
+            }
+          },
+          {
+            "source": "I'm just joking, don't be upset.",
+            "reference": "انا بهزر بس، متزعلش.",
+            "tag": "tone",
+            "output": "انا بديعش، مش هتضيعش.",
+            "seconds": 0.593,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 179,
+              "completion_tokens": 20,
+              "total_tokens": 199,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.715564250946045
+            }
+          },
+          {
+            "source": "How much is this? It's too expensive.",
+            "reference": "ده بكام؟ غالي اوي.",
+            "tag": "shopping",
+            "output": "كدا بكم؟ غالى كتير.",
+            "seconds": 0.536,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 179,
+              "completion_tokens": 17,
+              "total_tokens": 196,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.56410026550293
+            }
+          },
+          {
+            "source": "Wait a second, the internet is slow.",
+            "reference": "استنى ثانية، النت بطيء.",
+            "tag": "everyday",
+            "output": "استنى ثانية، الإنترنت بتعمل بطيئ.",
+            "seconds": 0.547,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 178,
+              "completion_tokens": 18,
+              "total_tokens": 196,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.582712173461914
+            }
+          },
+          {
+            "source": "Honestly, I don't understand what you mean.",
+            "reference": "بصراحة مش فاهم قصدك ايه.",
+            "tag": "informal",
+            "output": "عليّ الصّدق مش فاهم إيه يعني.",
+            "seconds": 0.689,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 181,
+              "completion_tokens": 19,
+              "total_tokens": 200,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.728827953338623
+            }
+          },
+          {
+            "source": "See you at 8, don't be late!",
+            "reference": "اشوفك الساعة 8، متتأخرش!",
+            "tag": "numbers",
+            "output": "شوفك عند 8، ما تاخرش!",
+            "seconds": 0.496,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 180,
+              "completion_tokens": 21,
+              "total_tokens": 201,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.797928333282471
+            }
+          },
+          {
+            "source": "Good night 😴\nTalk to you tomorrow.",
+            "reference": "تصبح على خير 😴\nاكلمك بكرة.",
+            "tag": "multiline-emoji",
+            "output": "ليلة سعيدة 😴\nهتتكلم معاك بكرة.",
+            "seconds": 0.529,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 177,
+              "completion_tokens": 21,
+              "total_tokens": 198,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.702300071716309
+            }
+          },
+          {
+            "source": "I'm exhausted, I need to sleep.",
+            "reference": "انا هلكان، محتاج انام.",
+            "tag": "slang",
+            "output": "انا متعبان، حاب انام.",
+            "seconds": 0.449,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 178,
+              "completion_tokens": 17,
+              "total_tokens": 195,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.532224178314209
+            }
+          },
+          {
+            "source": "Whatever you want, I'm fine with it.",
+            "reference": "اللي انت عايزه، انا معنديش مانع.",
+            "tag": "informal",
+            "output": "أيه ما تبي، أنا معاك.",
+            "seconds": 0.544,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 179,
+              "completion_tokens": 17,
+              "total_tokens": 196,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.56410026550293
+            }
+          }
+        ],
+        "arz-en": [
+          {
+            "source": "عامل ايه؟",
+            "reference": "How are you?",
+            "tag": "greeting",
+            "output": "What's up?",
+            "seconds": 0.374,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 154,
+              "completion_tokens": 12,
+              "total_tokens": 166,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 5.5147600173950195
+            }
+          },
+          {
+            "source": "انت فين دلوقتي؟",
+            "reference": "Where are you now?",
+            "tag": "everyday",
+            "output": "Where are you right now?",
+            "seconds": 0.515,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 157,
+              "completion_tokens": 14,
+              "total_tokens": 171,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 5.711364269256592
+            }
+          },
+          {
+            "source": "انا في السكة. هوصل كمان عشر دقايق.",
+            "reference": "I'm on my way. I'll be there in ten minutes.",
+            "tag": "everyday",
+            "output": "I'm on my way. Should arrive in another ten minutes.",
+            "seconds": 0.594,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 164,
+              "completion_tokens": 20,
+              "total_tokens": 184,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.237424373626709
+            }
+          },
+          {
+            "source": "مش جايلي نفس اخرج النهارده.",
+            "reference": "I don't feel like going out today.",
+            "tag": "informal",
+            "output": "I can't be bothered to go out today.",
+            "seconds": 0.572,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 160,
+              "completion_tokens": 17,
+              "total_tokens": 177,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 5.958456039428711
+            }
+          },
+          {
+            "source": "ولا يهمك، خد راحتك.",
+            "reference": "No worries, take your time.",
+            "tag": "idiom",
+            "output": "Don't worry about it, take it easy.",
+            "seconds": 0.633,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 158,
+              "completion_tokens": 17,
+              "total_tokens": 175,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 5.894704341888428
+            }
+          },
+          {
+            "source": "انت بتهزر معايا؟ 😂",
+            "reference": "Are you kidding me? 😂",
+            "tag": "slang-emoji",
+            "output": "Are you messing with me? 😂",
+            "seconds": 0.503,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 157,
+              "completion_tokens": 14,
+              "total_tokens": 171,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 5.711364269256592
+            }
+          },
+          {
+            "source": "ده كان جامد اوي! 🔥",
+            "reference": "That was really cool! 🔥",
+            "tag": "slang-emoji",
+            "output": "That was super cool! 🔥",
+            "seconds": 0.488,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 157,
+              "completion_tokens": 13,
+              "total_tokens": 170,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 5.660876274108887
+            }
+          },
+          {
+            "source": "وحشتني اوي ❤️",
+            "reference": "I miss you so much ❤️",
+            "tag": "affection",
+            "output": "I missed you so much ❤️",
+            "seconds": 0.718,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 155,
+              "completion_tokens": 13,
+              "total_tokens": 168,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 5.597124099731445
+            }
+          },
+          {
+            "source": "متنساش تكلمني لما توصل البيت.",
+            "reference": "Don't forget to call me when you get home.",
+            "tag": "negation",
+            "output": "Don't forget to call me when you get home.",
+            "seconds": 0.511,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 161,
+              "completion_tokens": 18,
+              "total_tokens": 179,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.040820121765137
+            }
+          },
+          {
+            "source": "مش هقدر اجي بكرة، معلش.",
+            "reference": "I can't come tomorrow, sorry.",
+            "tag": "negation",
+            "output": "I can't come tomorrow, sorry.",
+            "seconds": 0.405,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 161,
+              "completion_tokens": 15,
+              "total_tokens": 176,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 5.8893561363220215
+            }
+          },
+          {
+            "source": "ممكن تبعتلي اللوكيشن على واتساب؟",
+            "reference": "Can you send me the location on WhatsApp?",
+            "tag": "code-switch",
+            "output": "Can you send me the location on WhatsApp?",
+            "seconds": 0.519,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 162,
+              "completion_tokens": 19,
+              "total_tokens": 181,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.1231842041015625
+            }
+          },
+          {
+            "source": "يلا ناكل حاجة بعد الشغل.",
+            "reference": "Let's grab something to eat after work.",
+            "tag": "informal",
+            "output": "Let's grab something to eat after work.",
+            "seconds": 0.701,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 158,
+              "completion_tokens": 16,
+              "total_tokens": 174,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 5.844216346740723
+            }
+          },
+          {
+            "source": "انا بهزر بس، متزعلش.",
+            "reference": "I'm just joking, don't be upset.",
+            "tag": "tone",
+            "output": "I'm just joking, don't get mad.",
+            "seconds": 0.533,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 160,
+              "completion_tokens": 17,
+              "total_tokens": 177,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 5.958456039428711
+            }
+          },
+          {
+            "source": "ده بكام؟ غالي اوي.",
+            "reference": "How much is this? It's too expensive.",
+            "tag": "shopping",
+            "output": "How much is it? It's super expensive.",
+            "seconds": 0.483,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 159,
+              "completion_tokens": 17,
+              "total_tokens": 176,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 5.92657995223999
+            }
+          },
+          {
+            "source": "استنى ثانية، النت بطيء.",
+            "reference": "Wait a second, the internet is slow.",
+            "tag": "everyday",
+            "output": "Wait a sec, the internet's slow.",
+            "seconds": 0.541,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 158,
+              "completion_tokens": 16,
+              "total_tokens": 174,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 5.844216346740723
+            }
+          },
+          {
+            "source": "بصراحة مش فاهم قصدك ايه.",
+            "reference": "Honestly, I don't understand what you mean.",
+            "tag": "informal",
+            "output": "Honestly, I don't get what you're saying.",
+            "seconds": 0.731,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 161,
+              "completion_tokens": 20,
+              "total_tokens": 181,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.141796112060547
+            }
+          },
+          {
+            "source": "اشوفك الساعة 8، متتأخرش!",
+            "reference": "See you at 8, don't be late!",
+            "tag": "numbers",
+            "output": "I'll see you at 8, don't be late!",
+            "seconds": 0.675,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 162,
+              "completion_tokens": 21,
+              "total_tokens": 183,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.224160194396973
+            }
+          },
+          {
+            "source": "تصبح على خير 😴\nاكلمك بكرة.",
+            "reference": "Good night 😴\nTalk to you tomorrow.",
+            "tag": "multiline-emoji",
+            "output": "Good night 😴\nI'll talk to you tomorrow.",
+            "seconds": 0.99,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 161,
+              "completion_tokens": 17,
+              "total_tokens": 178,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 5.990332126617432
+            }
+          },
+          {
+            "source": "انا هلكان، محتاج انام.",
+            "reference": "I'm exhausted, I need to sleep.",
+            "tag": "slang",
+            "output": "I'm exhausted, I need to sleep.",
+            "seconds": 0.594,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 160,
+              "completion_tokens": 16,
+              "total_tokens": 176,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 5.907968044281006
+            }
+          },
+          {
+            "source": "اللي انت عايزه، انا معنديش مانع.",
+            "reference": "Whatever you want, I'm fine with it.",
+            "tag": "informal",
+            "output": "Whatever you want, I don't mind.",
+            "seconds": 0.94,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 166,
+              "completion_tokens": 16,
+              "total_tokens": 182,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 6.099224090576172
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "en-arz": {
+          "samples": 20,
+          "errors": 0,
+          "chrF++": 28.449917120050916,
+          "BLEU": 8.157009552324265,
+          "median_seconds": 0.54
+        },
+        "arz-en": {
+          "samples": 20,
+          "errors": 0,
+          "chrF++": 70.62895711790345,
+          "BLEU": 55.03960418030912,
+          "median_seconds": 0.5565
+        }
+      }
+    },
+    "m2m100": {
+      "model": "@cf/meta/m2m100-1.2b",
+      "directions": {
+        "en-arz": [
+          {
+            "source": "How are you?",
+            "reference": "عامل ايه؟",
+            "tag": "greeting",
+            "output": "كيف أنت؟",
+            "seconds": 0.497,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 6,
+              "completion_tokens": 6,
+              "total_tokens": 12,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.3726000189781189
+            }
+          },
+          {
+            "source": "Where are you now?",
+            "reference": "انت فين دلوقتي؟",
+            "tag": "everyday",
+            "output": "أين أنت الآن؟",
+            "seconds": 0.437,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 7,
+              "completion_tokens": 8,
+              "total_tokens": 15,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.4657500088214874
+            }
+          },
+          {
+            "source": "I'm on my way. I'll be there in ten minutes.",
+            "reference": "انا في السكة. هوصل كمان عشر دقايق.",
+            "tag": "everyday",
+            "output": "أنا على الطريق، سأكون هناك في عشرة دقائق.",
+            "seconds": 0.795,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 18,
+              "completion_tokens": 19,
+              "total_tokens": 37,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.1488499641418457
+            }
+          },
+          {
+            "source": "I don't feel like going out today.",
+            "reference": "مش جايلي نفس اخرج النهارده.",
+            "tag": "informal",
+            "output": "لا أشعر أنني أذهب اليوم.",
+            "seconds": 0.495,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 12,
+              "completion_tokens": 12,
+              "total_tokens": 24,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.7452000379562378
+            }
+          },
+          {
+            "source": "No worries, take your time.",
+            "reference": "ولا يهمك، خد راحتك.",
+            "tag": "idiom",
+            "output": "لا تقلق، استغل وقتك.",
+            "seconds": 0.607,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 10,
+              "completion_tokens": 12,
+              "total_tokens": 22,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.6830999851226807
+            }
+          },
+          {
+            "source": "Are you kidding me? 😂",
+            "reference": "انت بتهزر معايا؟ 😂",
+            "tag": "slang-emoji",
+            "output": "هل أنت تضحك مني؟",
+            "seconds": 0.546,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 11,
+              "completion_tokens": 11,
+              "total_tokens": 22,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.6830999851226807
+            }
+          },
+          {
+            "source": "That was really cool! 🔥",
+            "reference": "ده كان جامد اوي! 🔥",
+            "tag": "slang-emoji",
+            "output": "هذا كان جميل حقا!",
+            "seconds": 0.592,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 9,
+              "completion_tokens": 12,
+              "total_tokens": 21,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.6520500183105469
+            }
+          },
+          {
+            "source": "I miss you so much ❤️",
+            "reference": "وحشتني اوي ❤️",
+            "tag": "affection",
+            "output": "أحبك كثيرا ❤️❤️",
+            "seconds": 0.472,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 9,
+              "completion_tokens": 11,
+              "total_tokens": 20,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.6209999918937683
+            }
+          },
+          {
+            "source": "Don't forget to call me when you get home.",
+            "reference": "متنساش تكلمني لما توصل البيت.",
+            "tag": "negation",
+            "output": "لا تنسى الدعاء عند الدخول إلى المنزل.",
+            "seconds": 0.645,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 14,
+              "completion_tokens": 16,
+              "total_tokens": 30,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.9315000176429749
+            }
+          },
+          {
+            "source": "I can't come tomorrow, sorry.",
+            "reference": "مش هقدر اجي بكرة، معلش.",
+            "tag": "negation",
+            "output": "لا أستطيع الذهاب غدا.",
+            "seconds": 0.735,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 12,
+              "completion_tokens": 13,
+              "total_tokens": 25,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.7762500047683716
+            }
+          },
+          {
+            "source": "Can you send me the location on WhatsApp?",
+            "reference": "ممكن تبعتلي اللوكيشن على واتساب؟",
+            "tag": "code-switch",
+            "output": "هل يمكنني إرسال موقعي على WhatsApp؟",
+            "seconds": 0.761,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 11,
+              "completion_tokens": 14,
+              "total_tokens": 25,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.7762500047683716
+            }
+          },
+          {
+            "source": "Let's grab something to eat after work.",
+            "reference": "يلا ناكل حاجة بعد الشغل.",
+            "tag": "informal",
+            "output": "دعونا نأكل شيئا بعد العمل.",
+            "seconds": 0.565,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 12,
+              "completion_tokens": 13,
+              "total_tokens": 25,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.7762500047683716
+            }
+          },
+          {
+            "source": "I'm just joking, don't be upset.",
+            "reference": "انا بهزر بس، متزعلش.",
+            "tag": "tone",
+            "output": "أنا فقط مضحك ، لا تتعجب.",
+            "seconds": 0.675,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 17,
+              "completion_tokens": 14,
+              "total_tokens": 31,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.9625500440597534
+            }
+          },
+          {
+            "source": "How much is this? It's too expensive.",
+            "reference": "ده بكام؟ غالي اوي.",
+            "tag": "shopping",
+            "output": "كم هو هذا؟ هو تكلفة كبيرة جداً.",
+            "seconds": 0.554,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 14,
+              "completion_tokens": 15,
+              "total_tokens": 29,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.9004499912261963
+            }
+          },
+          {
+            "source": "Wait a second, the internet is slow.",
+            "reference": "استنى ثانية، النت بطيء.",
+            "tag": "everyday",
+            "output": "انتظر بضع دقائق، فإن الإنترنت أبطأ.",
+            "seconds": 0.76,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 12,
+              "completion_tokens": 18,
+              "total_tokens": 30,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.9315000176429749
+            }
+          },
+          {
+            "source": "Honestly, I don't understand what you mean.",
+            "reference": "بصراحة مش فاهم قصدك ايه.",
+            "tag": "informal",
+            "output": "بالرغم من ذلك، لا أفهم ما تقوله.",
+            "seconds": 0.642,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 15,
+              "completion_tokens": 16,
+              "total_tokens": 31,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.9625500440597534
+            }
+          },
+          {
+            "source": "See you at 8, don't be late!",
+            "reference": "اشوفك الساعة 8، متتأخرش!",
+            "tag": "numbers",
+            "output": "في الساعة الثامنة والنصف، لا تنتهي!",
+            "seconds": 0.642,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 12,
+              "completion_tokens": 16,
+              "total_tokens": 28,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.8694000244140625
+            }
+          },
+          {
+            "source": "Good night 😴\nTalk to you tomorrow.",
+            "reference": "تصبح على خير 😴\nاكلمك بكرة.",
+            "tag": "multiline-emoji",
+            "output": "صباحًا صباحًا صباحًا صباحًا.",
+            "seconds": 2.117,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 13,
+              "completion_tokens": 20,
+              "total_tokens": 33,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.024649977684021
+            }
+          },
+          {
+            "source": "I'm exhausted, I need to sleep.",
+            "reference": "انا هلكان، محتاج انام.",
+            "tag": "slang",
+            "output": "أنا مضطرب، أنا بحاجة إلى النوم.",
+            "seconds": 0.953,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 15,
+              "completion_tokens": 16,
+              "total_tokens": 31,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.9625500440597534
+            }
+          },
+          {
+            "source": "Whatever you want, I'm fine with it.",
+            "reference": "اللي انت عايزه، انا معنديش مانع.",
+            "tag": "informal",
+            "output": "ما تريدين ، أنا جيد معها.",
+            "seconds": 0.508,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 14,
+              "completion_tokens": 14,
+              "total_tokens": 28,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.8694000244140625
+            }
+          }
+        ],
+        "arz-en": [
+          {
+            "source": "عامل ايه؟",
+            "reference": "How are you?",
+            "tag": "greeting",
+            "output": "The worker?",
+            "seconds": 0.4,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 6,
+              "completion_tokens": 7,
+              "total_tokens": 13,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.4036500155925751
+            }
+          },
+          {
+            "source": "انت فين دلوقتي؟",
+            "reference": "Where are you now?",
+            "tag": "everyday",
+            "output": "Do you trust me?",
+            "seconds": 0.549,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 10,
+              "completion_tokens": 8,
+              "total_tokens": 18,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.558899998664856
+            }
+          },
+          {
+            "source": "انا في السكة. هوصل كمان عشر دقايق.",
+            "reference": "I'm on my way. I'll be there in ten minutes.",
+            "tag": "everyday",
+            "output": "I’m on the road, eighteen minutes.",
+            "seconds": 0.724,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 16,
+              "completion_tokens": 15,
+              "total_tokens": 31,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.9625500440597534
+            }
+          },
+          {
+            "source": "مش جايلي نفس اخرج النهارده.",
+            "reference": "I don't feel like going out today.",
+            "tag": "informal",
+            "output": "Jill went out on the same day.",
+            "seconds": 0.493,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 12,
+              "completion_tokens": 12,
+              "total_tokens": 24,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.7452000379562378
+            }
+          },
+          {
+            "source": "ولا يهمك، خد راحتك.",
+            "reference": "No worries, take your time.",
+            "tag": "idiom",
+            "output": "No matter, stay calm.",
+            "seconds": 0.487,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 11,
+              "completion_tokens": 9,
+              "total_tokens": 20,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.6209999918937683
+            }
+          },
+          {
+            "source": "انت بتهزر معايا؟ 😂",
+            "reference": "Are you kidding me? 😂",
+            "tag": "slang-emoji",
+            "output": "Are you committed? 😂",
+            "seconds": 0.42,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 11,
+              "completion_tokens": 10,
+              "total_tokens": 21,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.6520500183105469
+            }
+          },
+          {
+            "source": "ده كان جامد اوي! 🔥",
+            "reference": "That was really cool! 🔥",
+            "tag": "slang-emoji",
+            "output": "He was very strong!",
+            "seconds": 0.338,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 11,
+              "completion_tokens": 8,
+              "total_tokens": 19,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.5899499654769897
+            }
+          },
+          {
+            "source": "وحشتني اوي ❤️",
+            "reference": "I miss you so much ❤️",
+            "tag": "affection",
+            "output": "I was scared.",
+            "seconds": 0.52,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.5278500318527222
+            }
+          },
+          {
+            "source": "متنساش تكلمني لما توصل البيت.",
+            "reference": "Don't forget to call me when you get home.",
+            "tag": "negation",
+            "output": "He talks to me about getting home.",
+            "seconds": 0.592,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 13,
+              "completion_tokens": 12,
+              "total_tokens": 25,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.7762500047683716
+            }
+          },
+          {
+            "source": "مش هقدر اجي بكرة، معلش.",
+            "reference": "I can't come tomorrow, sorry.",
+            "tag": "negation",
+            "output": "Not too much for the ball.",
+            "seconds": 0.526,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 14,
+              "completion_tokens": 10,
+              "total_tokens": 24,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.7452000379562378
+            }
+          },
+          {
+            "source": "ممكن تبعتلي اللوكيشن على واتساب؟",
+            "reference": "Can you send me the location on WhatsApp?",
+            "tag": "code-switch",
+            "output": "Is it possible to buy on Vimeo?",
+            "seconds": 0.545,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 14,
+              "completion_tokens": 13,
+              "total_tokens": 27,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.8383500576019287
+            }
+          },
+          {
+            "source": "يلا ناكل حاجة بعد الشغل.",
+            "reference": "Let's grab something to eat after work.",
+            "tag": "informal",
+            "output": "There is no need for work.",
+            "seconds": 0.53,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 12,
+              "completion_tokens": 10,
+              "total_tokens": 22,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.6830999851226807
+            }
+          },
+          {
+            "source": "انا بهزر بس، متزعلش.",
+            "reference": "I'm just joking, don't be upset.",
+            "tag": "tone",
+            "output": "I’m just excited, excited.",
+            "seconds": 0.434,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 12,
+              "completion_tokens": 11,
+              "total_tokens": 23,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.7141500115394592
+            }
+          },
+          {
+            "source": "ده بكام؟ غالي اوي.",
+            "reference": "How much is this? It's too expensive.",
+            "tag": "shopping",
+            "output": "How is it? — Mr. Kemp",
+            "seconds": 0.743,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 11,
+              "completion_tokens": 12,
+              "total_tokens": 23,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.7141500115394592
+            }
+          },
+          {
+            "source": "استنى ثانية، النت بطيء.",
+            "reference": "Wait a second, the internet is slow.",
+            "tag": "everyday",
+            "output": "Second time, I went slowly.",
+            "seconds": 0.511,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 12,
+              "completion_tokens": 11,
+              "total_tokens": 23,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.7141500115394592
+            }
+          },
+          {
+            "source": "بصراحة مش فاهم قصدك ايه.",
+            "reference": "Honestly, I don't understand what you mean.",
+            "tag": "informal",
+            "output": "It doesn’t matter your intention.",
+            "seconds": 0.546,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 13,
+              "completion_tokens": 12,
+              "total_tokens": 25,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.7762500047683716
+            }
+          },
+          {
+            "source": "اشوفك الساعة 8، متتأخرش!",
+            "reference": "See you at 8, don't be late!",
+            "tag": "numbers",
+            "output": "At 8 a.m. you are late.",
+            "seconds": 0.482,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 14,
+              "completion_tokens": 13,
+              "total_tokens": 27,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.8383500576019287
+            }
+          },
+          {
+            "source": "تصبح على خير 😴\nاكلمك بكرة.",
+            "reference": "Good night 😴\nTalk to you tomorrow.",
+            "tag": "multiline-emoji",
+            "output": "It’s good to be able to play a ball.",
+            "seconds": 0.699,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 14,
+              "completion_tokens": 15,
+              "total_tokens": 29,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.9004499912261963
+            }
+          },
+          {
+            "source": "انا هلكان، محتاج انام.",
+            "reference": "I'm exhausted, I need to sleep.",
+            "tag": "slang",
+            "output": "I am Helian, I need to sleep.",
+            "seconds": 0.613,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 12,
+              "completion_tokens": 14,
+              "total_tokens": 26,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 0.8073000311851501
+            }
+          },
+          {
+            "source": "اللي انت عايزه، انا معنديش مانع.",
+            "reference": "Whatever you want, I'm fine with it.",
+            "tag": "informal",
+            "output": "You are the one, I am the one, I am the one, I am the one.",
+            "seconds": 1.025,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 15,
+              "completion_tokens": 23,
+              "total_tokens": 38,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 1.179900050163269
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "en-arz": {
+          "samples": 20,
+          "errors": 0,
+          "chrF++": 12.804830086931599,
+          "BLEU": 0.8753844568237072,
+          "median_seconds": 0.6245
+        },
+        "arz-en": {
+          "samples": 20,
+          "errors": 0,
+          "chrF++": 18.928780064932493,
+          "BLEU": 7.126122525651978,
+          "median_seconds": 0.528
+        }
+      }
+    },
+    "gpt120": {
+      "model": "@cf/openai/gpt-oss-120b",
+      "directions": {
+        "en-arz": [
+          {
+            "source": "How are you?",
+            "reference": "عامل ايه؟",
+            "tag": "greeting",
+            "output": "إزيك؟",
+            "seconds": 0.997,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 227,
+              "completion_tokens": 42,
+              "total_tokens": 269,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 10.086320877075195
+            }
+          },
+          {
+            "source": "Where are you now?",
+            "reference": "انت فين دلوقتي؟",
+            "tag": "everyday",
+            "output": "أنت فين دلوقتي؟",
+            "seconds": 0.657,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 228,
+              "completion_tokens": 52,
+              "total_tokens": 280,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 10.799957275390625
+            }
+          },
+          {
+            "source": "I'm on my way. I'll be there in ten minutes.",
+            "reference": "انا في السكة. هوصل كمان عشر دقايق.",
+            "tag": "everyday",
+            "output": "أنا في السكة. هكون هناك بعد عشر دقايق.",
+            "seconds": 3.091,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 235,
+              "completion_tokens": 73,
+              "total_tokens": 308,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 12.454500198364258
+            }
+          },
+          {
+            "source": "I don't feel like going out today.",
+            "reference": "مش جايلي نفس اخرج النهارده.",
+            "tag": "informal",
+            "output": "مش حابب أخرج النهارده.",
+            "seconds": 0.715,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 231,
+              "completion_tokens": 81,
+              "total_tokens": 312,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 12.87268352508545
+            }
+          },
+          {
+            "source": "No worries, take your time.",
+            "reference": "ولا يهمك، خد راحتك.",
+            "tag": "idiom",
+            "output": "مفيش مشكلة، خد وقتك",
+            "seconds": 0.64,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 230,
+              "completion_tokens": 53,
+              "total_tokens": 283,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 10.931775093078613
+            }
+          },
+          {
+            "source": "Are you kidding me? 😂",
+            "reference": "انت بتهزر معايا؟ 😂",
+            "tag": "slang-emoji",
+            "output": "إنت بتضحك عليا؟ 😂",
+            "seconds": 1.089,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 228,
+              "completion_tokens": 75,
+              "total_tokens": 303,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 12.368139266967773
+            }
+          },
+          {
+            "source": "That was really cool! 🔥",
+            "reference": "ده كان جامد اوي! 🔥",
+            "tag": "slang-emoji",
+            "output": "كان جامد أوي! 🔥",
+            "seconds": 0.676,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 228,
+              "completion_tokens": 48,
+              "total_tokens": 276,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 10.527230262756348
+            }
+          },
+          {
+            "source": "I miss you so much ❤️",
+            "reference": "وحشتني اوي ❤️",
+            "tag": "affection",
+            "output": "وحشتني أوي ❤️",
+            "seconds": 0.541,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 228,
+              "completion_tokens": 46,
+              "total_tokens": 274,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 10.39086627960205
+            }
+          },
+          {
+            "source": "Don't forget to call me when you get home.",
+            "reference": "متنساش تكلمني لما توصل البيت.",
+            "tag": "negation",
+            "output": "ما تنساش تكلمني لما توصل البيت.",
+            "seconds": 0.726,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 233,
+              "completion_tokens": 63,
+              "total_tokens": 296,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 11.709047317504883
+            }
+          },
+          {
+            "source": "I can't come tomorrow, sorry.",
+            "reference": "مش هقدر اجي بكرة، معلش.",
+            "tag": "negation",
+            "output": "مش هقدر أجي بكرة، آسف.",
+            "seconds": 0.571,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 230,
+              "completion_tokens": 61,
+              "total_tokens": 291,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 11.477229118347168
+            }
+          },
+          {
+            "source": "Can you send me the location on WhatsApp?",
+            "reference": "ممكن تبعتلي اللوكيشن على واتساب؟",
+            "tag": "code-switch",
+            "output": "ممكن تبعتلي الموقع على واتساب؟",
+            "seconds": 0.9,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 233,
+              "completion_tokens": 65,
+              "total_tokens": 298,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 11.84541130065918
+            }
+          },
+          {
+            "source": "Let's grab something to eat after work.",
+            "reference": "يلا ناكل حاجة بعد الشغل.",
+            "tag": "informal",
+            "output": "يلا ناكل حاجة بعد الشغل.",
+            "seconds": 0.583,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 231,
+              "completion_tokens": 55,
+              "total_tokens": 286,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 11.099956512451172
+            }
+          },
+          {
+            "source": "I'm just joking, don't be upset.",
+            "reference": "انا بهزر بس، متزعلش.",
+            "tag": "tone",
+            "output": "أنا بس بهزر، ما تزعلش.",
+            "seconds": 0.596,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 231,
+              "completion_tokens": 60,
+              "total_tokens": 291,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 11.440866470336914
+            }
+          },
+          {
+            "source": "How much is this? It's too expensive.",
+            "reference": "ده بكام؟ غالي اوي.",
+            "tag": "shopping",
+            "output": "بكام ده؟ غالي أوي.",
+            "seconds": 0.574,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 232,
+              "completion_tokens": 56,
+              "total_tokens": 288,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 11.199956893920898
+            }
+          },
+          {
+            "source": "Wait a second, the internet is slow.",
+            "reference": "استنى ثانية، النت بطيء.",
+            "tag": "everyday",
+            "output": "استنى شوية، النت بطيء.",
+            "seconds": 1.042,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 232,
+              "completion_tokens": 77,
+              "total_tokens": 309,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 12.63177490234375
+            }
+          },
+          {
+            "source": "Honestly, I don't understand what you mean.",
+            "reference": "بصراحة مش فاهم قصدك ايه.",
+            "tag": "informal",
+            "output": "بصراحة، مش فاهم إنت تقصد إيه.",
+            "seconds": 0.954,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 232,
+              "completion_tokens": 66,
+              "total_tokens": 298,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 11.88177490234375
+            }
+          },
+          {
+            "source": "See you at 8, don't be late!",
+            "reference": "اشوفك الساعة 8، متتأخرش!",
+            "tag": "numbers",
+            "output": "أشوفك الساعة 8، ما تتأخرش!",
+            "seconds": 0.749,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 233,
+              "completion_tokens": 67,
+              "total_tokens": 300,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 11.98177433013916
+            }
+          },
+          {
+            "source": "Good night 😴\nTalk to you tomorrow.",
+            "reference": "تصبح على خير 😴\nاكلمك بكرة.",
+            "tag": "multiline-emoji",
+            "output": "تصبح على خير 😴\nهكلمك بكرة",
+            "seconds": 3.112,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 231,
+              "completion_tokens": 109,
+              "total_tokens": 340,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 14.781774520874023
+            }
+          },
+          {
+            "source": "I'm exhausted, I need to sleep.",
+            "reference": "انا هلكان، محتاج انام.",
+            "tag": "slang",
+            "output": "أنا تعبان قوي، عايز أنام.",
+            "seconds": 0.876,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 231,
+              "completion_tokens": 76,
+              "total_tokens": 307,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 12.531774520874023
+            }
+          },
+          {
+            "source": "Whatever you want, I'm fine with it.",
+            "reference": "اللي انت عايزه، انا معنديش مانع.",
+            "tag": "informal",
+            "output": "اللي تحبه، أنا ما عنديش مانع",
+            "seconds": 0.767,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 232,
+              "completion_tokens": 80,
+              "total_tokens": 312,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 12.836319923400879
+            }
+          }
+        ],
+        "arz-en": [
+          {
+            "source": "عامل ايه؟",
+            "reference": "How are you?",
+            "tag": "greeting",
+            "output": "How's it going?",
+            "seconds": 0.633,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 211,
+              "completion_tokens": 60,
+              "total_tokens": 271,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 10.804506301879883
+            }
+          },
+          {
+            "source": "انت فين دلوقتي؟",
+            "reference": "Where are you now?",
+            "tag": "everyday",
+            "output": "Where are you now?",
+            "seconds": 0.881,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 214,
+              "completion_tokens": 43,
+              "total_tokens": 257,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 9.74086856842041
+            }
+          },
+          {
+            "source": "انا في السكة. هوصل كمان عشر دقايق.",
+            "reference": "I'm on my way. I'll be there in ten minutes.",
+            "tag": "everyday",
+            "output": "I’m on the way. I’ll be there in about ten minutes.",
+            "seconds": 0.854,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 222,
+              "completion_tokens": 71,
+              "total_tokens": 293,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 11.904502868652344
+            }
+          },
+          {
+            "source": "مش جايلي نفس اخرج النهارده.",
+            "reference": "I don't feel like going out today.",
+            "tag": "informal",
+            "output": "I'm not feeling like going out today.",
+            "seconds": 0.776,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 218,
+              "completion_tokens": 54,
+              "total_tokens": 272,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 10.618141174316406
+            }
+          },
+          {
+            "source": "ولا يهمك، خد راحتك.",
+            "reference": "No worries, take your time.",
+            "tag": "idiom",
+            "output": "No worries, take your time.",
+            "seconds": 0.931,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 216,
+              "completion_tokens": 69,
+              "total_tokens": 285,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 11.577232360839844
+            }
+          },
+          {
+            "source": "انت بتهزر معايا؟ 😂",
+            "reference": "Are you kidding me? 😂",
+            "tag": "slang-emoji",
+            "output": "Are you kidding me? 😂",
+            "seconds": 1.71,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 214,
+              "completion_tokens": 56,
+              "total_tokens": 270,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 10.62723159790039
+            }
+          },
+          {
+            "source": "ده كان جامد اوي! 🔥",
+            "reference": "That was really cool! 🔥",
+            "tag": "slang-emoji",
+            "output": "That was awesome! 🔥",
+            "seconds": 0.465,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 214,
+              "completion_tokens": 40,
+              "total_tokens": 254,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 9.536323547363281
+            }
+          },
+          {
+            "source": "وحشتني اوي ❤️",
+            "reference": "I miss you so much ❤️",
+            "tag": "affection",
+            "output": "I miss you so much ❤️",
+            "seconds": 1.478,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 212,
+              "completion_tokens": 46,
+              "total_tokens": 258,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 9.881778717041016
+            }
+          },
+          {
+            "source": "متنساش تكلمني لما توصل البيت.",
+            "reference": "Don't forget to call me when you get home.",
+            "tag": "negation",
+            "output": "Don't forget to call me when you get home.",
+            "seconds": 0.504,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 218,
+              "completion_tokens": 56,
+              "total_tokens": 274,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 10.754504203796387
+            }
+          },
+          {
+            "source": "مش هقدر اجي بكرة، معلش.",
+            "reference": "I can't come tomorrow, sorry.",
+            "tag": "negation",
+            "output": "I won’t be able to come tomorrow, sorry.",
+            "seconds": 0.646,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 218,
+              "completion_tokens": 57,
+              "total_tokens": 275,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 10.822686195373535
+            }
+          },
+          {
+            "source": "ممكن تبعتلي اللوكيشن على واتساب؟",
+            "reference": "Can you send me the location on WhatsApp?",
+            "tag": "code-switch",
+            "output": "Can you send me the location on WhatsApp?",
+            "seconds": 0.827,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 219,
+              "completion_tokens": 58,
+              "total_tokens": 277,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 10.922685623168945
+            }
+          },
+          {
+            "source": "يلا ناكل حاجة بعد الشغل.",
+            "reference": "Let's grab something to eat after work.",
+            "tag": "informal",
+            "output": "Let’s get something to eat after work.",
+            "seconds": 0.708,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 216,
+              "completion_tokens": 51,
+              "total_tokens": 267,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 10.349959373474121
+            }
+          },
+          {
+            "source": "انا بهزر بس، متزعلش.",
+            "reference": "I'm just joking, don't be upset.",
+            "tag": "tone",
+            "output": "I'm just kidding, don't be mad.",
+            "seconds": 0.567,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 217,
+              "completion_tokens": 51,
+              "total_tokens": 268,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 10.3817777633667
+            }
+          },
+          {
+            "source": "ده بكام؟ غالي اوي.",
+            "reference": "How much is this? It's too expensive.",
+            "tag": "shopping",
+            "output": "How much is this? It's so pricey.",
+            "seconds": 0.504,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 216,
+              "completion_tokens": 54,
+              "total_tokens": 270,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 10.55450439453125
+            }
+          },
+          {
+            "source": "استنى ثانية، النت بطيء.",
+            "reference": "Wait a second, the internet is slow.",
+            "tag": "everyday",
+            "output": "Hold on a sec, the internet's slow.",
+            "seconds": 0.542,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 216,
+              "completion_tokens": 54,
+              "total_tokens": 270,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 10.55450439453125
+            }
+          },
+          {
+            "source": "بصراحة مش فاهم قصدك ايه.",
+            "reference": "Honestly, I don't understand what you mean.",
+            "tag": "informal",
+            "output": "Honestly, I don’t get what you mean.",
+            "seconds": 0.549,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 218,
+              "completion_tokens": 56,
+              "total_tokens": 274,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 10.754504203796387
+            }
+          },
+          {
+            "source": "اشوفك الساعة 8، متتأخرش!",
+            "reference": "See you at 8, don't be late!",
+            "tag": "numbers",
+            "output": "I'll see you at 8, don't be late!",
+            "seconds": 0.899,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 220,
+              "completion_tokens": 60,
+              "total_tokens": 280,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 11.09086799621582
+            }
+          },
+          {
+            "source": "تصبح على خير 😴\nاكلمك بكرة.",
+            "reference": "Good night 😴\nTalk to you tomorrow.",
+            "tag": "multiline-emoji",
+            "output": "Good night 😴\nI'll talk to you tomorrow.",
+            "seconds": 0.716,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 218,
+              "completion_tokens": 67,
+              "total_tokens": 285,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 11.504504203796387
+            }
+          },
+          {
+            "source": "انا هلكان، محتاج انام.",
+            "reference": "I'm exhausted, I need to sleep.",
+            "tag": "slang",
+            "output": "I'm wiped out, need to sleep.",
+            "seconds": 0.613,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 217,
+              "completion_tokens": 52,
+              "total_tokens": 269,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 10.449958801269531
+            }
+          },
+          {
+            "source": "اللي انت عايزه، انا معنديش مانع.",
+            "reference": "Whatever you want, I'm fine with it.",
+            "tag": "informal",
+            "output": "Whatever you want, I don’t mind.",
+            "seconds": 0.729,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 221,
+              "completion_tokens": 59,
+              "total_tokens": 280,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 11.05450439453125
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "en-arz": {
+          "samples": 20,
+          "errors": 0,
+          "chrF++": 53.918698596229866,
+          "BLEU": 25.00961342751878,
+          "median_seconds": 0.7375
+        },
+        "arz-en": {
+          "samples": 20,
+          "errors": 0,
+          "chrF++": 72.376114810106,
+          "BLEU": 58.13107576677424,
+          "median_seconds": 0.712
+        }
+      }
+    },
+    "qwen27": {
+      "model": "@cf/qwen/qwen3.8-27b",
+      "directions": {
+        "en-arz": [
+          {
+            "source": "How are you?",
+            "reference": "عامل ايه؟",
+            "tag": "greeting",
+            "output": "إنت إيه أخبارك؟",
+            "seconds": 0.739,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 177,
+              "completion_tokens": 24,
+              "total_tokens": 201,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 14.222726821899414
+            }
+          },
+          {
+            "source": "Where are you now?",
+            "reference": "انت فين دلوقتي؟",
+            "tag": "everyday",
+            "output": "إنت فين دلوقتي؟",
+            "seconds": 6.466,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 178,
+              "completion_tokens": 25,
+              "total_tokens": 203,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 14.554544448852539
+            }
+          },
+          {
+            "source": "I'm on my way. I'll be there in ten minutes.",
+            "reference": "انا في السكة. هوصل كمان عشر دقايق.",
+            "tag": "everyday",
+            "output": "أنا في الطريق. هكون هناك في عشر دقايق.",
+            "seconds": 0.806,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 186,
+              "completion_tokens": 30,
+              "total_tokens": 216,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 16.336362838745117
+            }
+          },
+          {
+            "source": "I don't feel like going out today.",
+            "reference": "مش جايلي نفس اخرج النهارده.",
+            "tag": "informal",
+            "output": "مش عايز أطلع بره النهارده.",
+            "seconds": 0.749,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 181,
+              "completion_tokens": 27,
+              "total_tokens": 208,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 15.259090423583984
+            }
+          },
+          {
+            "source": "No worries, take your time.",
+            "reference": "ولا يهمك، خد راحتك.",
+            "tag": "idiom",
+            "output": "مفيش مشكلة، خد وقتك.",
+            "seconds": 0.711,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 179,
+              "completion_tokens": 26,
+              "total_tokens": 205,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 14.88636302947998
+            }
+          },
+          {
+            "source": "Are you kidding me? 😂",
+            "reference": "انت بتهزر معايا؟ 😂",
+            "tag": "slang-emoji",
+            "output": "بتضحك عليا؟ 😂",
+            "seconds": 0.719,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 178,
+              "completion_tokens": 23,
+              "total_tokens": 201,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 13.972726821899414
+            }
+          },
+          {
+            "source": "That was really cool! 🔥",
+            "reference": "ده كان جامد اوي! 🔥",
+            "tag": "slang-emoji",
+            "output": "كانت حاجة حلوة أوي! 🔥",
+            "seconds": 0.765,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 178,
+              "completion_tokens": 24,
+              "total_tokens": 202,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 14.263635635375977
+            }
+          },
+          {
+            "source": "I miss you so much ❤️",
+            "reference": "وحشتني اوي ❤️",
+            "tag": "affection",
+            "output": "مفتقدك أوي ❤️",
+            "seconds": 0.727,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 178,
+              "completion_tokens": 23,
+              "total_tokens": 201,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 13.972726821899414
+            }
+          },
+          {
+            "source": "Don't forget to call me when you get home.",
+            "reference": "متنساش تكلمني لما توصل البيت.",
+            "tag": "negation",
+            "output": "متتنساش تاتلي لما توصل البيت.",
+            "seconds": 0.828,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 183,
+              "completion_tokens": 28,
+              "total_tokens": 211,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 15.631817817687988
+            }
+          },
+          {
+            "source": "I can't come tomorrow, sorry.",
+            "reference": "مش هقدر اجي بكرة، معلش.",
+            "tag": "negation",
+            "output": "مش هقدر أجي بكرة، آسف.",
+            "seconds": 0.658,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 180,
+              "completion_tokens": 27,
+              "total_tokens": 207,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 15.218181610107422
+            }
+          },
+          {
+            "source": "Can you send me the location on WhatsApp?",
+            "reference": "ممكن تبعتلي اللوكيشن على واتساب؟",
+            "tag": "code-switch",
+            "output": "تقدر تبعتلي المكان على الواتساب؟",
+            "seconds": 0.83,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 182,
+              "completion_tokens": 28,
+              "total_tokens": 210,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 15.59090805053711
+            }
+          },
+          {
+            "source": "Let's grab something to eat after work.",
+            "reference": "يلا ناكل حاجة بعد الشغل.",
+            "tag": "informal",
+            "output": "يلا ناكل حاجة بعد الشغل.",
+            "seconds": 0.741,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 181,
+              "completion_tokens": 25,
+              "total_tokens": 206,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 14.67727279663086
+            }
+          },
+          {
+            "source": "I'm just joking, don't be upset.",
+            "reference": "انا بهزر بس، متزعلش.",
+            "tag": "tone",
+            "output": "أنا بس بضحك، متزعلش.",
+            "seconds": 0.797,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 182,
+              "completion_tokens": 28,
+              "total_tokens": 210,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 15.59090805053711
+            }
+          },
+          {
+            "source": "How much is this? It's too expensive.",
+            "reference": "ده بكام؟ غالي اوي.",
+            "tag": "shopping",
+            "output": "كام ده؟ غالي أوي.",
+            "seconds": 0.778,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 182,
+              "completion_tokens": 24,
+              "total_tokens": 206,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 14.42727279663086
+            }
+          },
+          {
+            "source": "Wait a second, the internet is slow.",
+            "reference": "استنى ثانية، النت بطيء.",
+            "tag": "everyday",
+            "output": "استنى شوية، النت بطيء.",
+            "seconds": 0.773,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 181,
+              "completion_tokens": 25,
+              "total_tokens": 206,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 14.67727279663086
+            }
+          },
+          {
+            "source": "Honestly, I don't understand what you mean.",
+            "reference": "بصراحة مش فاهم قصدك ايه.",
+            "tag": "informal",
+            "output": "بصراحة، أنا مش فاهم قصدك إيه.",
+            "seconds": 0.874,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 182,
+              "completion_tokens": 30,
+              "total_tokens": 212,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 16.172725677490234
+            }
+          },
+          {
+            "source": "See you at 8, don't be late!",
+            "reference": "اشوفك الساعة 8، متتأخرش!",
+            "tag": "numbers",
+            "output": "نشوف بعض الساعة ٨، متتأخرش!",
+            "seconds": 41.072,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 184,
+              "completion_tokens": 30,
+              "total_tokens": 214,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 16.25454330444336
+            }
+          },
+          {
+            "source": "Good night 😴\nTalk to you tomorrow.",
+            "reference": "تصبح على خير 😴\nاكلمك بكرة.",
+            "tag": "multiline-emoji",
+            "output": "تصبح على خير 😴\nنتكلم بكرة",
+            "seconds": 0.924,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 180,
+              "completion_tokens": 30,
+              "total_tokens": 210,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 16.09090805053711
+            }
+          },
+          {
+            "source": "I'm exhausted, I need to sleep.",
+            "reference": "انا هلكان، محتاج انام.",
+            "tag": "slang",
+            "output": "مخنوق من التعب، محتاج أنام.",
+            "seconds": 0.751,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 181,
+              "completion_tokens": 27,
+              "total_tokens": 208,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 15.259090423583984
+            }
+          },
+          {
+            "source": "Whatever you want, I'm fine with it.",
+            "reference": "اللي انت عايزه، انا معنديش مانع.",
+            "tag": "informal",
+            "output": "أي حاجة عايزها، أنا موافق عليها.",
+            "seconds": 0.671,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 182,
+              "completion_tokens": 19,
+              "total_tokens": 201,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 12.972726821899414
+            }
+          }
+        ],
+        "arz-en": [
+          {
+            "source": "عامل ايه؟",
+            "reference": "How are you?",
+            "tag": "greeting",
+            "output": "How's it going?",
+            "seconds": 0.662,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 161,
+              "completion_tokens": 21,
+              "total_tokens": 182,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 12.695453643798828
+            }
+          },
+          {
+            "source": "انت فين دلوقتي؟",
+            "reference": "Where are you now?",
+            "tag": "everyday",
+            "output": "Where are you right now?",
+            "seconds": 0.69,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 164,
+              "completion_tokens": 22,
+              "total_tokens": 186,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 13.109090805053711
+            }
+          },
+          {
+            "source": "انا في السكة. هوصل كمان عشر دقايق.",
+            "reference": "I'm on my way. I'll be there in ten minutes.",
+            "tag": "everyday",
+            "output": "I'm on the track. He'll arrive in about ten minutes.",
+            "seconds": 0.878,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 170,
+              "completion_tokens": 30,
+              "total_tokens": 200,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 15.681817054748535
+            }
+          },
+          {
+            "source": "مش جايلي نفس اخرج النهارده.",
+            "reference": "I don't feel like going out today.",
+            "tag": "informal",
+            "output": "I don't feel like going out today.",
+            "seconds": 1.264,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 165,
+              "completion_tokens": 25,
+              "total_tokens": 190,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 14.022726058959961
+            }
+          },
+          {
+            "source": "ولا يهمك، خد راحتك.",
+            "reference": "No worries, take your time.",
+            "tag": "idiom",
+            "output": "Don't worry, take your time.",
+            "seconds": 0.743,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 165,
+              "completion_tokens": 24,
+              "total_tokens": 189,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 13.731817245483398
+            }
+          },
+          {
+            "source": "انت بتهزر معايا؟ 😂",
+            "reference": "Are you kidding me? 😂",
+            "tag": "slang-emoji",
+            "output": "Are you kidding me? 😂",
+            "seconds": 0.597,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 164,
+              "completion_tokens": 21,
+              "total_tokens": 185,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 12.818181991577148
+            }
+          },
+          {
+            "source": "ده كان جامد اوي! 🔥",
+            "reference": "That was really cool! 🔥",
+            "tag": "slang-emoji",
+            "output": "That was really intense! 🔥",
+            "seconds": 0.615,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 164,
+              "completion_tokens": 21,
+              "total_tokens": 185,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 12.818181991577148
+            }
+          },
+          {
+            "source": "وحشتني اوي ❤️",
+            "reference": "I miss you so much ❤️",
+            "tag": "affection",
+            "output": "I miss you so much ❤️",
+            "seconds": 0.746,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 162,
+              "completion_tokens": 22,
+              "total_tokens": 184,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 13.02727222442627
+            }
+          },
+          {
+            "source": "متنساش تكلمني لما توصل البيت.",
+            "reference": "Don't forget to call me when you get home.",
+            "tag": "negation",
+            "output": "Don't forget to talk to me when you get home.",
+            "seconds": 0.779,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 167,
+              "completion_tokens": 28,
+              "total_tokens": 195,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 14.977272033691406
+            }
+          },
+          {
+            "source": "مش هقدر اجي بكرة، معلش.",
+            "reference": "I can't come tomorrow, sorry.",
+            "tag": "negation",
+            "output": "I won't be able to come tomorrow, sorry.",
+            "seconds": 0.792,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 167,
+              "completion_tokens": 27,
+              "total_tokens": 194,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 14.686363220214844
+            }
+          },
+          {
+            "source": "ممكن تبعتلي اللوكيشن على واتساب؟",
+            "reference": "Can you send me the location on WhatsApp?",
+            "tag": "code-switch",
+            "output": "Can you send me the location on WhatsApp?",
+            "seconds": 0.737,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 170,
+              "completion_tokens": 25,
+              "total_tokens": 195,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 14.227272033691406
+            }
+          },
+          {
+            "source": "يلا ناكل حاجة بعد الشغل.",
+            "reference": "Let's grab something to eat after work.",
+            "tag": "informal",
+            "output": "Let's grab something to eat after work.",
+            "seconds": 0.682,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 165,
+              "completion_tokens": 25,
+              "total_tokens": 190,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 14.022726058959961
+            }
+          },
+          {
+            "source": "انا بهزر بس، متزعلش.",
+            "reference": "I'm just joking, don't be upset.",
+            "tag": "tone",
+            "output": "I'm just kidding, don't be mad.",
+            "seconds": 0.763,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 166,
+              "completion_tokens": 26,
+              "total_tokens": 192,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 14.354545593261719
+            }
+          },
+          {
+            "source": "ده بكام؟ غالي اوي.",
+            "reference": "How much is this? It's too expensive.",
+            "tag": "shopping",
+            "output": "How much is this? It's really expensive.",
+            "seconds": 0.886,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 165,
+              "completion_tokens": 26,
+              "total_tokens": 191,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 14.31363582611084
+            }
+          },
+          {
+            "source": "استنى ثانية، النت بطيء.",
+            "reference": "Wait a second, the internet is slow.",
+            "tag": "everyday",
+            "output": "Wait a sec, the internet is slow.",
+            "seconds": 0.654,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 164,
+              "completion_tokens": 25,
+              "total_tokens": 189,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 13.981817245483398
+            }
+          },
+          {
+            "source": "بصراحة مش فاهم قصدك ايه.",
+            "reference": "Honestly, I don't understand what you mean.",
+            "tag": "informal",
+            "output": "Honestly, I don't get what you mean.",
+            "seconds": 0.758,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 168,
+              "completion_tokens": 26,
+              "total_tokens": 194,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 14.436363220214844
+            }
+          },
+          {
+            "source": "اشوفك الساعة 8، متتأخرش!",
+            "reference": "See you at 8, don't be late!",
+            "tag": "numbers",
+            "output": "See you at 8, don't be late!",
+            "seconds": 0.777,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 170,
+              "completion_tokens": 27,
+              "total_tokens": 197,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 14.809089660644531
+            }
+          },
+          {
+            "source": "تصبح على خير 😴\nاكلمك بكرة.",
+            "reference": "Good night 😴\nTalk to you tomorrow.",
+            "tag": "multiline-emoji",
+            "output": "Good night 😴\nI'll talk to you tomorrow.",
+            "seconds": 0.803,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 167,
+              "completion_tokens": 29,
+              "total_tokens": 196,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 15.268180847167969
+            }
+          },
+          {
+            "source": "انا هلكان، محتاج انام.",
+            "reference": "I'm exhausted, I need to sleep.",
+            "tag": "slang",
+            "output": "I'm exhausted, I need to sleep.",
+            "seconds": 0.737,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 166,
+              "completion_tokens": 25,
+              "total_tokens": 191,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 14.06363582611084
+            }
+          },
+          {
+            "source": "اللي انت عايزه، انا معنديش مانع.",
+            "reference": "Whatever you want, I'm fine with it.",
+            "tag": "informal",
+            "output": "Whatever you want, I don't mind.",
+            "seconds": 0.742,
+            "error": null,
+            "usage": {
+              "prompt_tokens": 172,
+              "completion_tokens": 25,
+              "total_tokens": 197,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "neurons": 14.309089660644531
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "en-arz": {
+          "samples": 20,
+          "errors": 0,
+          "chrF++": 45.222981530284706,
+          "BLEU": 21.460897727418477,
+          "median_seconds": 0.769
+        },
+        "arz-en": {
+          "samples": 20,
+          "errors": 0,
+          "chrF++": 77.97076379230174,
+          "BLEU": 64.07092358981306,
+          "median_seconds": 0.7444999999999999
+        }
+      }
+    }
+  },
+  "debit_neurons": 2212.991451999997,
+  "budget_day": "2026-12-07"
+}

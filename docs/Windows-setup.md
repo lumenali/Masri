@@ -1,4 +1,7 @@
-# Windows setup
+# Historical Windows backend setup
+
+**The current Masri IPA uses Cloudflare and does not need a running PC. Follow [Cloudflare setup](Cloudflare-setup.md).** These instructions document the earlier local research backend; the current app accepts HTTPS origins only, so the old plain-HTTP LAN connection is no longer supported.
+
 
 ## Install and prepare
 

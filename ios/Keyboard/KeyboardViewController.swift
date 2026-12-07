@@ -227,7 +227,7 @@ class KeyboardViewController: UIInputViewController {
             do {
                 try await Task.sleep(nanoseconds: 650_000_000)
                 guard let self, !Task.isCancelled else { return }
-                self.status.text = "Translating on your PC…"
+                self.status.text = "Translating…"
                 let translated = try await self.client.translate(source, direction: "en-arz", connection: connection)
                 guard !Task.isCancelled, self.generation == request, self.draft.revision == revision,
                       self.masri else { return }
@@ -235,7 +235,7 @@ class KeyboardViewController: UIInputViewController {
                 self.status.text = "Egyptian Arabic • review before sending • Keep ends draft"
             } catch {
                 guard let self, !Task.isCancelled, self.generation == request else { return }
-                self.status.text = "PC unavailable or busy • English kept • tap ↻ to retry"
+                self.status.text = ((error as? TranslationServiceError)?.keyboardMessage ?? "Service unavailable • English kept") + " • tap ↻ to retry"
                 self.preview.text = "↻ " + self.draft.preview
                 self.preview.isUserInteractionEnabled = true
                 if self.preview.gestureRecognizers?.isEmpty != false {
@@ -307,7 +307,7 @@ class KeyboardViewController: UIInputViewController {
             do {
                 let output = try await self?.client.translate(copied, direction: "arz-en", connection: connection)
                 guard !Task.isCancelled else { return }; self?.result.text = output
-            } catch { if !Task.isCancelled { self?.result.text = "Translation unavailable. Check your PC connection." } }
+            } catch { if !Task.isCancelled { self?.result.text = (error as? TranslationServiceError)?.keyboardMessage ?? "Translation unavailable. Check internet and endpoint." } }
         }
     }
     @objc private func closeRead() {

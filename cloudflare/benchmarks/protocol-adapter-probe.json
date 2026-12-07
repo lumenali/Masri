@@ -1,0 +1,260 @@
+{
+  "note": "Initial strict parser expected a string; Workers AI JSON mode returned a decoded object. These first 15 calls are protocol debugging, not model-quality failures. The corrected adapter reruns the whole forward direction.",
+  "rows": [
+    {
+      "source": "How are you?",
+      "reference": "عامل ايه؟",
+      "tag": "greeting",
+      "output": "",
+      "seconds": 0.777,
+      "error": "Invalid model output",
+      "usage": {
+        "prompt_tokens": 195,
+        "completion_tokens": 10,
+        "total_tokens": 205,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 7.24824857711792
+      }
+    },
+    {
+      "source": "Where are you now?",
+      "reference": "انت فين دلوقتي؟",
+      "tag": "everyday",
+      "output": "",
+      "seconds": 0.466,
+      "error": "Invalid model output",
+      "usage": {
+        "prompt_tokens": 196,
+        "completion_tokens": 13,
+        "total_tokens": 209,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 7.8893327713012695
+      }
+    },
+    {
+      "source": "I'm on my way. I'll be there in ten minutes.",
+      "reference": "انا في السكة. هوصل كمان عشر دقايق.",
+      "tag": "everyday",
+      "output": "",
+      "seconds": 0.77,
+      "error": "Invalid model output",
+      "usage": {
+        "prompt_tokens": 204,
+        "completion_tokens": 19,
+        "total_tokens": 223,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 9.33150577545166
+      }
+    },
+    {
+      "source": "I don't feel like going out today.",
+      "reference": "مش جايلي نفس اخرج النهارده.",
+      "tag": "informal",
+      "output": "",
+      "seconds": 0.629,
+      "error": "Invalid model output",
+      "usage": {
+        "prompt_tokens": 199,
+        "completion_tokens": 17,
+        "total_tokens": 216,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 8.788557052612305
+      }
+    },
+    {
+      "source": "No worries, take your time.",
+      "reference": "ولا يهمك، خد راحتك.",
+      "tag": "idiom",
+      "output": "",
+      "seconds": 0.634,
+      "error": "Invalid model output",
+      "usage": {
+        "prompt_tokens": 197,
+        "completion_tokens": 17,
+        "total_tokens": 214,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 8.735221862792969
+      }
+    },
+    {
+      "source": "Are you kidding me? 😂",
+      "reference": "انت بتهزر معايا؟ 😂",
+      "tag": "slang-emoji",
+      "output": "",
+      "seconds": 2.08,
+      "error": "Invalid model output",
+      "usage": {
+        "prompt_tokens": 196,
+        "completion_tokens": 12,
+        "total_tokens": 208,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 7.684527397155762
+      }
+    },
+    {
+      "source": "That was really cool! 🔥",
+      "reference": "ده كان جامد اوي! 🔥",
+      "tag": "slang-emoji",
+      "output": "",
+      "seconds": 0.54,
+      "error": "Invalid model output",
+      "usage": {
+        "prompt_tokens": 196,
+        "completion_tokens": 13,
+        "total_tokens": 209,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 7.8893327713012695
+      }
+    },
+    {
+      "source": "I miss you so much ❤️",
+      "reference": "وحشتني اوي ❤️",
+      "tag": "affection",
+      "output": "",
+      "seconds": 0.551,
+      "error": "Invalid model output",
+      "usage": {
+        "prompt_tokens": 196,
+        "completion_tokens": 14,
+        "total_tokens": 210,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 8.094138145446777
+      }
+    },
+    {
+      "source": "Don't forget to call me when you get home.",
+      "reference": "متنساش تكلمني لما توصل البيت.",
+      "tag": "negation",
+      "output": "",
+      "seconds": 0.693,
+      "error": "Invalid model output",
+      "usage": {
+        "prompt_tokens": 201,
+        "completion_tokens": 20,
+        "total_tokens": 221,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 9.456308364868164
+      }
+    },
+    {
+      "source": "I can't come tomorrow, sorry.",
+      "reference": "مش هقدر اجي بكرة، معلش.",
+      "tag": "negation",
+      "output": "",
+      "seconds": 0.556,
+      "error": "Invalid model output",
+      "usage": {
+        "prompt_tokens": 198,
+        "completion_tokens": 15,
+        "total_tokens": 213,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 8.352278709411621
+      }
+    },
+    {
+      "source": "Can you send me the location on WhatsApp?",
+      "reference": "ممكن تبعتلي اللوكيشن على واتساب؟",
+      "tag": "code-switch",
+      "output": "",
+      "seconds": 0.713,
+      "error": "Invalid model output",
+      "usage": {
+        "prompt_tokens": 200,
+        "completion_tokens": 17,
+        "total_tokens": 217,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 8.815224647521973
+      }
+    },
+    {
+      "source": "Let's grab something to eat after work.",
+      "reference": "يلا ناكل حاجة بعد الشغل.",
+      "tag": "informal",
+      "output": "",
+      "seconds": 0.711,
+      "error": "Invalid model output",
+      "usage": {
+        "prompt_tokens": 199,
+        "completion_tokens": 19,
+        "total_tokens": 218,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 9.19816780090332
+      }
+    },
+    {
+      "source": "I'm just joking, don't be upset.",
+      "reference": "انا بهزر بس، متزعلش.",
+      "tag": "tone",
+      "output": "",
+      "seconds": 1.155,
+      "error": "Invalid model output",
+      "usage": {
+        "prompt_tokens": 200,
+        "completion_tokens": 20,
+        "total_tokens": 220,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 9.42963981628418
+      }
+    },
+    {
+      "source": "How much is this? It's too expensive.",
+      "reference": "ده بكام؟ غالي اوي.",
+      "tag": "shopping",
+      "output": "",
+      "seconds": 0.49,
+      "error": "Invalid model output",
+      "usage": {
+        "prompt_tokens": 200,
+        "completion_tokens": 14,
+        "total_tokens": 214,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 8.20080852508545
+      }
+    },
+    {
+      "source": "Wait a second, the internet is slow.",
+      "reference": "استنى ثانية، النت بطيء.",
+      "tag": "everyday",
+      "output": "",
+      "seconds": 0.648,
+      "error": "Invalid model output",
+      "usage": {
+        "prompt_tokens": 199,
+        "completion_tokens": 17,
+        "total_tokens": 216,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 8.788557052612305
+      }
+    }
+  ]
+}
